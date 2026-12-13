@@ -1,103 +1,144 @@
-"""Step 3: score predictions.csv against ground_truth.csv with Hits@N, MRR, AUROC (+ P/R/F1).
+"""Step 3: score relation_scores.csv against the ground truth with Hits@N, MRR, AUROC, P/R/F1.
 
-Ranking (Hits@N, MRR): for each true edge A -> B, rank A among all candidate parents of B
-by score, "filtered" (B's other true parents are left out, standard for link prediction),
+Every (matcher, keys, function) combination of aggregate.py is one variant.
+
+Ranking (Hits@N, MRR): for each true edge S -> T, rank S among all candidate sources of T by
+score, "filtered" (T's other true sources are left out, standard for link prediction),
 ties counted as the average rank.
-AUROC: all candidate edges of a group pooled, true edge = 1, everything else = 0.
-P/R/F1: an edge is predicted when its score >= --edge-threshold.
+AUROC and AP (average precision, the area under the precision-recall curve): all candidate
+edges of a group pooled, true edge = 1, everything else = 0. Both are threshold-free.
+P/R/F1: an edge is predicted when its calibrated probability p_<function> >= --threshold.
 
-Output: results/valentine/metrics_by_family.csv, metrics_overall.csv
+Each metric is computed per scenario, then aggregated per family (mean and standard
+deviation over the family's scenarios), and also pooled over all edges of a family / of
+everything, as the earlier version of this script did.
+
+Outputs in results/valentine/:
+    metrics_by_scenario.csv        one row per variant x scenario
+    metrics_by_family.csv          one row per variant x family, <metric>_mean and <metric>_std
+    metrics_by_family_pooled.csv   one row per variant x family, all edges pooled
+    metrics_overall.csv            one row per variant, all 180 scenarios pooled
     python src/valentine_eval/evaluate.py
 """
 import argparse
 from pathlib import Path
 
+import sys
+
 import pandas as pd
-from sklearn.metrics import roc_auc_score
+from sklearn.metrics import average_precision_score
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from aggregate import DATA_ROOT, load_truth  # noqa: E402
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-DATA_ROOT = REPO_ROOT / "datasets" / "valentine"
 RESULTS = REPO_ROOT / "results" / "valentine"
-VARIANTS = {"score_r1": "rule 1", "score_r12": "rules 1+2", "score_r123": "rules 1+2+3"}
 HITS = (1, 3, 5)
+VARIANT = ["matcher", "keys", "function"]
+METRICS = [f"hits@{n}" for n in HITS] + ["mrr", "auroc", "ap", "precision", "recall", "f1"]
 
 
-def load_truth(index):
-    frames = []
-    for r in index.itertuples():
-        g = pd.read_csv(DATA_ROOT / r.family / f"scenario{r.scenario}" / "ground_truth.csv")
-        g["family"], g["scenario"] = r.family, r.scenario
-        frames.append(g[["family", "scenario", "source", "target"]])
-    return pd.concat(frames, ignore_index=True)
+def to_long(wide):
+    """relation_scores.csv (one column per function) -> one row per candidate and function."""
+    functions = [c[2:] for c in wide.columns if c.startswith("p_")]
+    base = ["family", "scenario", "matcher", "keys", "source", "target", "label"]
+    parts = []
+    for fn in functions:
+        part = wide[base + [fn, f"p_{fn}"]].rename(columns={fn: "score", f"p_{fn}": "prob"})
+        parts.append(part.dropna(subset=["score"]).assign(function=fn))
+    return pd.concat(parts, ignore_index=True)
 
 
-def ranks(group, col):
-    """Filtered rank of each true edge in one (scenario, matcher, target) group."""
-    out = []
-    true = group[group["label"] == 1]
-    false_scores = group.loc[group["label"] == 0, col].to_numpy()
-    for s in true[col]:
-        out.append(1 + (false_scores > s).sum() + 0.5 * (false_scores == s).sum())
-    return out
+def edge_ranks(df):
+    """Filtered rank of every true edge among the candidate sources of its target."""
+    keys = VARIANT + ["family", "scenario", "target"]
+    true = df.loc[df["label"] == 1, keys + ["source", "score"]].reset_index(drop=True)
+    true["edge"] = true.index
+    false = df.loc[df["label"] == 0, keys + ["score"]]
+    m = true.merge(false, on=keys, how="left", suffixes=("", "_f"))
+    m["above"] = (m["score_f"] > m["score"]).astype(float)
+    m["tie"] = (m["score_f"] == m["score"]).astype(float)
+    counts = m.groupby("edge")[["above", "tie"]].sum()
+    true["rank"] = 1 + counts["above"] + 0.5 * counts["tie"]
+    return true
 
 
-def metrics(df, col, edge_threshold):
-    rk = []
-    for _, g in df.groupby(["scenario", "target"]):
-        if g["label"].any():
-            rk.extend(ranks(g, col))
-    rk = pd.Series(rk, dtype=float)
-    pred = df[col] >= edge_threshold
-    tp = int((pred & (df["label"] == 1)).sum())
-    fp = int((pred & (df["label"] == 0)).sum())
-    fn = int((~pred & (df["label"] == 1)).sum())
-    precision = tp / (tp + fp) if tp + fp else 0.0
-    recall = tp / (tp + fn) if tp + fn else 0.0
-    f1 = 2 * precision * recall / (precision + recall) if precision + recall else 0.0
-    row = {f"hits@{n}": (rk <= n).mean() for n in HITS}
-    row.update({
-        "mrr": (1 / rk).mean(),
-        "auroc": roc_auc_score(df["label"], df[col]) if df["label"].nunique() == 2 else float("nan"),
-        "precision": precision, "recall": recall, "f1": f1,
-        "true_edges": len(rk), "candidates": len(df),
-    })
-    return row
+def auroc(df, groups):
+    """Mann-Whitney AUROC per group (average ranks for ties); NaN if a group has one class."""
+    d = df[groups + ["score", "label"]].copy()
+    d["r"] = d.groupby(groups)["score"].rank(method="average")
+    g = d.groupby(groups)
+    n1 = g["label"].sum()
+    n0 = g["label"].count() - n1
+    r1 = d[d["label"] == 1].groupby(groups)["r"].sum().reindex(n1.index, fill_value=0)
+    out = (r1 - n1 * (n1 + 1) / 2) / (n1 * n0)
+    return out.where((n1 > 0) & (n0 > 0))
+
+
+def average_precision(df, groups):
+    def ap(g):
+        return average_precision_score(g["label"], g["score"]) if g["label"].any() else float("nan")
+    return df.groupby(groups)[["label", "score"]].apply(ap)
+
+
+def metrics(df, ranks, groups, threshold):
+    """One row of metrics per group of `groups`."""
+    rk = ranks.groupby(groups)["rank"]
+    out = pd.DataFrame({f"hits@{n}": rk.apply(lambda r, n=n: (r <= n).mean()) for n in HITS})
+    out["mrr"] = rk.apply(lambda r: (1 / r).mean())
+    out = out.reindex(df.groupby(groups).size().index)
+    out["auroc"] = auroc(df, groups)
+    out["ap"] = average_precision(df, groups)
+
+    d = df.assign(pred=df["prob"] >= threshold)
+    d["tp"] = d["pred"] & (d["label"] == 1)
+    d["fp"] = d["pred"] & (d["label"] == 0)
+    d["fn"] = ~d["pred"] & (d["label"] == 1)
+    c = d.groupby(groups)[["tp", "fp", "fn"]].sum()
+    out["precision"] = (c["tp"] / (c["tp"] + c["fp"])).where(c["tp"] + c["fp"] > 0)
+    out["recall"] = (c["tp"] / (c["tp"] + c["fn"])).where(c["tp"] + c["fn"] > 0)
+    out["f1"] = (2 * c["tp"] / (2 * c["tp"] + c["fp"] + c["fn"])).where(c["tp"] + c["fn"] > 0)
+    out["true_edges"] = rk.size().reindex(out.index, fill_value=0)
+    out["candidates"] = df.groupby(groups).size()
+    return out.reset_index()
+
+
+def family_mean_std(by_scenario):
+    g = by_scenario.groupby(VARIANT + ["family"])
+    out = g[METRICS].agg(["mean", "std"])
+    out.columns = [f"{m}_{s}" for m, s in out.columns]
+    out.insert(0, "scenarios", g.size())
+    out["true_edges"] = g["true_edges"].sum()
+    return out.reset_index()
 
 
 def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--edge-threshold", type=float, default=0.5)
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--threshold", type=float, default=0.5, help="probability for P/R/F1")
     args = ap.parse_args()
 
-    index = pd.read_csv(DATA_ROOT / "index.csv")
-    pred = pd.read_csv(RESULTS / "predictions.csv")
-    truth = load_truth(index)
-    truth["label"] = 1
+    wide = pd.read_csv(RESULTS / "relation_scores.csv")
+    df = to_long(wide)
+    ranks = edge_ranks(df)
 
-    pred = pred.merge(truth, on=["family", "scenario", "source", "target"], how="left")
-    pred["label"] = pred["label"].fillna(0).astype(int)
+    by_scenario = metrics(df, ranks, VARIANT + ["family", "scenario"], args.threshold)
+    by_family = family_mean_std(by_scenario)
+    pooled = metrics(df, ranks, VARIANT + ["family"], args.threshold)
+    overall = metrics(df, ranks, VARIANT, args.threshold)
 
-    # True edges that have no candidate (their table is empty and was skipped).
-    keys = ["family", "scenario", "source", "target"]
-    truth = truth.merge(pred[["family", "scenario"]].drop_duplicates())   # scored scenarios only
-    covered = truth.merge(pred[keys].drop_duplicates(), on=keys, how="inner")
-    print(f"true edges: {len(truth)}, evaluable: {len(covered)}, "
-          f"skipped (empty tables): {len(truth) - len(covered)}")
+    by_scenario.round(4).to_csv(RESULTS / "metrics_by_scenario.csv", index=False)
+    by_family.round(4).to_csv(RESULTS / "metrics_by_family.csv", index=False)
+    pooled.round(4).to_csv(RESULTS / "metrics_by_family_pooled.csv", index=False)
+    overall.round(4).to_csv(RESULTS / "metrics_overall.csv", index=False)
 
-    by_family, overall = [], []
-    for matcher, mg in pred.groupby("matcher"):
-        for col, variant in VARIANTS.items():
-            overall.append({"matcher": matcher, "variant": variant,
-                            **metrics(mg.assign(scenario=mg["family"] + "/" + mg["scenario"].astype(str)),
-                                      col, args.edge_threshold)})
-            for family, fg in mg.groupby("family"):
-                by_family.append({"matcher": matcher, "variant": variant, "family": family,
-                                  **metrics(fg, col, args.edge_threshold)})
-
-    pd.DataFrame(by_family).round(3).to_csv(RESULTS / "metrics_by_family.csv", index=False)
-    overall = pd.DataFrame(overall).round(3)
-    overall.to_csv(RESULTS / "metrics_overall.csv", index=False)
-    print(overall.to_string(index=False))
+    truth = load_truth(pd.read_csv(DATA_ROOT / "index.csv"))
+    evaluable = int(wide.groupby(["matcher", "keys"])["label"].sum().iloc[0])
+    print(f"true edges: {len(truth)}, evaluable: {evaluable}, "
+          f"skipped (empty tables): {len(truth) - evaluable}")
+    print(f"{df['function'].nunique()} functions, {len(overall)} variants")
+    best = overall.sort_values("mrr", ascending=False).groupby("matcher").head(3)
+    print("Top 3 variants per matcher by MRR (all scenarios pooled):")
+    print(best[VARIANT + ["hits@1", "hits@3", "mrr", "auroc", "ap"]].round(3).to_string(index=False))
 
 
 if __name__ == "__main__":

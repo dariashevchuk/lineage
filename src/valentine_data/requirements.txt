@@ -1,3 +1,5 @@
 mssql-python>=1.0   # only needed to (re)build the dataset
 pandas>=2.0
 valentine>=1.0      # COMA additionally needs Java on PATH
+scikit-learn>=1.3  # src/valentine_eval: calibration and metrics
+openpyxl>=3.1      # src/valentine_eval/report.py writes the .xlsx

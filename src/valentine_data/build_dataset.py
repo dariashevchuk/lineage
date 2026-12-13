@@ -12,6 +12,12 @@ Northwind base tables are exported once to <out>/base/ and referenced by every s
 Run from anywhere:
     python src/valentine_data/build_dataset.py                 # all 9 families x 20 scenarios
     python src/valentine_data/build_dataset.py --families notrans_sel_tsf --scenarios 1-3
+By default step 1 is a quick reset. With --full-reset the whole database is dropped and
+recreated from the Northwind script before every scenario (slow). To check that both resets
+give the same dataset, build one family into another folder and compare:
+    python src/valentine_data/build_dataset.py --families notrans_sel_tsf --full-reset \
+        --out datasets/valentine_fullreset
+    diff -r datasets/valentine/notrans_sel_tsf datasets/valentine_fullreset/notrans_sel_tsf
 Connection settings come from LINEAGE_DB_HOST / LINEAGE_DB_USER / LINEAGE_DB_PASSWORD
 (see src/benchmark_tool/config.py).
 """
@@ -162,7 +168,7 @@ def ground_truth(conn):
 
 # ---------------------------------------------------------------- one scenario
 
-def run_scenario(conn, family, number, out_dir, base_objects, base_manifest):
+def run_scenario(conn, family, number, out_dir, base_objects, base_manifest, full_reset=False):
     script_path = SCRIPTS_DIR / family / f"scenario{number}.sql"
     scenario_dir = out_dir / family / f"scenario{number}"
     tables_dir = scenario_dir / "tables"
@@ -171,7 +177,14 @@ def run_scenario(conn, family, number, out_dir, base_objects, base_manifest):
         old.unlink()
 
     started = time.time()
-    reset_to_base(conn, base_objects)
+    if full_reset:
+        setup_database(conn)          # DROP DATABASE, CREATE DATABASE, Northwind script
+        for temp in global_temp_tables(conn):
+            execute(conn, f"DROP TABLE tempdb..{quote(temp)}")
+        if user_objects(conn) != base_objects:
+            raise RuntimeError("a fresh Northwind does not have the expected objects")
+    else:
+        reset_to_base(conn, base_objects)
 
     status, error, log = "ok", "", io.StringIO()
     try:
@@ -228,6 +241,9 @@ def main():
     parser.add_argument("--scenarios", default="1-20", help="e.g. 1-20 or 4,7")
     parser.add_argument("--keep-db", action="store_true",
                         help="reuse the existing Lineage database instead of recreating Northwind")
+    parser.add_argument("--full-reset", action="store_true",
+                        help="drop and recreate the database before every scenario, not only the "
+                             "objects the previous scenario made")
     args = parser.parse_args()
 
     out_dir = REPO_ROOT / args.out
@@ -250,7 +266,8 @@ def main():
     index = pd.read_csv(index_path) if index_path.exists() else pd.DataFrame()
     jobs = [(f, n) for f in args.families for n in parse_numbers(args.scenarios)]
     for i, (family, number) in enumerate(jobs, 1):
-        result = run_scenario(conn, family, number, out_dir, base_objects, base_manifest)
+        result = run_scenario(conn, family, number, out_dir, base_objects, base_manifest,
+                              full_reset=args.full_reset)
         flag = "" if result["status"] == "ok" else f"  FAILED: {result['error']}"
         missing = f"  missing: {result['missing_nodes']}" if result["missing_nodes"] else ""
         print(f"[{i}/{len(jobs)}] {family}/scenario{number}: {result['new_objects']} objects, "

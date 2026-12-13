@@ -2,6 +2,7 @@
 
     python src/valentine_db/apply_scenario.py notrans_sel_tsf 4            # reset, then scenario 4
     python src/valentine_db/apply_scenario.py notrans_sel_tsf 1-3 --no-reset
+    python src/valentine_db/apply_scenario.py notrans_sel_tsf all          # all 20 of the family
     python src/valentine_db/apply_scenario.py --list                       # show families
 
 By default the database is reset to plain Northwind first (reset_db.py, quick mode), so the
@@ -17,14 +18,18 @@ import argparse
 import common
 
 
-def parse_numbers(spec):
+def parse_numbers(spec, family):
+    """'4', '1-3', '2,5' or 'all' (every scenario<N>.sql of the family, in order)."""
+    if spec.strip().lower() == "all":
+        files = (common.SCRIPTS_DIR / family).glob("scenario*.sql")
+        return sorted(int(f.stem.removeprefix("scenario")) for f in files)
     return common.bd.parse_numbers(spec)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("family", nargs="?", help="e.g. notrans_sel_tsf")
-    parser.add_argument("scenarios", nargs="?", help="number(s): 4, 1-3 or 2,5")
+    parser.add_argument("scenarios", nargs="?", help="number(s): 4, 1-3, 2,5 or all (default: 1)")
     parser.add_argument("--no-reset", action="store_true", help="do not reset to Northwind first")
     parser.add_argument("--list", action="store_true", help="list scenario families and exit")
     args = parser.parse_args()
@@ -36,7 +41,7 @@ def main():
         return
     if args.family not in common.FAMILIES:
         raise SystemExit(f"Unknown family '{args.family}'. Use --list.")
-    numbers = parse_numbers(args.scenarios or "1")
+    numbers = parse_numbers(args.scenarios or "1", args.family)
 
     conn = common.connect()
     base = common.load_base_objects()

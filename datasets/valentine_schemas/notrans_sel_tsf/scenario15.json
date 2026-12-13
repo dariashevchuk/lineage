@@ -1,0 +1,173 @@
+[
+  {
+    "name": "##TempCleanupBuffer",
+    "kind": "temp",
+    "scenario": "notrans_sel_tsf/scenario15",
+    "columns": [
+      {
+        "name": "TempID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "CompanyName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "ContactName",
+        "sql_type": "nvarchar",
+        "max_length": 30,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "Final_CustomerDataAudit",
+    "kind": "table",
+    "scenario": "notrans_sel_tsf/scenario15",
+    "columns": [
+      {
+        "name": "ReportID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "AffectedCompany",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "PointOfContact",
+        "sql_type": "nvarchar",
+        "max_length": 30,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "ResolutionStatus",
+        "sql_type": "varchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "Table_UK_DataCleanup",
+    "kind": "table",
+    "scenario": "notrans_sel_tsf/scenario15",
+    "columns": [
+      {
+        "name": "CleanupID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "OriginalCustomerID",
+        "sql_type": "nchar",
+        "max_length": 5,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "CompanyName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "ContactName",
+        "sql_type": "nvarchar",
+        "max_length": 30,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "vw_MissingRegionCustomers",
+    "kind": "view",
+    "scenario": "notrans_sel_tsf/scenario15",
+    "columns": [
+      {
+        "name": "CustomerID",
+        "sql_type": "nchar",
+        "max_length": 5,
+        "precision": null,
+        "scale": null,
+        "nullable": false,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "CompanyName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": false,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "ContactName",
+        "sql_type": "nvarchar",
+        "max_length": 30,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "Country",
+        "sql_type": "nvarchar",
+        "max_length": 15,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

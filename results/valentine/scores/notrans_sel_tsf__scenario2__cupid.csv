@@ -1,0 +1,32 @@
+table_1,column_1,table_2,column_2,score
+Table_Food_Categories,CategoryName,##TempCategoryBuffer,CategoryName,0.8282429536481001
+Table_Food_Categories,CategoryName,vw_CategoryMirror,CategoryName,0.8185302018885184
+Table_Food_Categories,CategoryName,Categories,CategoryName,0.8079766443076873
+vw_CategoryMirror,CategoryID,Categories,CategoryID,0.8079766443076873
+vw_CategoryMirror,CategoryName,Categories,CategoryName,0.8079766443076873
+vw_CategoryMirror,Description,Categories,Description,0.8079766443076873
+vw_CategoryMirror,CategoryName,##TempCategoryBuffer,CategoryName,0.8058149737003041
+vw_CategoryMirror,CategoryID,Products,CategoryID,0.8042391158275217
+##TempCategoryBuffer,CategoryName,Categories,CategoryName,0.8034336838202926
+Final_InventoryCategoryReport,Label,vw_CategoryMirror,Description,0.7897133876666668
+Final_InventoryCategoryReport,Label,Categories,Description,0.7897133876666668
+Table_Food_Categories,OriginalCategoryID,vw_CategoryMirror,CategoryID,0.7585302018885185
+Table_Food_Categories,OriginalCategoryID,Products,CategoryID,0.752157665459057
+Table_Food_Categories,OriginalCategoryID,Categories,CategoryID,0.7479766443076874
+Table_Food_Categories,OriginalCategoryID,Order Details,ProductID,0.7445806220565857
+Table_Food_Categories,CategoryName,Products,ProductName,0.7415694301649394
+Final_InventoryCategoryReport,Label,Suppliers,Address,0.7400000000000001
+Final_InventoryCategoryReport,ReportID,Order Details,OrderID,0.7385302018885185
+Table_Food_Categories,OriginalCategoryID,Products,ProductID,0.7382080856271243
+Final_InventoryCategoryReport,ReportID,Orders,OrderID,0.7350094635297
+Final_InventoryCategoryReport,Label,Suppliers,ContactName,0.7349206349206349
+vw_CategoryMirror,CategoryID,Products,ProductID,0.7336508805334041
+vw_CategoryMirror,CategoryName,Products,ProductName,0.7336508805334041
+vw_CategoryMirror,CategoryID,Order Details,ProductID,0.730048033249996
+##TempCategoryBuffer,CategoryName,Products,ProductName,0.7294336121559353
+vw_CategoryMirror,CategoryName,Employees,Title,0.710656998628251
+vw_CategoryMirror,Description,Customers,Address,0.7063033989237506
+Table_Food_Categories,CategoryName,Employees,Title,0.7049485760453734
+##TempCategoryBuffer,CategoryName,Employees,Title,0.7049485760453734
+Final_InventoryCategoryReport,Label,Suppliers,ContactTitle,0.7044444444444444
+Final_InventoryCategoryReport,ReportID,Products,CategoryID,0.7000000000000001

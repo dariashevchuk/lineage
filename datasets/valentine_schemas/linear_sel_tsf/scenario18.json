@@ -1,0 +1,227 @@
+[
+  {
+    "name": "##TempCustomsBuffer",
+    "kind": "temp",
+    "scenario": "linear_sel_tsf/scenario18",
+    "columns": [
+      {
+        "name": "TempID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "CustomerID",
+        "sql_type": "nchar",
+        "max_length": 5,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "BrokerageFee",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "EstimatedVAT",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "Final_BrokerageAuditReport",
+    "kind": "table",
+    "scenario": "linear_sel_tsf/scenario18",
+    "columns": [
+      {
+        "name": "ReportID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "CustomerID",
+        "sql_type": "nchar",
+        "max_length": 5,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "TotalBrokerageFee",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "TotalAssessedVAT",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "AuditStatus",
+        "sql_type": "varchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "Table_EuropeanCustoms",
+    "kind": "table",
+    "scenario": "linear_sel_tsf/scenario18",
+    "columns": [
+      {
+        "name": "CustomsID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "OriginalOrderID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "CustomerID",
+        "sql_type": "nchar",
+        "max_length": 5,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "Freight",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "BrokerageFee",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "EstimatedVAT",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "vw_IntlCustomsMetrics",
+    "kind": "view",
+    "scenario": "linear_sel_tsf/scenario18",
+    "columns": [
+      {
+        "name": "OrderID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": false,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "CustomerID",
+        "sql_type": "nchar",
+        "max_length": 5,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "ShipCountry",
+        "sql_type": "nvarchar",
+        "max_length": 15,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "Freight",
+        "sql_type": "money",
+        "max_length": null,
+        "precision": 19,
+        "scale": 4,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "BrokerageFee",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "EstimatedVAT",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

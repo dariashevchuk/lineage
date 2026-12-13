@@ -1,0 +1,36 @@
+table_1,column_1,table_2,column_2,score
+Table_AssetLifecycleLedger,LifecycleID,EmployeeTerritories,EmployeeID,0.9
+Table_AssetLifecycleLedger,LifecycleID,Employees,EmployeeID,0.9
+Table_AssetLifecycleLedger,LifecycleID,Orders,EmployeeID,0.9
+Table_AssetLifecycleLedger,LifecycleID,Categories,CategoryID,0.8
+Table_AssetLifecycleLedger,LifecycleID,Products,CategoryID,0.8
+Table_AssetLifecycleLedger,LifecycleID,Region,RegionID,0.4
+Table_AssetLifecycleLedger,SourcePKID,Region,RegionID,0.4
+Table_AssetLifecycleLedger,LifecycleID,Territories,RegionID,0.4
+Table_AssetLifecycleLedger,SourcePKID,Territories,RegionID,0.4
+Table_AssetLifecycleLedger,SourcePKID,Categories,CategoryID,0.38461538461538464
+Table_AssetLifecycleLedger,SourcePKID,Products,CategoryID,0.38461538461538464
+Table_AssetLifecycleLedger,SourcePKID,EmployeeTerritories,EmployeeID,0.35714285714285715
+Table_AssetLifecycleLedger,SourcePKID,Employees,EmployeeID,0.35714285714285715
+Table_AssetLifecycleLedger,ReferenceName,Employees,LastName,0.35714285714285715
+Table_AssetLifecycleLedger,SourcePKID,Orders,EmployeeID,0.35714285714285715
+Table_AssetLifecycleLedger,LifecycleID,Products,SupplierID,0.3448275862068966
+Table_AssetLifecycleLedger,SourcePKID,Products,SupplierID,0.3448275862068966
+Table_AssetLifecycleLedger,LifecycleID,Suppliers,SupplierID,0.3448275862068966
+Table_AssetLifecycleLedger,SourcePKID,Suppliers,SupplierID,0.3448275862068966
+Table_AssetLifecycleLedger,LifecycleID,Orders,ShipVia,0.3
+Table_AssetLifecycleLedger,SourcePKID,Orders,ShipVia,0.3
+Table_AssetLifecycleLedger,LifecycleID,Shippers,ShipperID,0.3
+Table_AssetLifecycleLedger,SourcePKID,Shippers,ShipperID,0.3
+Table_AssetLifecycleLedger,LifecycleID,Order Details,Quantity,0.21739130434782608
+Table_AssetLifecycleLedger,SourcePKID,Order Details,Quantity,0.19148936170212766
+Table_AssetLifecycleLedger,ReferenceName,Suppliers,CompanyName,0.14705882352941177
+Table_AssetLifecycleLedger,LifecycleID,Products,ReorderLevel,0.13333333333333333
+Table_AssetLifecycleLedger,LifecycleID,Order Details,ProductID,0.12987012987012986
+Table_AssetLifecycleLedger,SourcePKID,Order Details,ProductID,0.12987012987012986
+Table_AssetLifecycleLedger,LifecycleID,Products,ProductID,0.12987012987012986
+Table_AssetLifecycleLedger,SourcePKID,Products,ProductID,0.12987012987012986
+Table_AssetLifecycleLedger,LifecycleID,Products,UnitsInStock,0.10909090909090909
+Table_AssetLifecycleLedger,SourcePKID,Products,UnitsInStock,0.10909090909090909
+Table_AssetLifecycleLedger,LifecycleID,Products,UnitsOnOrder,0.05263157894736842
+Table_AssetLifecycleLedger,UtilizationScore,Order Details,UnitPrice,0.008130081300813009

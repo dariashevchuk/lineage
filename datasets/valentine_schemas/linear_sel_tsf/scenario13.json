@@ -1,0 +1,227 @@
+[
+  {
+    "name": "##TempEcoComplianceBuffer",
+    "kind": "temp",
+    "scenario": "linear_sel_tsf/scenario13",
+    "columns": [
+      {
+        "name": "TempID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "ProductName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "EnergySurcharge",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "RecyclingFee",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "Final_EcoComplianceReport",
+    "kind": "table",
+    "scenario": "linear_sel_tsf/scenario13",
+    "columns": [
+      {
+        "name": "ReportID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "ProductName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "TotalEnergySurcharge",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "TotalRecyclingFee",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "ComplianceStatus",
+        "sql_type": "varchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "Table_DairySurcharges",
+    "kind": "table",
+    "scenario": "linear_sel_tsf/scenario13",
+    "columns": [
+      {
+        "name": "SurchargeID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "OriginalProductID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "ProductName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "UnitsInStock",
+        "sql_type": "smallint",
+        "max_length": null,
+        "precision": 5,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "EnergySurcharge",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "RecyclingFee",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "vw_EnergyMetrics",
+    "kind": "view",
+    "scenario": "linear_sel_tsf/scenario13",
+    "columns": [
+      {
+        "name": "ProductID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": false,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "ProductName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": false,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "CategoryID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "UnitsInStock",
+        "sql_type": "smallint",
+        "max_length": null,
+        "precision": 5,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "EnergySurcharge",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "RecyclingFee",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

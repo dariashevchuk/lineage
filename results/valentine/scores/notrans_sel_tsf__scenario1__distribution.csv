@@ -1,0 +1,56 @@
+table_1,column_1,table_2,column_2,score
+vw_TerritoryMirror,TerritoryID,Territories,TerritoryID,1.0
+Final_TerritoryAssignmentReport,TerritoryName,##TempTerritoryBuffer,Description,1.0
+Table_Region1_Territories,Description,##TempTerritoryBuffer,Description,1.0
+Final_TerritoryAssignmentReport,TerritoryName,Table_Region1_Territories,Description,1.0
+vw_TerritoryMirror,TerritoryDescription,Territories,TerritoryDescription,1.0
+vw_TerritoryMirror,RegionID,Territories,RegionID,1.0
+##TempTerritoryBuffer,TempID,Products,ProductID,1.0
+Final_TerritoryAssignmentReport,ReportID,Products,ProductID,1.0
+vw_TerritoryMirror,TerritoryID,EmployeeTerritories,TerritoryID,0.9822179591235897
+##TempTerritoryBuffer,TempID,Order Details,ProductID,0.978456945876058
+##TempTerritoryBuffer,TempID,Orders,Freight,0.9753344245638371
+vw_TerritoryMirror,RegionID,Shippers,ShipperID,0.9714285714284605
+##TempTerritoryBuffer,TempID,Order Details,UnitPrice,0.9702842866332838
+Final_TerritoryAssignmentReport,ReportID,Orders,Freight,0.9568291128241364
+Final_TerritoryAssignmentReport,ReportID,Order Details,ProductID,0.9493086440694383
+vw_TerritoryMirror,RegionID,Region,RegionID,0.943952802359882
+vw_TerritoryMirror,RegionID,Orders,ShipVia,0.9310963753304571
+Final_TerritoryAssignmentReport,ReportID,Products,UnitPrice,0.9282836422243957
+##TempTerritoryBuffer,TempID,Products,UnitPrice,0.9251323234168548
+##TempTerritoryBuffer,Description,Territories,TerritoryDescription,0.9222686001981347
+vw_TerritoryMirror,TerritoryDescription,##TempTerritoryBuffer,Description,0.9222686001981347
+Final_TerritoryAssignmentReport,TerritoryName,Territories,TerritoryDescription,0.9222686001981347
+Final_TerritoryAssignmentReport,TerritoryName,vw_TerritoryMirror,TerritoryDescription,0.9222686001981347
+Table_Region1_Territories,Description,Territories,TerritoryDescription,0.9222686001981347
+Table_Region1_Territories,Description,vw_TerritoryMirror,TerritoryDescription,0.9222686001981347
+Table_Region1_Territories,OriginalTerritoryID,Territories,TerritoryID,0.9096762436977419
+Table_Region1_Territories,OriginalTerritoryID,vw_TerritoryMirror,TerritoryID,0.9096762436977419
+Final_TerritoryAssignmentReport,ReportID,Order Details,UnitPrice,0.8914437320360952
+##TempTerritoryBuffer,TempID,Products,UnitsInStock,0.8897939121585212
+Table_Region1_Territories,LocalID,Products,SupplierID,0.8836756944908996
+Final_TerritoryAssignmentReport,ReportID,Order Details,Quantity,0.8717284172492591
+Final_TerritoryAssignmentReport,ReportID,Products,UnitsInStock,0.8708423326137641
+Table_Region1_Territories,LocalID,Products,ReorderLevel,0.8646754617413689
+Table_Region1_Territories,LocalID,Products,UnitsOnOrder,0.864214046822784
+##TempTerritoryBuffer,TempID,Order Details,Quantity,0.8622160070115121
+Table_Region1_Territories,LocalID,Suppliers,SupplierID,0.861168019829577
+##TempTerritoryBuffer,TempID,Products,ReorderLevel,0.83690519433361
+##TempTerritoryBuffer,TempID,Products,UnitsOnOrder,0.832670762558805
+Table_Region1_Territories,LocalID,Order Details,Quantity,0.8287468013382037
+##TempTerritoryBuffer,TempID,Suppliers,SupplierID,0.8176591667259631
+Table_Region1_Territories,LocalID,Order Details,UnitPrice,0.8064001205044704
+##TempTerritoryBuffer,TempID,Products,SupplierID,0.8027874564461362
+Table_Region1_Territories,OriginalTerritoryID,EmployeeTerritories,TerritoryID,0.7894395152564817
+Final_TerritoryAssignmentReport,ReportID,Products,UnitsOnOrder,0.7788388405307864
+Table_Region1_Territories,LocalID,Products,UnitPrice,0.7728146026690489
+Table_Region1_Territories,LocalID,Products,UnitsInStock,0.7696097213859493
+Table_Region1_Territories,LocalID,Orders,Freight,0.7691209445241568
+Table_Region1_Territories,LocalID,Products,ProductID,0.7265123226287441
+Table_Region1_Territories,LocalID,Order Details,ProductID,0.7022824178578273
+Final_TerritoryAssignmentReport,ReportID,##TempTerritoryBuffer,TempID,0.0
+Table_Region1_Territories,LocalID,##TempTerritoryBuffer,TempID,0.0
+Final_TerritoryAssignmentReport,ReportID,Products,ReorderLevel,0.0
+Final_TerritoryAssignmentReport,ReportID,Products,SupplierID,0.0
+Final_TerritoryAssignmentReport,ReportID,Suppliers,SupplierID,0.0
+Final_TerritoryAssignmentReport,ReportID,Table_Region1_Territories,LocalID,0.0

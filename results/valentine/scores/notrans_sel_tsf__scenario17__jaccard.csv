@@ -1,0 +1,25 @@
+table_1,column_1,table_2,column_2,score
+vw_VeteranEmployees,EmployeeID,Orders,ShipVia,1.0
+vw_VeteranEmployees,EmployeeID,Shippers,ShipperID,1.0
+vw_VeteranEmployees,EmployeeID,Region,RegionID,0.75
+vw_VeteranEmployees,EmployeeID,Territories,RegionID,0.75
+vw_VeteranEmployees,City,Employees,City,0.6
+vw_VeteranEmployees,EmployeeID,Categories,CategoryID,0.375
+vw_VeteranEmployees,HireDate,Employees,HireDate,0.375
+vw_VeteranEmployees,EmployeeID,Products,CategoryID,0.375
+vw_VeteranEmployees,EmployeeID,EmployeeTerritories,EmployeeID,0.3333333333333333
+vw_VeteranEmployees,EmployeeID,Employees,EmployeeID,0.3333333333333333
+vw_VeteranEmployees,FirstName,Employees,FirstName,0.3333333333333333
+vw_VeteranEmployees,LastName,Employees,LastName,0.3333333333333333
+vw_VeteranEmployees,EmployeeID,Orders,EmployeeID,0.3333333333333333
+vw_VeteranEmployees,EmployeeID,Products,SupplierID,0.10344827586206896
+vw_VeteranEmployees,EmployeeID,Suppliers,SupplierID,0.10344827586206896
+vw_VeteranEmployees,EmployeeID,Order Details,Quantity,0.06521739130434782
+vw_VeteranEmployees,EmployeeID,Order Details,ProductID,0.03896103896103896
+vw_VeteranEmployees,EmployeeID,Products,ProductID,0.03896103896103896
+vw_VeteranEmployees,City,Customers,City,0.02857142857142857
+vw_VeteranEmployees,City,Orders,ShipCity,0.028169014084507043
+vw_VeteranEmployees,EmployeeID,Products,UnitsInStock,0.018867924528301886
+vw_VeteranEmployees,HireDate,Orders,ShippedDate,0.015503875968992248
+vw_VeteranEmployees,HireDate,Orders,RequiredDate,0.013215859030837005
+vw_VeteranEmployees,HireDate,Orders,OrderDate,0.0125

@@ -1,0 +1,42 @@
+table_1,column_1,table_2,column_2,score
+vw_CryogenicMaterialMetrics,UnitPrice,Products,UnitPrice,0.7611125815998424
+vw_CryogenicMaterialMetrics,SupplierID,Suppliers,SupplierID,0.675
+vw_CryogenicMaterialMetrics,UnitPrice,Order Details,UnitPrice,0.6659229403079794
+vw_CryogenicMaterialMetrics,ProductName,Products,ProductName,0.6351007223129272
+vw_CryogenicMaterialMetrics,ProductID,Products,ProductID,0.625
+vw_CryogenicMaterialMetrics,SupplierID,Products,SupplierID,0.625
+vw_CryogenicMaterialMetrics,ProductID,Territories,RegionID,0.625
+vw_CryogenicMaterialMetrics,SupplierID,Categories,CategoryID,0.618421052631579
+vw_CryogenicMaterialMetrics,SupplierID,Employees,EmployeeID,0.6
+vw_CryogenicMaterialMetrics,ProductID,Order Details,ProductID,0.5687438180019783
+vw_CryogenicMaterialMetrics,SupplierID,Region,RegionID,0.5166666467984518
+vw_CryogenicMaterialMetrics,ProductID,Orders,ShipVia,0.495243757431629
+vw_CryogenicMaterialMetrics,ProductID,Orders,EmployeeID,0.48365041617122473
+vw_CryogenicMaterialMetrics,SupplierID,EmployeeTerritories,EmployeeID,0.4666666666666667
+vw_CryogenicMaterialMetrics,SupplierID,Orders,EmployeeID,0.4652199762187872
+vw_CryogenicMaterialMetrics,ProductID,Shippers,ShipperID,0.4642857142857143
+vw_CryogenicMaterialMetrics,ProductID,EmployeeTerritories,EmployeeID,0.45
+vw_CryogenicMaterialMetrics,ProductID,Region,RegionID,0.45
+vw_CryogenicMaterialMetrics,ProductName,Suppliers,CompanyName,0.26727194488048556
+vw_CryogenicMaterialMetrics,ConductanceFactor,Suppliers,PostalCode,0.2612790003418922
+vw_CryogenicMaterialMetrics,ConductanceFactor,Customers,PostalCode,0.2590551423554373
+vw_CryogenicMaterialMetrics,ProductName,Customers,ContactName,0.25727660165113564
+vw_CryogenicMaterialMetrics,ProductName,Categories,CategoryName,0.25
+vw_CryogenicMaterialMetrics,ProductID,Customers,CustomerID,0.25
+vw_CryogenicMaterialMetrics,ProductName,Customers,CompanyName,0.25
+vw_CryogenicMaterialMetrics,SupplierID,Customers,CustomerID,0.25
+vw_CryogenicMaterialMetrics,DecayIndex,Customers,CustomerID,0.25
+vw_CryogenicMaterialMetrics,DecayIndex,EmployeeTerritories,TerritoryID,0.25
+vw_CryogenicMaterialMetrics,ProductName,Employees,LastName,0.25
+vw_CryogenicMaterialMetrics,ProductName,Employees,FirstName,0.25
+vw_CryogenicMaterialMetrics,ConductanceFactor,Employees,PostalCode,0.25
+vw_CryogenicMaterialMetrics,SupplierID,Order Details,OrderID,0.25
+vw_CryogenicMaterialMetrics,ProductName,Orders,ShipName,0.25
+vw_CryogenicMaterialMetrics,DecayIndex,Orders,OrderID,0.25
+vw_CryogenicMaterialMetrics,DecayIndex,Orders,CustomerID,0.25
+vw_CryogenicMaterialMetrics,ProductName,Shippers,CompanyName,0.25
+vw_CryogenicMaterialMetrics,ProductName,Suppliers,ContactName,0.25
+vw_CryogenicMaterialMetrics,DecayIndex,Territories,TerritoryID,0.25
+vw_CryogenicMaterialMetrics,ConductanceFactor,Orders,ShipPostalCode,0.2086680314256617
+vw_CryogenicMaterialMetrics,UnitPrice,Employees,ReportsTo,0.1579560355136269
+vw_CryogenicMaterialMetrics,UnitPrice,Orders,Freight,0.06194936307800511

@@ -1,0 +1,90 @@
+table_1,column_1,table_2,column_2,score
+Final_CustomsComplianceReport,ProductName,##TempImportBuffer,ProductName,1.0
+Table_ForeignImports,ProductName,##TempImportBuffer,ProductName,1.0
+Final_CustomsComplianceReport,ProductName,Table_ForeignImports,ProductName,1.0
+Final_CustomsComplianceReport,TotalImportDuty,##TempImportBuffer,ImportDuty,1.0
+Table_ForeignImports,ImportDuty,##TempImportBuffer,ImportDuty,1.0
+Final_CustomsComplianceReport,TotalImportDuty,Table_ForeignImports,ImportDuty,1.0
+Final_CustomsComplianceReport,TotalWholesaleTariff,##TempImportBuffer,WholesaleTariff,1.0
+Table_ForeignImports,WholesaleTariff,##TempImportBuffer,WholesaleTariff,1.0
+Final_CustomsComplianceReport,TotalWholesaleTariff,Table_ForeignImports,WholesaleTariff,1.0
+Table_ForeignImports,ImportID,Shippers,ShipperID,1.0
+Table_ForeignImports,ImportID,Territories,RegionID,1.0
+##TempImportBuffer,TempID,Categories,CategoryID,1.0
+##TempImportBuffer,TempID,EmployeeTerritories,EmployeeID,1.0
+##TempImportBuffer,TempID,Employees,EmployeeID,1.0
+##TempImportBuffer,TempID,Orders,EmployeeID,1.0
+##TempImportBuffer,TempID,Products,CategoryID,1.0
+Final_CustomsComplianceReport,ReportID,Orders,EmployeeID,1.0
+Final_CustomsComplianceReport,ReportID,Products,CategoryID,1.0
+Final_CustomsComplianceReport,ReportID,vw_ImportTariffMetrics,SupplierID,1.0
+Table_ForeignImports,OriginalProductID,vw_ImportTariffMetrics,ProductID,1.0
+vw_ImportTariffMetrics,WholesaleTariff,##TempImportBuffer,WholesaleTariff,0.9534450651769087
+Final_CustomsComplianceReport,TotalWholesaleTariff,vw_ImportTariffMetrics,WholesaleTariff,0.9534450651769087
+Table_ForeignImports,WholesaleTariff,vw_ImportTariffMetrics,WholesaleTariff,0.9534450651769087
+vw_ImportTariffMetrics,ProductName,Products,ProductName,0.9397217928903556
+Table_ForeignImports,UnitPrice,vw_ImportTariffMetrics,UnitPrice,0.9360146252285192
+vw_ImportTariffMetrics,UnitPrice,Products,UnitPrice,0.927819971870892
+vw_ImportTariffMetrics,ImportDuty,##TempImportBuffer,ImportDuty,0.927536231884058
+Final_CustomsComplianceReport,TotalImportDuty,vw_ImportTariffMetrics,ImportDuty,0.927536231884058
+Table_ForeignImports,ImportDuty,vw_ImportTariffMetrics,ImportDuty,0.927536231884058
+vw_ImportTariffMetrics,UnitPrice,Order Details,Quantity,0.9187691043339592
+vw_ImportTariffMetrics,UnitPrice,Products,UnitsInStock,0.9135921194553492
+vw_ImportTariffMetrics,ProductID,Order Details,Quantity,0.9064096465284237
+vw_ImportTariffMetrics,ProductID,Order Details,UnitPrice,0.9011222999784534
+vw_ImportTariffMetrics,UnitPrice,Suppliers,SupplierID,0.8971214017519603
+vw_ImportTariffMetrics,UnitPrice,Order Details,UnitPrice,0.8876060942268311
+vw_ImportTariffMetrics,ProductID,Products,UnitPrice,0.8875924351201986
+vw_ImportTariffMetrics,UnitPrice,Products,SupplierID,0.8817079087819656
+vw_ImportTariffMetrics,UnitPrice,Products,ProductID,0.8688972650455425
+Table_ForeignImports,UnitPrice,Products,UnitsInStock,0.8627354727862446
+vw_ImportTariffMetrics,ProductID,Products,UnitsInStock,0.856993087979149
+Table_ForeignImports,ImportID,Region,RegionID,0.8566648075852976
+vw_ImportTariffMetrics,UnitPrice,Orders,Freight,0.8548284206518182
+vw_ImportTariffMetrics,ProductID,Suppliers,SupplierID,0.848133467432125
+Table_ForeignImports,UnitPrice,Order Details,Quantity,0.8478071617881564
+vw_ImportTariffMetrics,ProductID,Products,SupplierID,0.8456616329663025
+vw_ImportTariffMetrics,UnitPrice,Order Details,ProductID,0.8445096817003135
+vw_ImportTariffMetrics,SupplierID,EmployeeTerritories,EmployeeID,0.8415841584155916
+Table_ForeignImports,OriginalProductID,Products,UnitsOnOrder,0.8405985686403044
+Table_ForeignImports,UnitPrice,Products,ProductID,0.8395615776301768
+vw_ImportTariffMetrics,ProductID,Products,UnitsOnOrder,0.8362459546922297
+Final_CustomsComplianceReport,ReportID,EmployeeTerritories,EmployeeID,0.8350877192979937
+Table_ForeignImports,UnitPrice,Products,UnitPrice,0.8344886909878623
+vw_ImportTariffMetrics,ProductID,Products,ProductID,0.8329480263722668
+Table_ForeignImports,UnitPrice,Orders,Freight,0.8328679068414474
+Table_ForeignImports,ImportID,Orders,ShipVia,0.8313301282051699
+vw_ImportTariffMetrics,ProductID,Orders,Freight,0.8266005769818505
+Final_CustomsComplianceReport,ReportID,Employees,EmployeeID,0.8205128205128205
+vw_ImportTariffMetrics,UnitPrice,Products,ReorderLevel,0.8201356748876735
+Table_ForeignImports,UnitPrice,Order Details,ProductID,0.8200722444594709
+Table_ForeignImports,OriginalProductID,Order Details,Quantity,0.8196151040786791
+vw_ImportTariffMetrics,UnitPrice,Products,UnitsOnOrder,0.8104378371594212
+Table_ForeignImports,OriginalProductID,Products,SupplierID,0.805925137484612
+vw_ImportTariffMetrics,ProductID,Order Details,ProductID,0.8052455999080645
+Table_ForeignImports,UnitPrice,Order Details,UnitPrice,0.8016171598629643
+Table_ForeignImports,OriginalProductID,Suppliers,SupplierID,0.8007149240395955
+Final_CustomsComplianceReport,ReportID,Categories,CategoryID,0.7966214714379161
+vw_ImportTariffMetrics,SupplierID,Employees,EmployeeID,0.7960199004975124
+vw_ImportTariffMetrics,ProductID,Products,ReorderLevel,0.794985250737265
+vw_ImportTariffMetrics,SupplierID,Orders,EmployeeID,0.7902709253010565
+Table_ForeignImports,OriginalProductID,Order Details,UnitPrice,0.78883097268517
+Table_ForeignImports,UnitPrice,Products,UnitsOnOrder,0.7755102040813479
+Table_ForeignImports,UnitPrice,Suppliers,SupplierID,0.7666310160426968
+Table_ForeignImports,OriginalProductID,Products,ReorderLevel,0.7639971651310845
+Table_ForeignImports,OriginalProductID,Products,UnitsInStock,0.7620183187902111
+Table_ForeignImports,OriginalProductID,Orders,Freight,0.7575945398848435
+Table_ForeignImports,OriginalProductID,Products,UnitPrice,0.7567567567565113
+vw_ImportTariffMetrics,SupplierID,Categories,CategoryID,0.7520879674316625
+Table_ForeignImports,UnitPrice,Products,SupplierID,0.7478189300411324
+vw_ImportTariffMetrics,SupplierID,Products,CategoryID,0.7421340629275067
+Table_ForeignImports,UnitPrice,Products,ReorderLevel,0.7320882852293791
+Table_ForeignImports,OriginalProductID,Products,ProductID,0.7270553064272534
+Table_ForeignImports,OriginalProductID,Order Details,ProductID,0.7051949360285557
+Final_CustomsComplianceReport,ReportID,Employees,ReportsTo,0.6215139442232462
+vw_ImportTariffMetrics,SupplierID,Employees,ReportsTo,0.6215139442232462
+##TempImportBuffer,TempID,Employees,ReportsTo,0.0
+Final_CustomsComplianceReport,ReportID,##TempImportBuffer,TempID,0.0
+vw_ImportTariffMetrics,SupplierID,##TempImportBuffer,TempID,0.0
+Table_ForeignImports,OriginalProductID,vw_ImportTariffMetrics,UnitPrice,0.0
+Table_ForeignImports,UnitPrice,vw_ImportTariffMetrics,ProductID,0.0

@@ -1,0 +1,11 @@
+table_1,column_1,table_2,column_2,score
+Table_SupplierInventoryLedger,InventoryAuditID,Territories,RegionID,1.0
+Table_SupplierInventoryLedger,SupplierID,Territories,RegionID,1.0
+Table_SupplierInventoryLedger,SupplierID,Region,RegionID,0.8178913738019169
+Table_SupplierInventoryLedger,SupplierID,Orders,ShipVia,0.804575416828267
+Table_SupplierInventoryLedger,InventoryAuditID,Shippers,ShipperID,0.8
+Table_SupplierInventoryLedger,SupplierID,Shippers,ShipperID,0.8
+Table_SupplierInventoryLedger,ProductName,Products,ProductName,0.7987519500780031
+Table_SupplierInventoryLedger,CompanyName,Suppliers,CompanyName,0.7894273127750634
+Table_SupplierInventoryLedger,InventoryAuditID,Region,RegionID,0.7500000000001875
+Table_SupplierInventoryLedger,InventoryAuditID,Orders,ShipVia,0.7128134661628612

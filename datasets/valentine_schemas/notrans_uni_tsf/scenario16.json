@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Table_MonetaryAuditLedger",
+    "kind": "table",
+    "scenario": "notrans_uni_tsf/scenario16",
+    "columns": [
+      {
+        "name": "LedgerID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "SourceContext",
+        "sql_type": "varchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "OriginalEntityID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "RawMonetaryValue",
+        "sql_type": "money",
+        "max_length": null,
+        "precision": 19,
+        "scale": 4,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

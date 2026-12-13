@@ -1,0 +1,6 @@
+table_1,column_1,table_2,column_2,score
+Table_CarbonImpactLedger,SourcePKID,Orders,OrderID,0.9917496720899898
+Table_CarbonImpactLedger,SourcePKID,Order Details,OrderID,0.9895804374150392
+Table_CarbonImpactLedger,EntityLabel,Orders,ShipName,0.9818266804301319
+Table_CarbonImpactLedger,EntityLabel,Customers,CompanyName,0.9726816855027391
+Table_CarbonImpactLedger,EntityLabel,Employees,LastName,0.7881875935042362

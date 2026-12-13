@@ -1,0 +1,142 @@
+table_1,column_1,table_2,column_2,score
+Final_EcoComplianceReport,ProductName,Table_DairySurcharges,ProductName,1.0
+Final_EcoComplianceReport,TotalEnergySurcharge,Table_DairySurcharges,EnergySurcharge,1.0
+Final_EcoComplianceReport,TotalRecyclingFee,Table_DairySurcharges,RecyclingFee,1.0
+Final_EcoComplianceReport,ProductName,##TempEcoComplianceBuffer,ProductName,1.0
+Final_EcoComplianceReport,TotalEnergySurcharge,##TempEcoComplianceBuffer,EnergySurcharge,1.0
+Final_EcoComplianceReport,TotalRecyclingFee,##TempEcoComplianceBuffer,RecyclingFee,1.0
+Table_DairySurcharges,ProductName,##TempEcoComplianceBuffer,ProductName,1.0
+Table_DairySurcharges,EnergySurcharge,##TempEcoComplianceBuffer,EnergySurcharge,1.0
+Table_DairySurcharges,RecyclingFee,##TempEcoComplianceBuffer,RecyclingFee,1.0
+Table_DairySurcharges,SurchargeID,EmployeeTerritories,EmployeeID,1.0
+Table_DairySurcharges,SurchargeID,Employees,EmployeeID,1.0
+Table_DairySurcharges,SurchargeID,Orders,EmployeeID,1.0
+vw_EnergyMetrics,CategoryID,Categories,CategoryID,1.0
+vw_EnergyMetrics,CategoryID,Products,CategoryID,1.0
+vw_EnergyMetrics,UnitsInStock,Products,UnitsInStock,0.9803921568627451
+vw_EnergyMetrics,ProductID,Order Details,ProductID,0.935064935064935
+vw_EnergyMetrics,ProductID,Products,ProductID,0.935064935064935
+vw_EnergyMetrics,ProductName,Products,ProductName,0.935064935064935
+Table_DairySurcharges,SurchargeID,vw_EnergyMetrics,CategoryID,0.8888888888888888
+Table_DairySurcharges,SurchargeID,Categories,CategoryID,0.8888888888888888
+Table_DairySurcharges,SurchargeID,Products,CategoryID,0.8888888888888888
+vw_EnergyMetrics,CategoryID,EmployeeTerritories,EmployeeID,0.8888888888888888
+vw_EnergyMetrics,CategoryID,Employees,EmployeeID,0.8888888888888888
+vw_EnergyMetrics,CategoryID,Orders,EmployeeID,0.8888888888888888
+vw_EnergyMetrics,ProductID,Order Details,Quantity,0.5128205128205128
+vw_EnergyMetrics,CategoryID,Region,RegionID,0.5
+vw_EnergyMetrics,CategoryID,Territories,RegionID,0.5
+Table_DairySurcharges,SurchargeID,Region,RegionID,0.4444444444444444
+Table_DairySurcharges,SurchargeID,Territories,RegionID,0.4444444444444444
+vw_EnergyMetrics,UnitsInStock,Order Details,ProductID,0.4111111111111111
+vw_EnergyMetrics,UnitsInStock,Products,ProductID,0.4111111111111111
+vw_EnergyMetrics,CategoryID,Orders,ShipVia,0.375
+vw_EnergyMetrics,CategoryID,Shippers,ShipperID,0.375
+vw_EnergyMetrics,ProductID,Products,UnitsInStock,0.3516483516483517
+vw_EnergyMetrics,ProductID,Products,SupplierID,0.3466666666666667
+vw_EnergyMetrics,ProductID,Suppliers,SupplierID,0.3466666666666667
+vw_EnergyMetrics,UnitsInStock,Products,SupplierID,0.3389830508474576
+vw_EnergyMetrics,UnitsInStock,Suppliers,SupplierID,0.3389830508474576
+Table_DairySurcharges,SurchargeID,Orders,ShipVia,0.3333333333333333
+Table_DairySurcharges,SurchargeID,Shippers,ShipperID,0.3333333333333333
+vw_EnergyMetrics,UnitsInStock,Order Details,Quantity,0.3150684931506849
+Final_EcoComplianceReport,ReportID,Products,SupplierID,0.3103448275862069
+Final_EcoComplianceReport,ReportID,Suppliers,SupplierID,0.3103448275862069
+Table_DairySurcharges,SurchargeID,Products,SupplierID,0.3103448275862069
+Table_DairySurcharges,SurchargeID,Suppliers,SupplierID,0.3103448275862069
+##TempEcoComplianceBuffer,TempID,Products,SupplierID,0.3103448275862069
+##TempEcoComplianceBuffer,TempID,Suppliers,SupplierID,0.3103448275862069
+vw_EnergyMetrics,CategoryID,Products,SupplierID,0.27586206896551724
+vw_EnergyMetrics,CategoryID,Suppliers,SupplierID,0.27586206896551724
+Final_EcoComplianceReport,ReportID,Table_DairySurcharges,UnitsInStock,0.21428571428571427
+Table_DairySurcharges,SurchargeID,Order Details,Quantity,0.1956521739130435
+vw_EnergyMetrics,CategoryID,Order Details,Quantity,0.17391304347826086
+##TempEcoComplianceBuffer,TempID,Order Details,Quantity,0.1702127659574468
+Final_EcoComplianceReport,TotalEnergySurcharge,vw_EnergyMetrics,EnergySurcharge,0.16
+Final_EcoComplianceReport,TotalRecyclingFee,vw_EnergyMetrics,RecyclingFee,0.16
+Table_DairySurcharges,UnitsInStock,vw_EnergyMetrics,UnitsInStock,0.16
+Table_DairySurcharges,EnergySurcharge,vw_EnergyMetrics,EnergySurcharge,0.16
+Table_DairySurcharges,RecyclingFee,vw_EnergyMetrics,RecyclingFee,0.16
+vw_EnergyMetrics,EnergySurcharge,##TempEcoComplianceBuffer,EnergySurcharge,0.16
+vw_EnergyMetrics,RecyclingFee,##TempEcoComplianceBuffer,RecyclingFee,0.16
+Final_EcoComplianceReport,ReportID,vw_EnergyMetrics,UnitsInStock,0.1568627450980392
+Table_DairySurcharges,UnitsInStock,Products,UnitsInStock,0.1568627450980392
+Table_DairySurcharges,UnitsInStock,Products,SupplierID,0.15625
+Table_DairySurcharges,UnitsInStock,Suppliers,SupplierID,0.15625
+Final_EcoComplianceReport,ReportID,Products,UnitsInStock,0.15384615384615385
+Final_EcoComplianceReport,ReportID,Products,ReorderLevel,0.14285714285714285
+##TempEcoComplianceBuffer,TempID,Products,ReorderLevel,0.14285714285714285
+Final_EcoComplianceReport,ReportID,vw_EnergyMetrics,ProductID,0.125
+Final_EcoComplianceReport,ProductName,vw_EnergyMetrics,ProductName,0.125
+Table_DairySurcharges,OriginalProductID,vw_EnergyMetrics,ProductID,0.125
+Table_DairySurcharges,ProductName,vw_EnergyMetrics,ProductName,0.125
+Table_DairySurcharges,OriginalProductID,##TempEcoComplianceBuffer,TempID,0.125
+vw_EnergyMetrics,ProductName,##TempEcoComplianceBuffer,ProductName,0.125
+Final_EcoComplianceReport,ReportID,Order Details,ProductID,0.11688311688311688
+Final_EcoComplianceReport,ReportID,Products,ProductID,0.11688311688311688
+Final_EcoComplianceReport,ProductName,Products,ProductName,0.11688311688311688
+Table_DairySurcharges,SurchargeID,Order Details,ProductID,0.11688311688311688
+Table_DairySurcharges,OriginalProductID,Order Details,ProductID,0.11688311688311688
+Table_DairySurcharges,SurchargeID,Products,ProductID,0.11688311688311688
+Table_DairySurcharges,OriginalProductID,Products,ProductID,0.11688311688311688
+Table_DairySurcharges,ProductName,Products,ProductName,0.11688311688311688
+##TempEcoComplianceBuffer,TempID,Order Details,ProductID,0.11688311688311688
+##TempEcoComplianceBuffer,TempID,Products,ProductID,0.11688311688311688
+##TempEcoComplianceBuffer,ProductName,Products,ProductName,0.11688311688311688
+vw_EnergyMetrics,UnitsInStock,##TempEcoComplianceBuffer,TempID,0.11320754716981132
+##TempEcoComplianceBuffer,TempID,Products,UnitsInStock,0.1111111111111111
+Table_DairySurcharges,SurchargeID,vw_EnergyMetrics,ProductID,0.1095890410958904
+vw_EnergyMetrics,ProductID,##TempEcoComplianceBuffer,TempID,0.1095890410958904
+vw_EnergyMetrics,ProductID,EmployeeTerritories,EmployeeID,0.1095890410958904
+vw_EnergyMetrics,ProductID,Employees,EmployeeID,0.1095890410958904
+vw_EnergyMetrics,ProductID,Orders,EmployeeID,0.1095890410958904
+vw_EnergyMetrics,CategoryID,Order Details,ProductID,0.1038961038961039
+vw_EnergyMetrics,CategoryID,Products,ProductID,0.1038961038961039
+Table_DairySurcharges,OriginalProductID,Order Details,Quantity,0.1
+vw_EnergyMetrics,UnitsInStock,Products,ReorderLevel,0.09615384615384616
+vw_EnergyMetrics,ProductID,Categories,CategoryID,0.0958904109589041
+vw_EnergyMetrics,ProductID,Products,CategoryID,0.0958904109589041
+vw_EnergyMetrics,ProductID,Products,UnitsOnOrder,0.09333333333333334
+Table_DairySurcharges,SurchargeID,vw_EnergyMetrics,UnitsInStock,0.09259259259259259
+vw_EnergyMetrics,UnitsInStock,EmployeeTerritories,EmployeeID,0.09259259259259259
+vw_EnergyMetrics,UnitsInStock,Employees,EmployeeID,0.09259259259259259
+vw_EnergyMetrics,UnitsInStock,Orders,EmployeeID,0.09259259259259259
+Table_DairySurcharges,SurchargeID,Products,UnitsInStock,0.09090909090909091
+Final_EcoComplianceReport,ReportID,Order Details,Quantity,0.0784313725490196
+vw_EnergyMetrics,UnitsInStock,Categories,CategoryID,0.07407407407407407
+vw_EnergyMetrics,UnitsInStock,Products,CategoryID,0.07407407407407407
+vw_EnergyMetrics,CategoryID,Products,UnitsInStock,0.07272727272727272
+vw_EnergyMetrics,CategoryID,Products,ReorderLevel,0.07142857142857142
+vw_EnergyMetrics,ProductID,Products,ReorderLevel,0.06756756756756757
+Table_DairySurcharges,UnitsInStock,vw_EnergyMetrics,ProductID,0.06666666666666667
+Table_DairySurcharges,SurchargeID,Products,ReorderLevel,0.06666666666666667
+Table_DairySurcharges,UnitsInStock,##TempEcoComplianceBuffer,TempID,0.0625
+Table_DairySurcharges,UnitsInStock,EmployeeTerritories,EmployeeID,0.0625
+Table_DairySurcharges,UnitsInStock,Employees,EmployeeID,0.0625
+Table_DairySurcharges,UnitsInStock,Order Details,ProductID,0.0625
+Table_DairySurcharges,UnitsInStock,Orders,EmployeeID,0.0625
+Table_DairySurcharges,UnitsInStock,Products,ProductID,0.0625
+Final_EcoComplianceReport,ReportID,Products,UnitsOnOrder,0.05555555555555555
+Table_DairySurcharges,OriginalProductID,Products,SupplierID,0.05555555555555555
+Table_DairySurcharges,OriginalProductID,Products,UnitsOnOrder,0.05555555555555555
+Table_DairySurcharges,OriginalProductID,Suppliers,SupplierID,0.05555555555555555
+vw_EnergyMetrics,ProductID,Region,RegionID,0.05555555555555555
+vw_EnergyMetrics,ProductID,Territories,RegionID,0.05555555555555555
+##TempEcoComplianceBuffer,TempID,Products,UnitsOnOrder,0.05555555555555555
+Table_DairySurcharges,OriginalProductID,vw_EnergyMetrics,UnitsInStock,0.05357142857142857
+Table_DairySurcharges,OriginalProductID,Products,UnitsInStock,0.05263157894736842
+vw_EnergyMetrics,UnitsInStock,Products,UnitsOnOrder,0.05263157894736842
+vw_EnergyMetrics,ProductID,Orders,ShipVia,0.041666666666666664
+vw_EnergyMetrics,ProductID,Shippers,ShipperID,0.041666666666666664
+Table_DairySurcharges,UnitsInStock,Order Details,Quantity,0.038461538461538464
+vw_EnergyMetrics,UnitsInStock,Region,RegionID,0.038461538461538464
+vw_EnergyMetrics,UnitsInStock,Territories,RegionID,0.038461538461538464
+vw_EnergyMetrics,UnitsInStock,Orders,ShipVia,0.019230769230769232
+vw_EnergyMetrics,UnitsInStock,Shippers,ShipperID,0.019230769230769232
+vw_EnergyMetrics,EnergySurcharge,Products,UnitPrice,0.01818181818181818
+vw_EnergyMetrics,EnergySurcharge,Order Details,UnitPrice,0.012345679012345678
+vw_EnergyMetrics,EnergySurcharge,Orders,Freight,0.009512485136741973
+vw_EnergyMetrics,RecyclingFee,Orders,Freight,0.0071090047393364926
+Final_EcoComplianceReport,TotalEnergySurcharge,Orders,Freight,0.0012406947890818859
+Table_DairySurcharges,EnergySurcharge,Orders,Freight,0.0012406947890818859
+##TempEcoComplianceBuffer,EnergySurcharge,Orders,Freight,0.0012406947890818859

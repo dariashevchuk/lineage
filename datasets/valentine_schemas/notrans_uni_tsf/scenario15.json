@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Table_PredictiveTextDictionary",
+    "kind": "table",
+    "scenario": "notrans_uni_tsf/scenario15",
+    "columns": [
+      {
+        "name": "DictionaryID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "SourceDomain",
+        "sql_type": "varchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "EntityID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "EntityName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

@@ -1,0 +1,62 @@
+table_1,column_1,table_2,column_2,score
+Final_LuxuryPricingRegistry,ItemName,##TempLuxuryBuffer,ProductName,1.0
+Table_Premium_Confections,ProductName,##TempLuxuryBuffer,ProductName,1.0
+Final_LuxuryPricingRegistry,ItemName,Table_Premium_Confections,ProductName,1.0
+Final_LuxuryPricingRegistry,AssessedPenalty,##TempLuxuryBuffer,LuxuryTaxPenalty,1.0
+Table_Premium_Confections,LuxuryTaxPenalty,##TempLuxuryBuffer,LuxuryTaxPenalty,1.0
+vw_LuxuryTaxMetrics,LuxuryTaxPenalty,##TempLuxuryBuffer,LuxuryTaxPenalty,1.0
+Final_LuxuryPricingRegistry,AssessedPenalty,Table_Premium_Confections,LuxuryTaxPenalty,1.0
+Final_LuxuryPricingRegistry,AssessedPenalty,vw_LuxuryTaxMetrics,LuxuryTaxPenalty,1.0
+Table_Premium_Confections,LuxuryTaxPenalty,vw_LuxuryTaxMetrics,LuxuryTaxPenalty,1.0
+Final_LuxuryPricingRegistry,MarketResistance,##TempLuxuryBuffer,SaturationIndex,1.0
+Table_Premium_Confections,SaturationIndex,##TempLuxuryBuffer,SaturationIndex,1.0
+vw_LuxuryTaxMetrics,SaturationIndex,##TempLuxuryBuffer,SaturationIndex,1.0
+Final_LuxuryPricingRegistry,MarketResistance,Table_Premium_Confections,SaturationIndex,1.0
+Final_LuxuryPricingRegistry,MarketResistance,vw_LuxuryTaxMetrics,SaturationIndex,1.0
+Table_Premium_Confections,SaturationIndex,vw_LuxuryTaxMetrics,SaturationIndex,1.0
+##TempLuxuryBuffer,TempID,Orders,ShipVia,1.0
+##TempLuxuryBuffer,TempID,Region,RegionID,1.0
+##TempLuxuryBuffer,TempID,Shippers,ShipperID,1.0
+##TempLuxuryBuffer,TempID,Territories,RegionID,1.0
+Table_Premium_Confections,LuxuryAuditID,Territories,RegionID,1.0
+Final_LuxuryPricingRegistry,ReportID,Orders,EmployeeID,1.0
+Final_LuxuryPricingRegistry,ReportID,Products,CategoryID,1.0
+Final_LuxuryPricingRegistry,ReportID,vw_LuxuryTaxMetrics,CategoryID,1.0
+Table_Premium_Confections,OriginalProductID,vw_LuxuryTaxMetrics,ProductID,1.0
+vw_LuxuryTaxMetrics,ProductName,Products,ProductName,0.9477126911893199
+vw_LuxuryTaxMetrics,CategoryID,Employees,EmployeeID,0.9372384937241003
+vw_LuxuryTaxMetrics,CategoryID,Categories,CategoryID,0.9269764634879453
+vw_LuxuryTaxMetrics,CategoryID,EmployeeTerritories,EmployeeID,0.925212884117142
+vw_LuxuryTaxMetrics,CategoryID,Orders,EmployeeID,0.9239821882947789
+vw_LuxuryTaxMetrics,ProductID,Products,UnitsInStock,0.9219758498911366
+vw_LuxuryTaxMetrics,ProductID,Products,ProductID,0.9046176736279197
+vw_LuxuryTaxMetrics,CategoryID,Products,CategoryID,0.8857142857139061
+vw_LuxuryTaxMetrics,ProductID,Products,UnitPrice,0.8826196319484648
+vw_LuxuryTaxMetrics,ProductID,Suppliers,SupplierID,0.8795811518322766
+vw_LuxuryTaxMetrics,ProductID,Order Details,Quantity,0.8781535096883644
+vw_LuxuryTaxMetrics,ProductID,Order Details,ProductID,0.8751823296520473
+vw_LuxuryTaxMetrics,ProductID,Orders,Freight,0.8688699053699964
+Table_Premium_Confections,OriginalProductID,Order Details,Quantity,0.8416524227464695
+vw_LuxuryTaxMetrics,ProductID,Order Details,UnitPrice,0.8406713121991563
+vw_LuxuryTaxMetrics,ProductID,Products,SupplierID,0.839741219962915
+vw_LuxuryTaxMetrics,ProductID,Products,ReorderLevel,0.8131246464264787
+Table_Premium_Confections,OriginalProductID,Products,UnitPrice,0.8035862203383224
+Table_Premium_Confections,OriginalProductID,Order Details,UnitPrice,0.802167683288323
+Table_Premium_Confections,LuxuryAuditID,Shippers,ShipperID,0.8
+Table_Premium_Confections,OriginalProductID,Products,UnitsOnOrder,0.8
+Table_Premium_Confections,OriginalProductID,Products,UnitsInStock,0.7942156696603758
+Final_LuxuryPricingRegistry,ReportID,Categories,CategoryID,0.7897752313796405
+Final_LuxuryPricingRegistry,ReportID,Employees,EmployeeID,0.7804878048780488
+Table_Premium_Confections,OriginalProductID,Orders,Freight,0.7803351526489608
+vw_LuxuryTaxMetrics,ProductID,Products,UnitsOnOrder,0.7795879665546649
+Table_Premium_Confections,OriginalProductID,Suppliers,SupplierID,0.7755896991993935
+Table_Premium_Confections,OriginalProductID,Products,ProductID,0.7633995134584919
+Table_Premium_Confections,OriginalProductID,Products,SupplierID,0.7600167294017881
+Table_Premium_Confections,LuxuryAuditID,Region,RegionID,0.7500000000001875
+Table_Premium_Confections,OriginalProductID,Order Details,ProductID,0.7459903021260723
+Table_Premium_Confections,OriginalProductID,Products,ReorderLevel,0.7414030261346782
+Final_LuxuryPricingRegistry,ReportID,EmployeeTerritories,EmployeeID,0.7341363102233623
+vw_LuxuryTaxMetrics,CategoryID,Employees,ReportsTo,0.7289719626167543
+Table_Premium_Confections,LuxuryAuditID,Orders,ShipVia,0.7128134661628612
+Final_LuxuryPricingRegistry,ReportID,Employees,ReportsTo,0.6933333333331854
+Table_Premium_Confections,LuxuryAuditID,##TempLuxuryBuffer,TempID,0.0

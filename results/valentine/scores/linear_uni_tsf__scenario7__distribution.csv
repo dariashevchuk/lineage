@@ -1,0 +1,17 @@
+table_1,column_1,table_2,column_2,score
+Table_QualityLoyaltyLedger,Descriptor,Customers,CompanyName,0.9716901139582644
+Table_QualityLoyaltyLedger,Descriptor,Orders,ShipName,0.9664418400931089
+Table_QualityLoyaltyLedger,Descriptor,Products,ProductName,0.9462114580296103
+Table_QualityLoyaltyLedger,SourcePKID,Customers,CustomerID,0.9403872270004942
+Table_QualityLoyaltyLedger,SourcePKID,Orders,CustomerID,0.9345560456646289
+Table_QualityLoyaltyLedger,EntryID,Products,SupplierID,0.8836756944908996
+Table_QualityLoyaltyLedger,EntryID,Products,ReorderLevel,0.8660831324790284
+Table_QualityLoyaltyLedger,EntryID,Products,UnitsOnOrder,0.8653717347621913
+Table_QualityLoyaltyLedger,EntryID,Suppliers,SupplierID,0.861168019829577
+Table_QualityLoyaltyLedger,EntryID,Order Details,Quantity,0.8287468013382037
+Table_QualityLoyaltyLedger,EntryID,Order Details,UnitPrice,0.8064001205044704
+Table_QualityLoyaltyLedger,EntryID,Products,UnitPrice,0.7728146026690489
+Table_QualityLoyaltyLedger,EntryID,Products,UnitsInStock,0.7697782644399813
+Table_QualityLoyaltyLedger,EntryID,Orders,Freight,0.7691209445241568
+Table_QualityLoyaltyLedger,EntryID,Products,ProductID,0.7265123226287441
+Table_QualityLoyaltyLedger,EntryID,Order Details,ProductID,0.7022824178578273

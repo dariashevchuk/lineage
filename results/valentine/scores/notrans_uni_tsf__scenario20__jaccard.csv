@@ -1,0 +1,29 @@
+table_1,column_1,table_2,column_2,score
+Table_TemporalAuditLedger,SystemRecordID,Orders,OrderID,1.0
+Table_TemporalAuditLedger,LoggedTimestamp,Orders,OrderDate,1.0
+Table_TemporalAuditLedger,LoggedTimestamp,Orders,RequiredDate,1.0
+Table_TemporalAuditLedger,LoggedTimestamp,Orders,ShippedDate,0.9979166666666667
+Table_TemporalAuditLedger,SystemRecordID,Order Details,OrderID,0.45542168674698796
+Table_TemporalAuditLedger,AuditLineID,Order Details,ProductID,0.077
+Table_TemporalAuditLedger,AuditLineID,Products,ProductID,0.077
+Table_TemporalAuditLedger,AuditLineID,Products,UnitsInStock,0.04995004995004995
+Table_TemporalAuditLedger,AuditLineID,Order Details,Quantity,0.046
+Table_TemporalAuditLedger,AuditLineID,Products,SupplierID,0.029
+Table_TemporalAuditLedger,AuditLineID,Suppliers,SupplierID,0.029
+Table_TemporalAuditLedger,LoggedTimestamp,Employees,HireDate,0.02702702702702703
+Table_TemporalAuditLedger,AuditLineID,EmployeeTerritories,EmployeeID,0.009
+Table_TemporalAuditLedger,AuditLineID,Employees,EmployeeID,0.009
+Table_TemporalAuditLedger,AuditLineID,Orders,EmployeeID,0.009
+Table_TemporalAuditLedger,AuditLineID,Products,UnitsOnOrder,0.008991008991008992
+Table_TemporalAuditLedger,AuditLineID,Categories,CategoryID,0.008
+Table_TemporalAuditLedger,AuditLineID,Products,CategoryID,0.008
+Table_TemporalAuditLedger,SystemRecordID,Orders,Freight,0.0074211502782931356
+Table_TemporalAuditLedger,AuditLineID,Products,ReorderLevel,0.005994005994005994
+Table_TemporalAuditLedger,LoggedTimestamp,Employees,BirthDate,0.004106776180698152
+Table_TemporalAuditLedger,AuditLineID,Region,RegionID,0.004
+Table_TemporalAuditLedger,AuditLineID,Territories,RegionID,0.004
+Table_TemporalAuditLedger,AuditLineID,Orders,ShipVia,0.003
+Table_TemporalAuditLedger,AuditLineID,Shippers,ShipperID,0.003
+Table_TemporalAuditLedger,AuditLineID,Employees,Extension,0.002982107355864811
+Table_TemporalAuditLedger,AuditLineID,Suppliers,PostalCode,0.0019474196689386564
+Table_TemporalAuditLedger,SystemRecordID,Suppliers,PostalCode,0.0011655011655011655

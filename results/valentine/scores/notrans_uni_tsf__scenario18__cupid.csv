@@ -1,0 +1,5 @@
+table_1,column_1,table_2,column_2,score
+Table_OperationsCityLedger,LedgerLineID,Products,ProductID,0.8504313725490197
+Table_OperationsCityLedger,LedgerLineID,Order Details,ProductID,0.7852992165590197
+Table_OperationsCityLedger,OperationType,Categories,Description,0.7360861904761905
+Table_OperationsCityLedger,OperationCity,Suppliers,City,0.7222222222222221

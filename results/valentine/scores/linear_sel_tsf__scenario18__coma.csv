@@ -1,0 +1,187 @@
+table_1,column_1,table_2,column_2,score
+Final_BrokerageAuditReport,CustomerID,Table_EuropeanCustoms,CustomerID,1.0
+Final_BrokerageAuditReport,CustomerID,##TempCustomsBuffer,CustomerID,1.0
+Table_EuropeanCustoms,CustomerID,##TempCustomsBuffer,CustomerID,1.0
+Table_EuropeanCustoms,BrokerageFee,##TempCustomsBuffer,BrokerageFee,1.0
+Table_EuropeanCustoms,EstimatedVAT,##TempCustomsBuffer,EstimatedVAT,1.0
+vw_IntlCustomsMetrics,CustomerID,Customers,CustomerID,0.988296488946684
+vw_IntlCustomsMetrics,Freight,Orders,Freight,0.9821763784879083
+vw_IntlCustomsMetrics,OrderID,Orders,OrderID,0.9496021220159151
+vw_IntlCustomsMetrics,CustomerID,Orders,CustomerID,0.9496021220159151
+vw_IntlCustomsMetrics,ShipCountry,Orders,ShipCountry,0.9496021220159151
+Table_EuropeanCustoms,BrokerageFee,vw_IntlCustomsMetrics,BrokerageFee,0.924489568156317
+vw_IntlCustomsMetrics,BrokerageFee,##TempCustomsBuffer,BrokerageFee,0.924489568156317
+Table_EuropeanCustoms,EstimatedVAT,vw_IntlCustomsMetrics,EstimatedVAT,0.9239839510902331
+vw_IntlCustomsMetrics,EstimatedVAT,##TempCustomsBuffer,EstimatedVAT,0.9239839510902331
+Table_EuropeanCustoms,Freight,vw_IntlCustomsMetrics,Freight,0.9089685176346463
+Final_BrokerageAuditReport,CustomerID,Customers,CustomerID,0.9089595375722543
+Table_EuropeanCustoms,CustomerID,Customers,CustomerID,0.9089595375722543
+##TempCustomsBuffer,CustomerID,Customers,CustomerID,0.9089595375722543
+Final_BrokerageAuditReport,TotalBrokerageFee,Table_EuropeanCustoms,BrokerageFee,0.9
+Final_BrokerageAuditReport,TotalBrokerageFee,##TempCustomsBuffer,BrokerageFee,0.9
+Table_EuropeanCustoms,Freight,Orders,Freight,0.8915318642893145
+vw_IntlCustomsMetrics,ShipCountry,Customers,Country,0.8467397362065763
+vw_IntlCustomsMetrics,OrderID,Order Details,OrderID,0.8307508939213349
+Final_BrokerageAuditReport,TotalBrokerageFee,vw_IntlCustomsMetrics,BrokerageFee,0.824489568156317
+Final_BrokerageAuditReport,CustomerID,vw_IntlCustomsMetrics,CustomerID,0.7733118971061093
+Table_EuropeanCustoms,CustomerID,vw_IntlCustomsMetrics,CustomerID,0.7733118971061093
+vw_IntlCustomsMetrics,CustomerID,##TempCustomsBuffer,CustomerID,0.7733118971061093
+Final_BrokerageAuditReport,CustomerID,Orders,CustomerID,0.7350230414746544
+Table_EuropeanCustoms,CustomerID,Orders,CustomerID,0.7350230414746544
+##TempCustomsBuffer,CustomerID,Orders,CustomerID,0.7350230414746544
+vw_IntlCustomsMetrics,ShipCountry,Suppliers,Country,0.7029702970297029
+Final_BrokerageAuditReport,TotalAssessedVAT,Table_EuropeanCustoms,EstimatedVAT,0.7
+Final_BrokerageAuditReport,TotalAssessedVAT,##TempCustomsBuffer,EstimatedVAT,0.7
+Table_EuropeanCustoms,CustomsID,Order Details,ProductID,0.6790836653386454
+Table_EuropeanCustoms,OriginalOrderID,vw_IntlCustomsMetrics,OrderID,0.6733118971061094
+Table_EuropeanCustoms,CustomsID,Orders,EmployeeID,0.6366359447004608
+Table_EuropeanCustoms,OriginalOrderID,Orders,OrderID,0.6350230414746544
+Final_BrokerageAuditReport,TotalAssessedVAT,vw_IntlCustomsMetrics,EstimatedVAT,0.6239839510902332
+Table_EuropeanCustoms,OriginalOrderID,Order Details,OrderID,0.5792828685258964
+Table_EuropeanCustoms,CustomsID,Products,ProductID,0.4819277108433735
+Table_EuropeanCustoms,CustomsID,Products,SupplierID,0.40963855421686746
+vw_IntlCustomsMetrics,ShipCountry,Employees,Country,0.4008109794135995
+vw_IntlCustomsMetrics,EstimatedVAT,Order Details,ProductID,0.38420284121198506
+vw_IntlCustomsMetrics,BrokerageFee,Order Details,ProductID,0.37381029640534214
+vw_IntlCustomsMetrics,Freight,Order Details,ProductID,0.3702674110967297
+Final_BrokerageAuditReport,TotalAssessedVAT,Order Details,ProductID,0.3676304547435259
+##TempCustomsBuffer,EstimatedVAT,Order Details,ProductID,0.3676304547435259
+Final_BrokerageAuditReport,TotalBrokerageFee,Products,ProductID,0.36676723411284295
+##TempCustomsBuffer,BrokerageFee,Products,ProductID,0.36676723411284295
+vw_IntlCustomsMetrics,BrokerageFee,Products,ProductID,0.36639656167946116
+vw_IntlCustomsMetrics,EstimatedVAT,Products,ProductID,0.36630816175448183
+Final_BrokerageAuditReport,TotalBrokerageFee,Order Details,ProductID,0.36447210425874627
+##TempCustomsBuffer,BrokerageFee,Order Details,ProductID,0.36447210425874627
+Final_BrokerageAuditReport,TotalAssessedVAT,Products,ProductID,0.36262796011315773
+##TempCustomsBuffer,EstimatedVAT,Products,ProductID,0.36262796011315773
+Table_EuropeanCustoms,CustomsID,Suppliers,SupplierID,0.352112676056338
+vw_IntlCustomsMetrics,EstimatedVAT,Order Details,Quantity,0.3481312548304343
+Table_EuropeanCustoms,CustomsID,EmployeeTerritories,EmployeeID,0.34539473684210525
+Table_EuropeanCustoms,CustomsID,Territories,RegionID,0.3425324671454244
+Final_BrokerageAuditReport,TotalAssessedVAT,Order Details,Quantity,0.34204742310056646
+##TempCustomsBuffer,EstimatedVAT,Order Details,Quantity,0.34204742310056646
+vw_IntlCustomsMetrics,EstimatedVAT,Order Details,UnitPrice,0.3344023912541204
+Final_BrokerageAuditReport,TotalAssessedVAT,Order Details,UnitPrice,0.3237312833626432
+Table_EuropeanCustoms,EstimatedVAT,Order Details,UnitPrice,0.3237312833626432
+##TempCustomsBuffer,EstimatedVAT,Order Details,UnitPrice,0.3237312833626432
+vw_IntlCustomsMetrics,Freight,Products,ProductID,0.3233225891921694
+vw_IntlCustomsMetrics,Freight,Order Details,Quantity,0.31551471114584884
+Final_BrokerageAuditReport,ReportID,Employees,ReportsTo,0.3076923076923077
+Final_BrokerageAuditReport,TotalAssessedVAT,Orders,Freight,0.3019445322625648
+##TempCustomsBuffer,EstimatedVAT,Orders,Freight,0.3019445322625648
+Final_BrokerageAuditReport,TotalAssessedVAT,Orders,EmployeeID,0.29908561179165466
+##TempCustomsBuffer,EstimatedVAT,Orders,EmployeeID,0.29908561179165466
+Final_BrokerageAuditReport,TotalBrokerageFee,Orders,Freight,0.295258299656178
+##TempCustomsBuffer,BrokerageFee,Orders,Freight,0.295258299656178
+Final_BrokerageAuditReport,TotalAssessedVAT,Suppliers,SupplierID,0.293782630436857
+##TempCustomsBuffer,EstimatedVAT,Suppliers,SupplierID,0.293782630436857
+Table_EuropeanCustoms,EstimatedVAT,Orders,OrderDate,0.29370573648239223
+##TempCustomsBuffer,EstimatedVAT,Orders,OrderDate,0.29370573648239223
+vw_IntlCustomsMetrics,EstimatedVAT,Suppliers,SupplierID,0.28930421125096345
+Table_EuropeanCustoms,EstimatedVAT,Orders,ShippedDate,0.2859253596542473
+##TempCustomsBuffer,EstimatedVAT,Orders,ShippedDate,0.2859253596542473
+vw_IntlCustomsMetrics,EstimatedVAT,Orders,OrderDate,0.28474474541016387
+Table_EuropeanCustoms,CustomsID,Employees,EmployeeID,0.28409090909090906
+Table_EuropeanCustoms,EstimatedVAT,Orders,RequiredDate,0.284055419781241
+##TempCustomsBuffer,EstimatedVAT,Orders,RequiredDate,0.284055419781241
+Table_EuropeanCustoms,CustomsID,Categories,CategoryID,0.2804182491375013
+vw_IntlCustomsMetrics,EstimatedVAT,Orders,ShippedDate,0.27923072261632753
+Table_EuropeanCustoms,CustomsID,Region,RegionID,0.2654440145234804
+Table_EuropeanCustoms,CustomsID,Shippers,ShipperID,0.2616279060526412
+Final_BrokerageAuditReport,TotalBrokerageFee,Orders,EmployeeID,0.2597214733950004
+##TempCustomsBuffer,BrokerageFee,Orders,EmployeeID,0.2597214733950004
+Final_BrokerageAuditReport,ReportID,Table_EuropeanCustoms,CustomsID,0.25
+Final_BrokerageAuditReport,ReportID,vw_IntlCustomsMetrics,OrderID,0.25
+Final_BrokerageAuditReport,ReportID,##TempCustomsBuffer,TempID,0.25
+Final_BrokerageAuditReport,ReportID,Categories,CategoryID,0.25
+Final_BrokerageAuditReport,CustomerID,Categories,CategoryID,0.25
+Final_BrokerageAuditReport,ReportID,EmployeeTerritories,EmployeeID,0.25
+Final_BrokerageAuditReport,ReportID,EmployeeTerritories,TerritoryID,0.25
+Final_BrokerageAuditReport,CustomerID,EmployeeTerritories,EmployeeID,0.25
+Final_BrokerageAuditReport,CustomerID,EmployeeTerritories,TerritoryID,0.25
+Final_BrokerageAuditReport,CustomerID,Employees,EmployeeID,0.25
+Final_BrokerageAuditReport,ReportID,Order Details,OrderID,0.25
+Final_BrokerageAuditReport,CustomerID,Order Details,OrderID,0.25
+Final_BrokerageAuditReport,ReportID,Orders,OrderID,0.25
+Final_BrokerageAuditReport,ReportID,Products,CategoryID,0.25
+Final_BrokerageAuditReport,CustomerID,Products,CategoryID,0.25
+Final_BrokerageAuditReport,ReportID,Region,RegionID,0.25
+Final_BrokerageAuditReport,CustomerID,Region,RegionID,0.25
+Final_BrokerageAuditReport,ReportID,Shippers,ShipperID,0.25
+Final_BrokerageAuditReport,CustomerID,Shippers,ShipperID,0.25
+Final_BrokerageAuditReport,ReportID,Suppliers,SupplierID,0.25
+Final_BrokerageAuditReport,CustomerID,Suppliers,SupplierID,0.25
+Final_BrokerageAuditReport,ReportID,Territories,TerritoryID,0.25
+Final_BrokerageAuditReport,ReportID,Territories,RegionID,0.25
+Final_BrokerageAuditReport,CustomerID,Territories,TerritoryID,0.25
+Final_BrokerageAuditReport,CustomerID,Territories,RegionID,0.25
+Table_EuropeanCustoms,CustomsID,##TempCustomsBuffer,TempID,0.25
+Table_EuropeanCustoms,CustomerID,Categories,CategoryID,0.25
+Table_EuropeanCustoms,CustomerID,EmployeeTerritories,TerritoryID,0.25
+Table_EuropeanCustoms,CustomerID,Employees,EmployeeID,0.25
+Table_EuropeanCustoms,CustomerID,Region,RegionID,0.25
+Table_EuropeanCustoms,CustomerID,Shippers,ShipperID,0.25
+Table_EuropeanCustoms,CustomerID,Territories,TerritoryID,0.25
+vw_IntlCustomsMetrics,OrderID,##TempCustomsBuffer,TempID,0.25
+vw_IntlCustomsMetrics,OrderID,Categories,CategoryID,0.25
+vw_IntlCustomsMetrics,CustomerID,Categories,CategoryID,0.25
+vw_IntlCustomsMetrics,OrderID,EmployeeTerritories,EmployeeID,0.25
+vw_IntlCustomsMetrics,OrderID,EmployeeTerritories,TerritoryID,0.25
+vw_IntlCustomsMetrics,CustomerID,EmployeeTerritories,EmployeeID,0.25
+vw_IntlCustomsMetrics,CustomerID,EmployeeTerritories,TerritoryID,0.25
+vw_IntlCustomsMetrics,OrderID,Employees,EmployeeID,0.25
+vw_IntlCustomsMetrics,CustomerID,Employees,EmployeeID,0.25
+vw_IntlCustomsMetrics,OrderID,Products,CategoryID,0.25
+vw_IntlCustomsMetrics,CustomerID,Products,CategoryID,0.25
+vw_IntlCustomsMetrics,OrderID,Region,RegionID,0.25
+vw_IntlCustomsMetrics,CustomerID,Region,RegionID,0.25
+vw_IntlCustomsMetrics,OrderID,Shippers,ShipperID,0.25
+vw_IntlCustomsMetrics,CustomerID,Shippers,ShipperID,0.25
+vw_IntlCustomsMetrics,ShipCountry,Shippers,ShipperID,0.25
+vw_IntlCustomsMetrics,OrderID,Suppliers,SupplierID,0.25
+vw_IntlCustomsMetrics,CustomerID,Suppliers,SupplierID,0.25
+vw_IntlCustomsMetrics,OrderID,Territories,TerritoryID,0.25
+vw_IntlCustomsMetrics,OrderID,Territories,RegionID,0.25
+vw_IntlCustomsMetrics,CustomerID,Territories,TerritoryID,0.25
+vw_IntlCustomsMetrics,CustomerID,Territories,RegionID,0.25
+##TempCustomsBuffer,TempID,Categories,CategoryID,0.25
+##TempCustomsBuffer,CustomerID,Categories,CategoryID,0.25
+##TempCustomsBuffer,TempID,EmployeeTerritories,EmployeeID,0.25
+##TempCustomsBuffer,TempID,EmployeeTerritories,TerritoryID,0.25
+##TempCustomsBuffer,CustomerID,EmployeeTerritories,EmployeeID,0.25
+##TempCustomsBuffer,CustomerID,EmployeeTerritories,TerritoryID,0.25
+##TempCustomsBuffer,TempID,Employees,EmployeeID,0.25
+##TempCustomsBuffer,CustomerID,Employees,EmployeeID,0.25
+##TempCustomsBuffer,TempID,Order Details,OrderID,0.25
+##TempCustomsBuffer,CustomerID,Order Details,OrderID,0.25
+##TempCustomsBuffer,TempID,Orders,OrderID,0.25
+##TempCustomsBuffer,TempID,Products,CategoryID,0.25
+##TempCustomsBuffer,CustomerID,Products,CategoryID,0.25
+##TempCustomsBuffer,TempID,Region,RegionID,0.25
+##TempCustomsBuffer,CustomerID,Region,RegionID,0.25
+##TempCustomsBuffer,TempID,Shippers,ShipperID,0.25
+##TempCustomsBuffer,CustomerID,Shippers,ShipperID,0.25
+##TempCustomsBuffer,TempID,Suppliers,SupplierID,0.25
+##TempCustomsBuffer,CustomerID,Suppliers,SupplierID,0.25
+##TempCustomsBuffer,TempID,Territories,TerritoryID,0.25
+##TempCustomsBuffer,TempID,Territories,RegionID,0.25
+##TempCustomsBuffer,CustomerID,Territories,TerritoryID,0.25
+##TempCustomsBuffer,CustomerID,Territories,RegionID,0.25
+vw_IntlCustomsMetrics,ShipCountry,Order Details,Discount,0.2
+Final_BrokerageAuditReport,TotalAssessedVAT,Customers,Address,0.15179970593012898
+Final_BrokerageAuditReport,TotalAssessedVAT,Customers,Fax,0.14451468579563093
+Table_EuropeanCustoms,EstimatedVAT,Customers,Fax,0.14451468579563093
+##TempCustomsBuffer,EstimatedVAT,Customers,Fax,0.14451468579563093
+vw_IntlCustomsMetrics,EstimatedVAT,Customers,Fax,0.14260944177507556
+vw_IntlCustomsMetrics,EstimatedVAT,Customers,Phone,0.1399843702080656
+Final_BrokerageAuditReport,TotalAssessedVAT,Customers,Phone,0.1374516762749997
+Table_EuropeanCustoms,EstimatedVAT,Customers,Phone,0.1374516762749997
+##TempCustomsBuffer,EstimatedVAT,Customers,Phone,0.1374516762749997
+Table_EuropeanCustoms,Freight,Customers,Fax,0.124598859268942
+vw_IntlCustomsMetrics,Freight,Customers,Fax,0.12144586136701754
+Table_EuropeanCustoms,Freight,Customers,Phone,0.12047180550635894
+vw_IntlCustomsMetrics,Freight,Customers,Phone,0.11942649662727187
+Final_BrokerageAuditReport,AuditStatus,Customers,PostalCode,0.058823529411764705
+Final_BrokerageAuditReport,AuditStatus,Employees,PostalCode,0.058823529411764705
+Final_BrokerageAuditReport,AuditStatus,Suppliers,PostalCode,0.058823529411764705
+Final_BrokerageAuditReport,AuditStatus,Orders,ShipPostalCode,0.047619047619047616

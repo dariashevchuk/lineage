@@ -1,0 +1,68 @@
+table_1,column_1,table_2,column_2,score
+Final_DriverPayroll,TotalPayout,##TempDispatchBuffer,DriverBasePay,1.0
+Table_DispatchLog,DriverBasePay,##TempDispatchBuffer,DriverBasePay,1.0
+vw_DriverCompensation,DriverBasePay,##TempDispatchBuffer,DriverBasePay,1.0
+Final_DriverPayroll,TotalPayout,Table_DispatchLog,DriverBasePay,1.0
+Final_DriverPayroll,TotalPayout,vw_DriverCompensation,DriverBasePay,1.0
+Table_DispatchLog,DriverBasePay,vw_DriverCompensation,DriverBasePay,1.0
+Final_DriverPayroll,LoggedMileage,##TempDispatchBuffer,EstimatedMileage,1.0
+Table_DispatchLog,EstimatedMileage,##TempDispatchBuffer,EstimatedMileage,1.0
+vw_DriverCompensation,EstimatedMileage,##TempDispatchBuffer,EstimatedMileage,1.0
+Final_DriverPayroll,LoggedMileage,Table_DispatchLog,EstimatedMileage,1.0
+Final_DriverPayroll,LoggedMileage,vw_DriverCompensation,EstimatedMileage,1.0
+Table_DispatchLog,EstimatedMileage,vw_DriverCompensation,EstimatedMileage,1.0
+Final_DriverPayroll,TargetCity,##TempDispatchBuffer,ShipCity,1.0
+Table_DispatchLog,ShipCity,##TempDispatchBuffer,ShipCity,1.0
+Final_DriverPayroll,TargetCity,Table_DispatchLog,ShipCity,1.0
+Table_DispatchLog,DispatchID,Products,ProductID,1.0
+Table_DispatchLog,DispatchID,Suppliers,SupplierID,1.0
+Table_DispatchLog,OriginalOrderID,vw_DriverCompensation,OrderID,0.9923448523220711
+vw_DriverCompensation,Freight,Orders,Freight,0.9886795186542341
+Table_DispatchLog,ShipCity,Orders,ShipCity,0.9873133951204587
+##TempDispatchBuffer,ShipCity,Orders,ShipCity,0.9871624252205823
+Final_DriverPayroll,TargetCity,Orders,ShipCity,0.9871624252205823
+vw_DriverCompensation,ShipCity,##TempDispatchBuffer,ShipCity,0.9861897539905472
+Final_DriverPayroll,TargetCity,vw_DriverCompensation,ShipCity,0.9861897539905472
+Table_DispatchLog,ShipCity,vw_DriverCompensation,ShipCity,0.9861897539905472
+Table_DispatchLog,CustomerID,vw_DriverCompensation,CustomerID,0.9854959538648413
+vw_DriverCompensation,CustomerID,Orders,CustomerID,0.9852434596406056
+Table_DispatchLog,CustomerID,Orders,CustomerID,0.984598514678693
+vw_DriverCompensation,OrderID,Orders,OrderID,0.9842962145408709
+vw_DriverCompensation,ShipCity,Orders,ShipCity,0.9838898568937002
+vw_DriverCompensation,CustomerID,Customers,CustomerID,0.9835537323239514
+vw_DriverCompensation,OrderID,Order Details,OrderID,0.9773812045762861
+Table_DispatchLog,CustomerID,Customers,CustomerID,0.9768615733416438
+Table_DispatchLog,OriginalOrderID,Orders,OrderID,0.9760391738801842
+vw_DriverCompensation,ShipCity,Customers,City,0.9673704414588816
+##TempDispatchBuffer,ShipCity,Customers,City,0.9637309925883086
+Table_DispatchLog,DispatchID,Order Details,ProductID,0.9632089332414346
+Table_DispatchLog,OriginalOrderID,Order Details,OrderID,0.9591228062498803
+Final_DriverPayroll,TargetCity,Customers,City,0.9577094126973132
+Table_DispatchLog,ShipCity,Customers,City,0.9577094126973132
+vw_DriverCompensation,Freight,Products,UnitsInStock,0.956978965599537
+Table_DispatchLog,DispatchID,Products,SupplierID,0.9534516822386826
+vw_DriverCompensation,Freight,Products,SupplierID,0.9494065483440001
+vw_DriverCompensation,ShipCity,Suppliers,City,0.9415691789392027
+Table_DispatchLog,ShipCity,Suppliers,City,0.9308861277452073
+vw_DriverCompensation,Freight,Products,ReorderLevel,0.9296031574932305
+##TempDispatchBuffer,ShipCity,Suppliers,City,0.9256899342334236
+Final_DriverPayroll,TargetCity,Suppliers,City,0.9256899342334236
+vw_DriverCompensation,Freight,Suppliers,SupplierID,0.919739498385813
+vw_DriverCompensation,ShipCity,Employees,City,0.8971364850933613
+Final_DriverPayroll,TargetCity,Employees,City,0.8895808705513516
+Table_DispatchLog,ShipCity,Employees,City,0.8895808705513516
+vw_DriverCompensation,Freight,Order Details,Quantity,0.8892582125285353
+vw_DriverCompensation,Freight,Products,ProductID,0.8884839325222802
+Table_DispatchLog,DispatchID,Products,ReorderLevel,0.8855785423826537
+##TempDispatchBuffer,ShipCity,Employees,City,0.8723151001382585
+vw_DriverCompensation,Freight,Order Details,ProductID,0.8595695330354519
+Table_DispatchLog,DispatchID,Orders,Freight,0.841456539407293
+Table_DispatchLog,DispatchID,Products,UnitsInStock,0.8382874210726109
+vw_DriverCompensation,Freight,Products,UnitPrice,0.8303250531534518
+Table_DispatchLog,DispatchID,vw_DriverCompensation,Freight,0.8167566328162167
+vw_DriverCompensation,Freight,Order Details,UnitPrice,0.8110752629636856
+vw_DriverCompensation,Freight,Products,UnitsOnOrder,0.7914153124812555
+Table_DispatchLog,DispatchID,Order Details,Quantity,0.7853943212792805
+Table_DispatchLog,DispatchID,Products,UnitPrice,0.7189382563297534
+Table_DispatchLog,DispatchID,Order Details,UnitPrice,0.708716428307185
+Table_DispatchLog,DispatchID,Products,UnitsOnOrder,0.6952439834214158

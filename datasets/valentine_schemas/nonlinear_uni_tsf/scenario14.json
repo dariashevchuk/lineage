@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Table_UnifiedMarketGravityLedger",
+    "kind": "table",
+    "scenario": "nonlinear_uni_tsf/scenario14",
+    "columns": [
+      {
+        "name": "GravityAuditID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "OriginKey",
+        "sql_type": "nvarchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "GravityType",
+        "sql_type": "nvarchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "GravityLabel",
+        "sql_type": "nvarchar",
+        "max_length": 60,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "FinancialDensity",
+        "sql_type": "float",
+        "max_length": null,
+        "precision": 53,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "InfluenceCurvature",
+        "sql_type": "float",
+        "max_length": null,
+        "precision": 53,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "MarketCentroidScore",
+        "sql_type": "float",
+        "max_length": null,
+        "precision": 53,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

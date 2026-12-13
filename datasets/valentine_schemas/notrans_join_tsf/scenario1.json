@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Table_VendorProcurementLedger",
+    "kind": "table",
+    "scenario": "notrans_join_tsf/scenario1",
+    "columns": [
+      {
+        "name": "ProcurementLineID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "ProductID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "SupplierID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "ProductName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "CompanyName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "ContactName",
+        "sql_type": "nvarchar",
+        "max_length": 30,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "UnitsInStock",
+        "sql_type": "smallint",
+        "max_length": null,
+        "precision": 5,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

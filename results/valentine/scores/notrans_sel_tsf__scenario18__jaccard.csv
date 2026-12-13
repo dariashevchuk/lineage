@@ -1,0 +1,77 @@
+table_1,column_1,table_2,column_2,score
+Final_B2BCampaignRegistry,TargetCompany,Table_USA_Owners,CompanyName,1.0
+Final_B2BCampaignRegistry,KeyContact,Table_USA_Owners,ContactName,1.0
+Final_B2BCampaignRegistry,TargetCompany,##TempOwnerBuffer,CompanyName,1.0
+Final_B2BCampaignRegistry,KeyContact,##TempOwnerBuffer,ContactName,1.0
+Table_USA_Owners,CompanyName,##TempOwnerBuffer,CompanyName,1.0
+Table_USA_Owners,ContactName,##TempOwnerBuffer,ContactName,1.0
+Table_USA_Owners,TargetID,Orders,ShipVia,0.6666666666666666
+Table_USA_Owners,TargetID,Shippers,ShipperID,0.6666666666666666
+vw_DecisionMakers,Country,Customers,Country,0.5238095238095238
+vw_DecisionMakers,Country,Orders,ShipCountry,0.5238095238095238
+Table_USA_Owners,TargetID,Region,RegionID,0.5
+Table_USA_Owners,TargetID,Territories,RegionID,0.5
+##TempOwnerBuffer,TempID,Region,RegionID,0.5
+##TempOwnerBuffer,TempID,Territories,RegionID,0.5
+vw_DecisionMakers,Country,Suppliers,Country,0.35
+Final_B2BCampaignRegistry,ReportID,Categories,CategoryID,0.25
+Final_B2BCampaignRegistry,ReportID,Products,CategoryID,0.25
+Table_USA_Owners,TargetID,Categories,CategoryID,0.25
+Table_USA_Owners,TargetID,Products,CategoryID,0.25
+##TempOwnerBuffer,TempID,Categories,CategoryID,0.25
+##TempOwnerBuffer,TempID,Orders,ShipVia,0.25
+##TempOwnerBuffer,TempID,Products,CategoryID,0.25
+##TempOwnerBuffer,TempID,Shippers,ShipperID,0.25
+Final_B2BCampaignRegistry,ReportID,EmployeeTerritories,EmployeeID,0.2222222222222222
+Final_B2BCampaignRegistry,ReportID,Employees,EmployeeID,0.2222222222222222
+Final_B2BCampaignRegistry,ReportID,Orders,EmployeeID,0.2222222222222222
+Table_USA_Owners,TargetID,EmployeeTerritories,EmployeeID,0.2222222222222222
+Table_USA_Owners,TargetID,Employees,EmployeeID,0.2222222222222222
+Table_USA_Owners,TargetID,Orders,EmployeeID,0.2222222222222222
+##TempOwnerBuffer,TempID,EmployeeTerritories,EmployeeID,0.2222222222222222
+##TempOwnerBuffer,TempID,Employees,EmployeeID,0.2222222222222222
+##TempOwnerBuffer,TempID,Orders,EmployeeID,0.2222222222222222
+vw_DecisionMakers,CustomerID,Customers,CustomerID,0.18681318681318682
+vw_DecisionMakers,CompanyName,Customers,CompanyName,0.18681318681318682
+vw_DecisionMakers,ContactName,Customers,ContactName,0.18681318681318682
+vw_DecisionMakers,CustomerID,Orders,CustomerID,0.17777777777777778
+vw_DecisionMakers,CompanyName,Orders,ShipName,0.17582417582417584
+Final_B2BCampaignRegistry,ReportID,Products,ReorderLevel,0.125
+Final_B2BCampaignRegistry,TargetCompany,vw_DecisionMakers,CompanyName,0.11764705882352941
+Final_B2BCampaignRegistry,KeyContact,vw_DecisionMakers,ContactName,0.11764705882352941
+Table_USA_Owners,OriginalCustomerID,vw_DecisionMakers,CustomerID,0.11764705882352941
+Table_USA_Owners,CompanyName,vw_DecisionMakers,CompanyName,0.11764705882352941
+Table_USA_Owners,ContactName,vw_DecisionMakers,ContactName,0.11764705882352941
+vw_DecisionMakers,CompanyName,##TempOwnerBuffer,CompanyName,0.11764705882352941
+vw_DecisionMakers,ContactName,##TempOwnerBuffer,ContactName,0.11764705882352941
+vw_DecisionMakers,ContactTitle,Customers,ContactTitle,0.08333333333333333
+vw_DecisionMakers,Country,Employees,Country,0.08333333333333333
+Final_B2BCampaignRegistry,ReportID,Products,SupplierID,0.06896551724137931
+Final_B2BCampaignRegistry,ReportID,Suppliers,SupplierID,0.06896551724137931
+Table_USA_Owners,TargetID,Products,SupplierID,0.06896551724137931
+Table_USA_Owners,TargetID,Suppliers,SupplierID,0.06896551724137931
+##TempOwnerBuffer,TempID,Products,SupplierID,0.06896551724137931
+##TempOwnerBuffer,TempID,Suppliers,SupplierID,0.06896551724137931
+vw_DecisionMakers,ContactTitle,Suppliers,ContactTitle,0.06666666666666667
+Final_B2BCampaignRegistry,ReportID,Order Details,Quantity,0.043478260869565216
+Table_USA_Owners,TargetID,Order Details,Quantity,0.043478260869565216
+##TempOwnerBuffer,TempID,Order Details,Quantity,0.043478260869565216
+Final_B2BCampaignRegistry,ReportID,Products,UnitsInStock,0.0392156862745098
+##TempOwnerBuffer,TempID,Products,UnitsInStock,0.0392156862745098
+Final_B2BCampaignRegistry,ReportID,Order Details,ProductID,0.025974025974025976
+Final_B2BCampaignRegistry,ReportID,Products,ProductID,0.025974025974025976
+Table_USA_Owners,TargetID,Order Details,ProductID,0.025974025974025976
+Table_USA_Owners,TargetID,Products,ProductID,0.025974025974025976
+##TempOwnerBuffer,TempID,Order Details,ProductID,0.025974025974025976
+##TempOwnerBuffer,TempID,Products,ProductID,0.025974025974025976
+Table_USA_Owners,OriginalCustomerID,Orders,CustomerID,0.02247191011235955
+Final_B2BCampaignRegistry,TargetCompany,Orders,ShipName,0.022222222222222223
+Table_USA_Owners,CompanyName,Orders,ShipName,0.022222222222222223
+##TempOwnerBuffer,CompanyName,Orders,ShipName,0.022222222222222223
+Final_B2BCampaignRegistry,TargetCompany,Customers,CompanyName,0.02197802197802198
+Final_B2BCampaignRegistry,KeyContact,Customers,ContactName,0.02197802197802198
+Table_USA_Owners,OriginalCustomerID,Customers,CustomerID,0.02197802197802198
+Table_USA_Owners,CompanyName,Customers,CompanyName,0.02197802197802198
+Table_USA_Owners,ContactName,Customers,ContactName,0.02197802197802198
+##TempOwnerBuffer,CompanyName,Customers,CompanyName,0.02197802197802198
+##TempOwnerBuffer,ContactName,Customers,ContactName,0.02197802197802198

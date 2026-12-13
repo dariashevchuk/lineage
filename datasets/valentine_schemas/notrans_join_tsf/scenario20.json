@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Table_SupplierQualityAuditLedger",
+    "kind": "table",
+    "scenario": "notrans_join_tsf/scenario20",
+    "columns": [
+      {
+        "name": "AuditID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "ProductID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "SupplierID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "ProductName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "CompanyName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "QuantityPerUnit",
+        "sql_type": "nvarchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "Phone",
+        "sql_type": "nvarchar",
+        "max_length": 24,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

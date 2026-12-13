@@ -1,0 +1,95 @@
+table_1,column_1,table_2,column_2,score
+Table_US_SalesReps,FirstName,##TempEmployeeBuffer,FirstName,1.0
+Table_US_SalesReps,LastName,##TempEmployeeBuffer,LastName,1.0
+Table_US_SalesReps,DirectoryID,Orders,ShipVia,1.0
+Table_US_SalesReps,DirectoryID,Shippers,ShipperID,1.0
+vw_USEmployees,EmployeeID,Region,RegionID,0.8
+vw_USEmployees,EmployeeID,Territories,RegionID,0.8
+Table_US_SalesReps,DirectoryID,Region,RegionID,0.75
+Table_US_SalesReps,OriginalEmployeeID,Region,RegionID,0.75
+Table_US_SalesReps,DirectoryID,Territories,RegionID,0.75
+Table_US_SalesReps,OriginalEmployeeID,Territories,RegionID,0.75
+vw_USEmployees,Title,Employees,Title,0.75
+vw_USEmployees,EmployeeID,Categories,CategoryID,0.625
+vw_USEmployees,EmployeeID,Products,CategoryID,0.625
+Table_US_SalesReps,DirectoryID,vw_USEmployees,EmployeeID,0.6
+Table_US_SalesReps,OriginalEmployeeID,vw_USEmployees,EmployeeID,0.6
+Table_US_SalesReps,FirstName,vw_USEmployees,FirstName,0.6
+Table_US_SalesReps,LastName,vw_USEmployees,LastName,0.6
+vw_USEmployees,FirstName,##TempEmployeeBuffer,FirstName,0.6
+vw_USEmployees,LastName,##TempEmployeeBuffer,LastName,0.6
+vw_USEmployees,EmployeeID,Orders,ShipVia,0.6
+vw_USEmployees,EmployeeID,Shippers,ShipperID,0.6
+vw_USEmployees,EmployeeID,EmployeeTerritories,EmployeeID,0.5555555555555556
+vw_USEmployees,EmployeeID,Employees,EmployeeID,0.5555555555555556
+vw_USEmployees,FirstName,Employees,FirstName,0.5555555555555556
+vw_USEmployees,LastName,Employees,LastName,0.5555555555555556
+vw_USEmployees,EmployeeID,Orders,EmployeeID,0.5555555555555556
+Table_US_SalesReps,OriginalEmployeeID,Orders,ShipVia,0.5
+Table_US_SalesReps,OriginalEmployeeID,Shippers,ShipperID,0.5
+vw_USEmployees,Country,Employees,Country,0.5
+Table_US_SalesReps,DirectoryID,Categories,CategoryID,0.375
+Table_US_SalesReps,OriginalEmployeeID,Categories,CategoryID,0.375
+Table_US_SalesReps,DirectoryID,Products,CategoryID,0.375
+Table_US_SalesReps,OriginalEmployeeID,Products,CategoryID,0.375
+##TempEmployeeBuffer,TempID,Categories,CategoryID,0.375
+##TempEmployeeBuffer,TempID,Products,CategoryID,0.375
+Final_SalesDirectory,ReportID,EmployeeTerritories,EmployeeID,0.3333333333333333
+Final_SalesDirectory,ReportID,Employees,EmployeeID,0.3333333333333333
+Final_SalesDirectory,ReportID,Orders,EmployeeID,0.3333333333333333
+Table_US_SalesReps,DirectoryID,EmployeeTerritories,EmployeeID,0.3333333333333333
+Table_US_SalesReps,OriginalEmployeeID,EmployeeTerritories,EmployeeID,0.3333333333333333
+Table_US_SalesReps,DirectoryID,Employees,EmployeeID,0.3333333333333333
+Table_US_SalesReps,OriginalEmployeeID,Employees,EmployeeID,0.3333333333333333
+Table_US_SalesReps,FirstName,Employees,FirstName,0.3333333333333333
+Table_US_SalesReps,LastName,Employees,LastName,0.3333333333333333
+Table_US_SalesReps,DirectoryID,Orders,EmployeeID,0.3333333333333333
+Table_US_SalesReps,OriginalEmployeeID,Orders,EmployeeID,0.3333333333333333
+##TempEmployeeBuffer,TempID,EmployeeTerritories,EmployeeID,0.3333333333333333
+##TempEmployeeBuffer,TempID,Employees,EmployeeID,0.3333333333333333
+##TempEmployeeBuffer,FirstName,Employees,FirstName,0.3333333333333333
+##TempEmployeeBuffer,LastName,Employees,LastName,0.3333333333333333
+##TempEmployeeBuffer,TempID,Orders,EmployeeID,0.3333333333333333
+Final_SalesDirectory,ReportID,Categories,CategoryID,0.2222222222222222
+Final_SalesDirectory,ReportID,Products,CategoryID,0.2222222222222222
+Table_US_SalesReps,OriginalEmployeeID,##TempEmployeeBuffer,TempID,0.2
+vw_USEmployees,EmployeeID,Products,SupplierID,0.1724137931034483
+vw_USEmployees,EmployeeID,Suppliers,SupplierID,0.1724137931034483
+##TempEmployeeBuffer,TempID,Region,RegionID,0.16666666666666666
+##TempEmployeeBuffer,TempID,Territories,RegionID,0.16666666666666666
+Final_SalesDirectory,ReportID,vw_USEmployees,EmployeeID,0.14285714285714285
+vw_USEmployees,EmployeeID,##TempEmployeeBuffer,TempID,0.14285714285714285
+##TempEmployeeBuffer,TempID,Products,ReorderLevel,0.1111111111111111
+vw_USEmployees,EmployeeID,Order Details,Quantity,0.10869565217391304
+Final_SalesDirectory,ReportID,Products,SupplierID,0.10344827586206896
+Final_SalesDirectory,ReportID,Suppliers,SupplierID,0.10344827586206896
+Table_US_SalesReps,DirectoryID,Products,SupplierID,0.10344827586206896
+Table_US_SalesReps,OriginalEmployeeID,Products,SupplierID,0.10344827586206896
+Table_US_SalesReps,DirectoryID,Suppliers,SupplierID,0.10344827586206896
+Table_US_SalesReps,OriginalEmployeeID,Suppliers,SupplierID,0.10344827586206896
+##TempEmployeeBuffer,TempID,Products,SupplierID,0.10344827586206896
+##TempEmployeeBuffer,TempID,Suppliers,SupplierID,0.10344827586206896
+vw_USEmployees,Title,Customers,ContactTitle,0.07142857142857142
+Final_SalesDirectory,ReportID,Order Details,Quantity,0.06521739130434782
+Table_US_SalesReps,DirectoryID,Order Details,Quantity,0.06521739130434782
+Table_US_SalesReps,OriginalEmployeeID,Order Details,Quantity,0.06521739130434782
+##TempEmployeeBuffer,TempID,Order Details,Quantity,0.06521739130434782
+vw_USEmployees,EmployeeID,Order Details,ProductID,0.06493506493506493
+vw_USEmployees,EmployeeID,Products,ProductID,0.06493506493506493
+vw_USEmployees,Country,Suppliers,Country,0.0625
+vw_USEmployees,Title,Suppliers,ContactTitle,0.058823529411764705
+##TempEmployeeBuffer,TempID,Products,UnitsInStock,0.058823529411764705
+vw_USEmployees,Country,Customers,Country,0.047619047619047616
+vw_USEmployees,Country,Orders,ShipCountry,0.047619047619047616
+Final_SalesDirectory,ReportID,Order Details,ProductID,0.03896103896103896
+Final_SalesDirectory,ReportID,Products,ProductID,0.03896103896103896
+Table_US_SalesReps,DirectoryID,Order Details,ProductID,0.03896103896103896
+Table_US_SalesReps,OriginalEmployeeID,Order Details,ProductID,0.03896103896103896
+Table_US_SalesReps,DirectoryID,Products,ProductID,0.03896103896103896
+Table_US_SalesReps,OriginalEmployeeID,Products,ProductID,0.03896103896103896
+##TempEmployeeBuffer,TempID,Order Details,ProductID,0.03896103896103896
+##TempEmployeeBuffer,TempID,Products,ProductID,0.03896103896103896
+Table_US_SalesReps,OriginalEmployeeID,Products,UnitsInStock,0.038461538461538464
+vw_USEmployees,EmployeeID,Products,UnitsInStock,0.037037037037037035
+Final_SalesDirectory,ReportID,Products,UnitsInStock,0.018867924528301886
+Table_US_SalesReps,DirectoryID,Products,UnitsInStock,0.018867924528301886

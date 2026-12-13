@@ -1,0 +1,22 @@
+table_1,column_1,table_2,column_2,score
+Table_MarketInfluenceLedger,TerritoryID,EmployeeTerritories,TerritoryID,0.9
+Table_MarketInfluenceLedger,TerritoryID,Territories,TerritoryID,0.9
+Table_MarketInfluenceLedger,TerritoryID,Region,RegionID,0.8636363636363636
+Table_MarketInfluenceLedger,TerritoryID,Territories,RegionID,0.8636363636363636
+Table_MarketInfluenceLedger,CustomerID,Customers,CustomerID,0.8430467210000001
+Table_MarketInfluenceLedger,OrderID,Order Details,OrderID,0.83486784401
+Table_MarketInfluenceLedger,OrderID,Orders,OrderID,0.8282429536481001
+Table_MarketInfluenceLedger,CustomerID,Orders,CustomerID,0.8282429536481001
+Table_MarketInfluenceLedger,ShipCountry,Orders,ShipCountry,0.8282429536481001
+Table_MarketInfluenceLedger,ShipCountry,Orders,ShipRegion,0.7918793172844637
+Table_MarketInfluenceLedger,OrderID,Shippers,ShipperID,0.7823529411764707
+Table_MarketInfluenceLedger,ShipCountry,Orders,ShipCity,0.7782429536481
+Table_MarketInfluenceLedger,TerritoryID,Categories,CategoryID,0.775
+Table_MarketInfluenceLedger,OrderID,Categories,CategoryID,0.7400000000000001
+Table_MarketInfluenceLedger,TerritoryID,EmployeeTerritories,EmployeeID,0.7357142857142858
+Table_MarketInfluenceLedger,OrderID,EmployeeTerritories,TerritoryID,0.73
+Table_MarketInfluenceLedger,TerritoryID,Shippers,ShipperID,0.73
+Table_MarketInfluenceLedger,OrderID,Territories,TerritoryID,0.73
+Table_MarketInfluenceLedger,OrderID,Region,RegionID,0.7133333333333333
+Table_MarketInfluenceLedger,OrderID,Territories,RegionID,0.7133333333333333
+Table_MarketInfluenceLedger,TerritoryID,Order Details,ProductID,0.7025149028335295

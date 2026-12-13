@@ -1,0 +1,33 @@
+table_1,column_1,table_2,column_2,score
+vw_ProductDepreciation,CategoryID,Shippers,ShipperID,1.0
+vw_ProductDepreciation,ProductName,Products,ProductName,0.9490268767377201
+vw_ProductDepreciation,ProductID,Order Details,Quantity,0.9411562580533566
+vw_ProductDepreciation,UnitPrice,Orders,Freight,0.9316217005085695
+vw_ProductDepreciation,UnitPrice,Products,UnitsInStock,0.9296789764274216
+vw_ProductDepreciation,ProductID,Products,UnitPrice,0.925788705512851
+vw_ProductDepreciation,ProductID,Suppliers,SupplierID,0.9212893938616193
+vw_ProductDepreciation,UnitPrice,Products,SupplierID,0.9200391534751812
+vw_ProductDepreciation,UnitPrice,Suppliers,SupplierID,0.9156092991565453
+vw_ProductDepreciation,ProductID,Products,UnitsInStock,0.9118324199876413
+vw_ProductDepreciation,ProductID,Order Details,UnitPrice,0.9052121348756451
+vw_ProductDepreciation,CategoryID,Employees,EmployeeID,0.9014084507042254
+vw_ProductDepreciation,CategoryID,EmployeeTerritories,EmployeeID,0.89150501672224
+vw_ProductDepreciation,CategoryID,Orders,EmployeeID,0.8873123086639739
+vw_ProductDepreciation,CategoryID,Categories,CategoryID,0.8847198222658835
+vw_ProductDepreciation,UnitPrice,Products,ReorderLevel,0.8838480459140078
+vw_ProductDepreciation,UnitPrice,Order Details,Quantity,0.8825138734261273
+vw_ProductDepreciation,UnitPrice,Products,ProductID,0.8581005586594633
+vw_ProductDepreciation,ProductID,Orders,Freight,0.8577492883558764
+vw_ProductDepreciation,CategoryID,Region,RegionID,0.8566648075852976
+vw_ProductDepreciation,ProductID,Products,ProductID,0.854588979421826
+vw_ProductDepreciation,CategoryID,Products,CategoryID,0.8531093638310342
+vw_ProductDepreciation,ProductID,Products,SupplierID,0.8488019057406161
+vw_ProductDepreciation,UnitPrice,Products,UnitPrice,0.8442931374308875
+vw_ProductDepreciation,CategoryID,Orders,ShipVia,0.8313301282051699
+vw_ProductDepreciation,CategoryID,Territories,RegionID,0.829489291597715
+vw_ProductDepreciation,UnitPrice,Order Details,ProductID,0.828680228084433
+vw_ProductDepreciation,ProductID,Order Details,ProductID,0.8246127265234032
+vw_ProductDepreciation,UnitPrice,Order Details,UnitPrice,0.8191625012753193
+vw_ProductDepreciation,ProductID,Products,ReorderLevel,0.8189415041783734
+vw_ProductDepreciation,ProductID,Products,UnitsOnOrder,0.8119402985073463
+vw_ProductDepreciation,UnitPrice,Products,UnitsOnOrder,0.7995049504950812

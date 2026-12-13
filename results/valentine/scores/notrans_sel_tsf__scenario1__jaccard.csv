@@ -1,0 +1,67 @@
+table_1,column_1,table_2,column_2,score
+Final_TerritoryAssignmentReport,TerritoryName,Table_Region1_Territories,Description,1.0
+Final_TerritoryAssignmentReport,TerritoryName,##TempTerritoryBuffer,Description,1.0
+Table_Region1_Territories,Description,##TempTerritoryBuffer,Description,1.0
+vw_TerritoryMirror,RegionID,Region,RegionID,1.0
+vw_TerritoryMirror,TerritoryID,Territories,TerritoryID,1.0
+vw_TerritoryMirror,TerritoryDescription,Territories,TerritoryDescription,1.0
+vw_TerritoryMirror,RegionID,Territories,RegionID,1.0
+Final_TerritoryAssignmentReport,TerritoryName,Region,RegionDescription,0.9444444444444444
+Table_Region1_Territories,Description,Region,RegionDescription,0.9444444444444444
+##TempTerritoryBuffer,Description,Region,RegionDescription,0.9444444444444444
+vw_TerritoryMirror,TerritoryID,EmployeeTerritories,TerritoryID,0.9245283018867925
+Final_TerritoryAssignmentReport,TerritoryName,vw_TerritoryMirror,TerritoryDescription,0.9038461538461539
+Final_TerritoryAssignmentReport,TerritoryName,Territories,TerritoryDescription,0.9038461538461539
+Table_Region1_Territories,Description,vw_TerritoryMirror,TerritoryDescription,0.9038461538461539
+Table_Region1_Territories,Description,Territories,TerritoryDescription,0.9038461538461539
+vw_TerritoryMirror,TerritoryDescription,##TempTerritoryBuffer,Description,0.9038461538461539
+##TempTerritoryBuffer,Description,Territories,TerritoryDescription,0.9038461538461539
+vw_TerritoryMirror,TerritoryDescription,Region,RegionDescription,0.8461538461538461
+vw_TerritoryMirror,RegionID,Orders,ShipVia,0.75
+vw_TerritoryMirror,RegionID,Shippers,ShipperID,0.75
+Table_Region1_Territories,LocalID,Products,SupplierID,0.6551724137931034
+Table_Region1_Territories,LocalID,Suppliers,SupplierID,0.6551724137931034
+vw_TerritoryMirror,RegionID,Categories,CategoryID,0.5
+vw_TerritoryMirror,RegionID,Products,CategoryID,0.5
+Table_Region1_Territories,LocalID,EmployeeTerritories,EmployeeID,0.47368421052631576
+Table_Region1_Territories,LocalID,Employees,EmployeeID,0.47368421052631576
+Table_Region1_Territories,LocalID,Orders,EmployeeID,0.47368421052631576
+vw_TerritoryMirror,RegionID,EmployeeTerritories,EmployeeID,0.4444444444444444
+vw_TerritoryMirror,RegionID,Employees,EmployeeID,0.4444444444444444
+vw_TerritoryMirror,RegionID,Orders,EmployeeID,0.4444444444444444
+Table_Region1_Territories,LocalID,Categories,CategoryID,0.42105263157894735
+Table_Region1_Territories,LocalID,Products,CategoryID,0.42105263157894735
+Table_Region1_Territories,OriginalTerritoryID,EmployeeTerritories,TerritoryID,0.3877551020408163
+Table_Region1_Territories,OriginalTerritoryID,vw_TerritoryMirror,TerritoryID,0.3584905660377358
+Table_Region1_Territories,OriginalTerritoryID,Territories,TerritoryID,0.3584905660377358
+Table_Region1_Territories,LocalID,Order Details,Quantity,0.3541666666666667
+##TempTerritoryBuffer,TempID,Products,SupplierID,0.2631578947368421
+##TempTerritoryBuffer,TempID,Suppliers,SupplierID,0.2631578947368421
+Final_TerritoryAssignmentReport,ReportID,Order Details,ProductID,0.24675324675324675
+Final_TerritoryAssignmentReport,ReportID,Products,ProductID,0.24675324675324675
+Table_Region1_Territories,LocalID,Order Details,ProductID,0.24675324675324675
+Table_Region1_Territories,LocalID,Products,ProductID,0.24675324675324675
+##TempTerritoryBuffer,TempID,Order Details,ProductID,0.24675324675324675
+##TempTerritoryBuffer,TempID,Products,ProductID,0.24675324675324675
+##TempTerritoryBuffer,TempID,Products,UnitsInStock,0.22807017543859648
+Table_Region1_Territories,LocalID,vw_TerritoryMirror,RegionID,0.21052631578947367
+Table_Region1_Territories,LocalID,Region,RegionID,0.21052631578947367
+Table_Region1_Territories,LocalID,Territories,RegionID,0.21052631578947367
+Table_Region1_Territories,LocalID,Products,UnitsInStock,0.20689655172413793
+Final_TerritoryAssignmentReport,ReportID,Order Details,Quantity,0.18181818181818182
+##TempTerritoryBuffer,TempID,Order Details,Quantity,0.18181818181818182
+Table_Region1_Territories,LocalID,Orders,ShipVia,0.15789473684210525
+Table_Region1_Territories,LocalID,Shippers,ShipperID,0.15789473684210525
+vw_TerritoryMirror,RegionID,Products,SupplierID,0.13793103448275862
+vw_TerritoryMirror,RegionID,Suppliers,SupplierID,0.13793103448275862
+Table_Region1_Territories,LocalID,Products,ReorderLevel,0.13043478260869565
+##TempTerritoryBuffer,TempID,Products,ReorderLevel,0.13043478260869565
+Final_TerritoryAssignmentReport,ReportID,Products,UnitsInStock,0.1111111111111111
+vw_TerritoryMirror,RegionID,Order Details,Quantity,0.08695652173913043
+Final_TerritoryAssignmentReport,ReportID,Products,UnitsOnOrder,0.07407407407407407
+##TempTerritoryBuffer,TempID,Products,UnitsOnOrder,0.07407407407407407
+vw_TerritoryMirror,RegionID,Order Details,ProductID,0.05194805194805195
+vw_TerritoryMirror,RegionID,Products,ProductID,0.05194805194805195
+vw_TerritoryMirror,RegionID,Products,UnitsInStock,0.03773584905660377
+Table_Region1_Territories,LocalID,Products,UnitsOnOrder,0.03571428571428571
+vw_TerritoryMirror,TerritoryID,Employees,PostalCode,0.01639344262295082

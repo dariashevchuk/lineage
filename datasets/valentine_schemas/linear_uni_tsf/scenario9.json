@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Table_OperationalReliabilityLedger",
+    "kind": "table",
+    "scenario": "linear_uni_tsf/scenario9",
+    "columns": [
+      {
+        "name": "ReliabilityID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "AuditContext",
+        "sql_type": "varchar",
+        "max_length": 25,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "SourcePKID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "EntityName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "CalculatedScore",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 18,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

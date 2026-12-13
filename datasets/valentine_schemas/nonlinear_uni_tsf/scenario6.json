@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Table_UnifiedChannelImpactLedger",
+    "kind": "table",
+    "scenario": "nonlinear_uni_tsf/scenario6",
+    "columns": [
+      {
+        "name": "ImpactAuditID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "ChannelSourceKey",
+        "sql_type": "nvarchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "ChannelType",
+        "sql_type": "nvarchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "ChannelLabel",
+        "sql_type": "nvarchar",
+        "max_length": 60,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "EngagementMass",
+        "sql_type": "float",
+        "max_length": null,
+        "precision": 53,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "MomentumCurvature",
+        "sql_type": "float",
+        "max_length": null,
+        "precision": 53,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "StabilityLogarithm",
+        "sql_type": "float",
+        "max_length": null,
+        "precision": 53,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

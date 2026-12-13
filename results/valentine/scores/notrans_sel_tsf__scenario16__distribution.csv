@@ -1,0 +1,18 @@
+table_1,column_1,table_2,column_2,score
+vw_BudgetProducts,CategoryID,Employees,EmployeeID,0.9565217391300189
+vw_BudgetProducts,CategoryID,Orders,EmployeeID,0.9498004501693205
+vw_BudgetProducts,ProductID,Products,ProductID,0.9355318144462704
+vw_BudgetProducts,ProductName,Products,ProductName,0.9285632469172882
+vw_BudgetProducts,ProductID,Order Details,ProductID,0.9280350966004083
+vw_BudgetProducts,CategoryID,Categories,CategoryID,0.9242473083615638
+vw_BudgetProducts,CategoryID,Products,CategoryID,0.9145593869731233
+vw_BudgetProducts,CategoryID,EmployeeTerritories,EmployeeID,0.9031738730452615
+vw_BudgetProducts,ProductID,Products,UnitsInStock,0.8797747376204565
+vw_BudgetProducts,ProductID,Orders,Freight,0.8763559216352527
+vw_BudgetProducts,ProductID,Order Details,Quantity,0.8269289158549369
+vw_BudgetProducts,ProductID,Suppliers,SupplierID,0.8238133547868061
+vw_BudgetProducts,ProductID,Products,UnitPrice,0.8049339988908949
+vw_BudgetProducts,ProductID,Products,SupplierID,0.8028806857093632
+vw_BudgetProducts,ProductID,Products,ReorderLevel,0.7786907449209977
+vw_BudgetProducts,ProductID,Order Details,UnitPrice,0.7755464208752321
+vw_BudgetProducts,ProductID,Products,UnitsOnOrder,0.738592661885467

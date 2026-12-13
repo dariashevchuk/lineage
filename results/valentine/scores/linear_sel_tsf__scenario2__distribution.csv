@@ -1,0 +1,65 @@
+table_1,column_1,table_2,column_2,score
+Final_UKMetricsReport,CustomerID,##TempUKLogisticsBuffer,CustomerID,1.0
+Table_UKLogistics,CustomerID,##TempUKLogisticsBuffer,CustomerID,1.0
+Final_UKMetricsReport,CustomerID,Table_UKLogistics,CustomerID,1.0
+Final_UKMetricsReport,FinalFuelSurcharge,##TempUKLogisticsBuffer,FuelSurcharge,1.0
+Table_UKLogistics,FuelSurcharge,##TempUKLogisticsBuffer,FuelSurcharge,1.0
+vw_UKOrderMetrics,FuelSurcharge,##TempUKLogisticsBuffer,FuelSurcharge,1.0
+Final_UKMetricsReport,FinalFuelSurcharge,Table_UKLogistics,FuelSurcharge,1.0
+Final_UKMetricsReport,FinalFuelSurcharge,vw_UKOrderMetrics,FuelSurcharge,1.0
+Table_UKLogistics,FuelSurcharge,vw_UKOrderMetrics,FuelSurcharge,1.0
+Final_UKMetricsReport,FinalLoyaltyPoints,##TempUKLogisticsBuffer,LoyaltyPoints,1.0
+Table_UKLogistics,LoyaltyPoints,##TempUKLogisticsBuffer,LoyaltyPoints,1.0
+vw_UKOrderMetrics,LoyaltyPoints,##TempUKLogisticsBuffer,LoyaltyPoints,1.0
+Final_UKMetricsReport,FinalLoyaltyPoints,Table_UKLogistics,LoyaltyPoints,1.0
+Final_UKMetricsReport,FinalLoyaltyPoints,vw_UKOrderMetrics,LoyaltyPoints,1.0
+Table_UKLogistics,LoyaltyPoints,vw_UKOrderMetrics,LoyaltyPoints,1.0
+Final_UKMetricsReport,ProcessingDate,##TempUKLogisticsBuffer,OrderDate,1.0
+Table_UKLogistics,OrderDate,##TempUKLogisticsBuffer,OrderDate,1.0
+Final_UKMetricsReport,ProcessingDate,Table_UKLogistics,OrderDate,1.0
+##TempUKLogisticsBuffer,TempID,Products,ProductID,1.0
+Table_UKLogistics,UKLogisticsID,Suppliers,SupplierID,1.0
+vw_UKOrderMetrics,OrderDate,Orders,ShippedDate,0.9783021424287658
+vw_UKOrderMetrics,OrderDate,Orders,OrderDate,0.9780719727798938
+vw_UKOrderMetrics,OrderID,Orders,OrderID,0.9778900003237351
+vw_UKOrderMetrics,OrderDate,##TempUKLogisticsBuffer,OrderDate,0.9772373815920402
+Final_UKMetricsReport,ProcessingDate,vw_UKOrderMetrics,OrderDate,0.9772373815920402
+Table_UKLogistics,OrderDate,vw_UKOrderMetrics,OrderDate,0.9772373815920402
+Table_UKLogistics,OriginalOrderID,vw_UKOrderMetrics,OrderID,0.9771683042341487
+##TempUKLogisticsBuffer,TempID,Order Details,ProductID,0.9755477929498256
+##TempUKLogisticsBuffer,TempID,Orders,Freight,0.9750756894693107
+Table_UKLogistics,OrderDate,Orders,ShippedDate,0.97326262866038
+vw_UKOrderMetrics,CustomerID,##TempUKLogisticsBuffer,CustomerID,0.9728538438693224
+Final_UKMetricsReport,CustomerID,vw_UKOrderMetrics,CustomerID,0.9728538438693224
+Table_UKLogistics,CustomerID,vw_UKOrderMetrics,CustomerID,0.9728538438693224
+Table_UKLogistics,OrderDate,Orders,OrderDate,0.9726739782176942
+Table_UKLogistics,OriginalOrderID,Orders,OrderID,0.9723717135622997
+##TempUKLogisticsBuffer,OrderDate,Orders,ShippedDate,0.9678298786748458
+Final_UKMetricsReport,ProcessingDate,Orders,ShippedDate,0.9678298786748458
+##TempUKLogisticsBuffer,OrderDate,Orders,RequiredDate,0.9676787600778207
+Final_UKMetricsReport,ProcessingDate,Orders,RequiredDate,0.9676787600778207
+##TempUKLogisticsBuffer,OrderDate,Orders,OrderDate,0.9673308504650416
+Final_UKMetricsReport,ProcessingDate,Orders,OrderDate,0.9673308504650416
+Table_UKLogistics,OrderDate,Orders,RequiredDate,0.9577863997858348
+Table_UKLogistics,UKLogisticsID,Order Details,UnitPrice,0.95418358253291
+Table_UKLogistics,UKLogisticsID,Products,SupplierID,0.9534516822386826
+vw_UKOrderMetrics,OrderDate,Orders,RequiredDate,0.9527185592348982
+Table_UKLogistics,UKLogisticsID,Order Details,Quantity,0.9496219346430578
+vw_UKOrderMetrics,OrderID,Order Details,OrderID,0.94619207292746
+Table_UKLogistics,OriginalOrderID,Order Details,OrderID,0.9452932004457291
+Table_UKLogistics,UKLogisticsID,Products,UnitPrice,0.9411200766953376
+##TempUKLogisticsBuffer,TempID,Products,UnitsInStock,0.893956125951255
+##TempUKLogisticsBuffer,TempID,Products,UnitsOnOrder,0.8923315259490537
+Table_UKLogistics,UKLogisticsID,Products,ReorderLevel,0.8893288784392382
+##TempUKLogisticsBuffer,TempID,Order Details,Quantity,0.8784628505497104
+Table_UKLogistics,UKLogisticsID,Products,UnitsInStock,0.8597242443822063
+Table_UKLogistics,UKLogisticsID,Products,UnitsOnOrder,0.8359388661563872
+Table_UKLogistics,UKLogisticsID,Orders,Freight,0.8296174016372515
+Table_UKLogistics,UKLogisticsID,Products,ProductID,0.7951856204876481
+##TempUKLogisticsBuffer,TempID,Products,UnitPrice,0.7945512544185545
+##TempUKLogisticsBuffer,TempID,Order Details,UnitPrice,0.7896163456562785
+Table_UKLogistics,UKLogisticsID,Order Details,ProductID,0.7686277225322863
+##TempUKLogisticsBuffer,TempID,Products,ReorderLevel,0.0
+##TempUKLogisticsBuffer,TempID,Products,SupplierID,0.0
+##TempUKLogisticsBuffer,TempID,Suppliers,SupplierID,0.0
+Table_UKLogistics,UKLogisticsID,##TempUKLogisticsBuffer,TempID,0.0

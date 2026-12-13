@@ -1,0 +1,15 @@
+table_1,column_1,table_2,column_2,score
+Table_FaxBroadcastList,OriginalPartnerID,Customers,CustomerID,1.0
+Table_FaxBroadcastList,BroadcastID,Products,ProductID,1.0
+Table_FaxBroadcastList,BroadcastID,Suppliers,SupplierID,1.0
+Table_FaxBroadcastList,OriginalPartnerID,Orders,CustomerID,0.9902707864905606
+Table_FaxBroadcastList,FaxNumber,Customers,Fax,0.9635646578560635
+Table_FaxBroadcastList,BroadcastID,Order Details,ProductID,0.9632089332414346
+Table_FaxBroadcastList,BroadcastID,Products,SupplierID,0.9534516822386826
+Table_FaxBroadcastList,BroadcastID,Orders,Freight,0.897864082507278
+Table_FaxBroadcastList,BroadcastID,Products,ReorderLevel,0.8893288784392382
+Table_FaxBroadcastList,BroadcastID,Products,UnitsInStock,0.8461061664653262
+Table_FaxBroadcastList,BroadcastID,Order Details,Quantity,0.7837511716691413
+Table_FaxBroadcastList,BroadcastID,Products,UnitPrice,0.7607516604316364
+Table_FaxBroadcastList,BroadcastID,Order Details,UnitPrice,0.7442944960522021
+Table_FaxBroadcastList,BroadcastID,Products,UnitsOnOrder,0.6943377241127909

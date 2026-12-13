@@ -1,0 +1,7 @@
+table_1,column_1,table_2,column_2,score
+Table_SustainabilityScalabilityLedger,EntryID,Categories,CategoryID,1.0
+Table_SustainabilityScalabilityLedger,EntryID,Employees,EmployeeID,1.0
+Table_SustainabilityScalabilityLedger,EntityLabel,Shippers,CompanyName,0.9481481481481482
+Table_SustainabilityScalabilityLedger,EntryID,EmployeeTerritories,EmployeeID,0.9412035487113748
+Table_SustainabilityScalabilityLedger,EntryID,Products,CategoryID,0.9409214092142512
+Table_SustainabilityScalabilityLedger,EntryID,Orders,EmployeeID,0.9388067545641244

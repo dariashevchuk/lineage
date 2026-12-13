@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Table_UnifiedFulfillmentVelocityLedger",
+    "kind": "table",
+    "scenario": "nonlinear_uni_tsf/scenario12",
+    "columns": [
+      {
+        "name": "VelocityAuditID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "SourceInstanceKey",
+        "sql_type": "nvarchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "OperationalDomain",
+        "sql_type": "nvarchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "EntityLabel",
+        "sql_type": "nvarchar",
+        "max_length": 60,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "KineticThroughput",
+        "sql_type": "float",
+        "max_length": null,
+        "precision": 53,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "SystemicFrictionScore",
+        "sql_type": "float",
+        "max_length": null,
+        "precision": 53,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "AccelerationPotential",
+        "sql_type": "float",
+        "max_length": null,
+        "precision": 53,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

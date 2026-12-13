@@ -1,0 +1,6 @@
+table_1,column_1,table_2,column_2,score
+Table_EnvironmentalComplianceLedger,ComplianceAuditID,Region,RegionID,1.0
+Table_EnvironmentalComplianceLedger,ComplianceAuditID,Shippers,ShipperID,1.0
+Table_EnvironmentalComplianceLedger,ComplianceAuditID,Orders,ShipVia,0.9767770280868676
+Table_EnvironmentalComplianceLedger,ComplianceAuditID,Territories,RegionID,0.943952802359882
+Table_EnvironmentalComplianceLedger,ProductName,Products,ProductName,0.8860148458494129

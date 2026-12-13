@@ -1,0 +1,21 @@
+table_1,column_1,table_2,column_2,score
+Table_CustomerOrderGeoLedger,GeoAuditID,Suppliers,SupplierID,1.0
+Table_CustomerOrderGeoLedger,RequiredDate,Orders,RequiredDate,0.972478375501692
+Table_CustomerOrderGeoLedger,RequiredDate,Orders,OrderDate,0.9701633245625981
+Table_CustomerOrderGeoLedger,RequiredDate,Orders,ShippedDate,0.969019130734403
+Table_CustomerOrderGeoLedger,OrderID,Orders,OrderID,0.9687804786028869
+Table_CustomerOrderGeoLedger,GeoAuditID,Products,SupplierID,0.9534516822386826
+Table_CustomerOrderGeoLedger,GeoAuditID,Order Details,UnitPrice,0.9471506549125158
+Table_CustomerOrderGeoLedger,GeoAuditID,Order Details,Quantity,0.9340914647528522
+Table_CustomerOrderGeoLedger,GeoAuditID,Products,UnitPrice,0.9179561393744913
+Table_CustomerOrderGeoLedger,OrderID,Order Details,OrderID,0.9151417923138544
+Table_CustomerOrderGeoLedger,GeoAuditID,Products,ReorderLevel,0.8893288784392382
+Table_CustomerOrderGeoLedger,GeoAuditID,Products,UnitsInStock,0.8443042490733091
+Table_CustomerOrderGeoLedger,GeoAuditID,Products,UnitsOnOrder,0.840437743934961
+Table_CustomerOrderGeoLedger,GeoAuditID,Orders,Freight,0.8201320606377599
+Table_CustomerOrderGeoLedger,GeoAuditID,Products,ProductID,0.7828931484540282
+Table_CustomerOrderGeoLedger,ShipCity,Employees,City,0.7825432656130075
+Table_CustomerOrderGeoLedger,ShipCity,Customers,City,0.77373677778233
+Table_CustomerOrderGeoLedger,ShipCity,Suppliers,City,0.7725802974777342
+Table_CustomerOrderGeoLedger,ShipCity,Orders,ShipCity,0.761922668554428
+Table_CustomerOrderGeoLedger,GeoAuditID,Order Details,ProductID,0.7572102000667902

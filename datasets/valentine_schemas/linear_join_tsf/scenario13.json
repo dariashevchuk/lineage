@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Table_CategoryInventoryForecastLedger",
+    "kind": "table",
+    "scenario": "linear_join_tsf/scenario13",
+    "columns": [
+      {
+        "name": "ForecastAuditID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "ProductID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "CategoryID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "ProductName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "CategoryName",
+        "sql_type": "nvarchar",
+        "max_length": 15,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "MarkedUpPrice",
+        "sql_type": "money",
+        "max_length": null,
+        "precision": 19,
+        "scale": 4,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "ProjectedHoldingCost",
+        "sql_type": "money",
+        "max_length": null,
+        "precision": 19,
+        "scale": 4,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "StockCriticalityIndex",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 18,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

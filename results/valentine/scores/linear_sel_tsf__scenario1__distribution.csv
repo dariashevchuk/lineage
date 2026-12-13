@@ -1,0 +1,134 @@
+table_1,column_1,table_2,column_2,score
+Final_ProductReport,ProductName,##TempProductBuffer,ProductName,1.0
+Table_IntlProducts,ProductName,##TempProductBuffer,ProductName,1.0
+Final_ProductReport,ProductName,Table_IntlProducts,ProductName,1.0
+Table_IntlProducts,IntlProductID,Categories,CategoryID,1.0
+Table_IntlProducts,IntlProductID,Employees,EmployeeID,1.0
+Final_ProductReport,FinalPrice,##TempProductBuffer,AdjustedPrice,1.0
+Table_IntlProducts,AdjustedPrice,##TempProductBuffer,AdjustedPrice,1.0
+##TempProductBuffer,TempID,Products,ProductID,1.0
+##TempProductBuffer,TempID,Suppliers,SupplierID,1.0
+Final_ProductReport,FinalPrice,Table_IntlProducts,AdjustedPrice,1.0
+Final_ProductReport,ReportID,Products,ProductID,1.0
+vw_IntlProductPricing,ProductName,Products,ProductName,0.9937207443767474
+vw_IntlProductPricing,ProductID,Suppliers,SupplierID,0.9817657777828495
+vw_IntlProductPricing,ProductID,Order Details,ProductID,0.9814307078760192
+vw_IntlProductPricing,CategoryID,Products,CategoryID,0.9804275229029846
+vw_IntlProductPricing,ProductID,Products,ProductID,0.9803748373465317
+vw_IntlProductPricing,ProductID,Products,SupplierID,0.9752794306385448
+vw_IntlProductPricing,ProductID,##TempProductBuffer,TempID,0.9728908031419421
+Final_ProductReport,ReportID,Order Details,ProductID,0.9719006128231046
+##TempProductBuffer,TempID,Orders,Freight,0.9672770728625489
+##TempProductBuffer,TempID,Products,UnitPrice,0.9629431892641693
+##TempProductBuffer,TempID,Products,SupplierID,0.9626204668259145
+vw_IntlProductPricing,CategoryID,Orders,EmployeeID,0.9585024739671137
+Final_ProductReport,ReportID,Order Details,UnitPrice,0.9536963000656874
+Final_ProductReport,ReportID,vw_IntlProductPricing,ProductID,0.9523809523809523
+vw_IntlProductPricing,AdjustedPrice,##TempProductBuffer,TempID,0.9522797321711957
+##TempProductBuffer,TempID,Order Details,ProductID,0.9517723739701003
+##TempProductBuffer,TempID,Order Details,UnitPrice,0.9515034760031557
+Table_IntlProducts,IntlProductID,EmployeeTerritories,EmployeeID,0.9412035487113748
+Table_IntlProducts,IntlProductID,Products,CategoryID,0.9409214092142512
+Table_IntlProducts,IntlProductID,Orders,EmployeeID,0.9388067545641244
+Final_ProductReport,ReportID,Orders,Freight,0.9346714894628899
+Table_IntlProducts,OriginalID,vw_IntlProductPricing,ProductID,0.9340216515282963
+##TempProductBuffer,TempID,Order Details,Quantity,0.9339947943319673
+vw_IntlProductPricing,CategoryID,Employees,EmployeeID,0.933615221987113
+Final_ProductReport,ReportID,Products,UnitPrice,0.9281476598552119
+Final_ProductReport,ReportID,Products,UnitsInStock,0.9277042942562058
+##TempProductBuffer,TempID,Products,UnitsInStock,0.925524222704266
+Table_IntlProducts,OriginalID,Order Details,ProductID,0.9211536352672269
+Table_IntlProducts,ProductName,Products,ProductName,0.9155686368460725
+vw_IntlProductPricing,AdjustedPrice,Products,UnitsInStock,0.9154382054316367
+Final_ProductReport,ReportID,Order Details,Quantity,0.9144304273983846
+vw_IntlProductPricing,ProductID,Orders,Freight,0.9079525338257344
+vw_IntlProductPricing,AdjustedPrice,Products,UnitPrice,0.9063003070958174
+Table_IntlProducts,OriginalID,Products,ProductID,0.9061639949527746
+vw_IntlProductPricing,AdjustedPrice,Order Details,Quantity,0.9050519579284018
+##TempProductBuffer,AdjustedPrice,Suppliers,SupplierID,0.904551938788456
+Final_ProductReport,FinalPrice,Suppliers,SupplierID,0.904551938788456
+vw_IntlProductPricing,ProductID,Products,UnitsInStock,0.9020102628377807
+Table_IntlProducts,OriginalID,Orders,Freight,0.9007658005664169
+vw_IntlProductPricing,ProductName,##TempProductBuffer,ProductName,0.8979538811300877
+Final_ProductReport,ProductName,vw_IntlProductPricing,ProductName,0.8979538811300877
+Table_IntlProducts,ProductName,vw_IntlProductPricing,ProductName,0.8979538811300877
+vw_IntlProductPricing,ProductID,Products,ReorderLevel,0.897258492430621
+##TempProductBuffer,AdjustedPrice,Products,ReorderLevel,0.8965538236723412
+Final_ProductReport,FinalPrice,Products,ReorderLevel,0.8965538236723412
+##TempProductBuffer,AdjustedPrice,Order Details,Quantity,0.8965254417982209
+Final_ProductReport,FinalPrice,Order Details,Quantity,0.8965254417982209
+vw_IntlProductPricing,CategoryID,Categories,CategoryID,0.8963852884135596
+##TempProductBuffer,AdjustedPrice,Products,UnitPrice,0.8950025145752847
+Final_ProductReport,FinalPrice,Products,UnitPrice,0.8950025145752847
+##TempProductBuffer,AdjustedPrice,Products,SupplierID,0.8948017528665304
+Final_ProductReport,FinalPrice,Products,SupplierID,0.8948017528665304
+vw_IntlProductPricing,AdjustedPrice,##TempProductBuffer,AdjustedPrice,0.8946608946607915
+Final_ProductReport,FinalPrice,vw_IntlProductPricing,AdjustedPrice,0.8946608946607915
+Table_IntlProducts,AdjustedPrice,vw_IntlProductPricing,AdjustedPrice,0.8946608946607915
+##TempProductBuffer,ProductName,Products,ProductName,0.8929194279734914
+Final_ProductReport,ProductName,Products,ProductName,0.8929194279734914
+Table_IntlProducts,AdjustedPrice,Order Details,Quantity,0.8923168392634923
+Final_ProductReport,ReportID,vw_IntlProductPricing,AdjustedPrice,0.8892662781276431
+##TempProductBuffer,AdjustedPrice,Order Details,UnitPrice,0.8850972183339314
+Final_ProductReport,FinalPrice,Order Details,UnitPrice,0.8850972183339314
+Final_ProductReport,ReportID,Products,ReorderLevel,0.8845888044229441
+##TempProductBuffer,TempID,Products,ReorderLevel,0.8810707456978104
+Table_IntlProducts,OriginalID,Products,UnitsInStock,0.8763946892724882
+Table_IntlProducts,AdjustedPrice,Products,UnitPrice,0.8760318286603994
+Table_IntlProducts,IntlProductID,vw_IntlProductPricing,CategoryID,0.8713152598558012
+Final_ProductReport,ReportID,Suppliers,SupplierID,0.8693121179777493
+vw_IntlProductPricing,AdjustedPrice,Order Details,UnitPrice,0.8658373624529272
+vw_IntlProductPricing,AdjustedPrice,Products,ProductID,0.8639199117303412
+vw_IntlProductPricing,AdjustedPrice,Orders,Freight,0.8619367202611463
+vw_IntlProductPricing,AdjustedPrice,Suppliers,SupplierID,0.8570729428515494
+Table_IntlProducts,AdjustedPrice,Order Details,UnitPrice,0.8554365266949908
+Table_IntlProducts,AdjustedPrice,Products,UnitsInStock,0.8533106754870124
+Table_IntlProducts,AdjustedPrice,Orders,Freight,0.8523080497120376
+vw_IntlProductPricing,AdjustedPrice,Order Details,ProductID,0.8482439180548416
+vw_IntlProductPricing,CategoryID,EmployeeTerritories,EmployeeID,0.8458802637262307
+Final_ProductReport,ReportID,Products,SupplierID,0.84007875738374
+vw_IntlProductPricing,AdjustedPrice,Products,SupplierID,0.8320477381045407
+vw_IntlProductPricing,ProductID,Order Details,Quantity,0.8289685676005278
+Table_IntlProducts,OriginalID,vw_IntlProductPricing,AdjustedPrice,0.828568346099674
+Table_IntlProducts,AdjustedPrice,Products,UnitsOnOrder,0.8215693755562007
+Table_IntlProducts,AdjustedPrice,Products,ProductID,0.8177813645382893
+##TempProductBuffer,AdjustedPrice,Products,UnitsInStock,0.8174410098502857
+Final_ProductReport,FinalPrice,Products,UnitsInStock,0.8174410098502857
+vw_IntlProductPricing,ProductID,Products,UnitPrice,0.8124251423263289
+vw_IntlProductPricing,AdjustedPrice,Products,UnitsOnOrder,0.8046028293646313
+Table_IntlProducts,AdjustedPrice,Order Details,ProductID,0.8045514625593456
+Table_IntlProducts,OriginalID,Order Details,Quantity,0.801136731895609
+vw_IntlProductPricing,AdjustedPrice,Products,ReorderLevel,0.8000742183875426
+Table_IntlProducts,AdjustedPrice,Suppliers,SupplierID,0.7991477343114205
+vw_IntlProductPricing,ProductID,Order Details,UnitPrice,0.7909479231091958
+##TempProductBuffer,AdjustedPrice,Products,ProductID,0.7843167320905721
+Final_ProductReport,FinalPrice,Products,ProductID,0.7843167320905721
+Final_ProductReport,ReportID,##TempProductBuffer,AdjustedPrice,0.7831159287155156
+vw_IntlProductPricing,ProductID,##TempProductBuffer,AdjustedPrice,0.7798742138365564
+Final_ProductReport,FinalPrice,vw_IntlProductPricing,ProductID,0.7798742138365564
+Table_IntlProducts,AdjustedPrice,vw_IntlProductPricing,ProductID,0.7798742138365564
+Table_IntlProducts,AdjustedPrice,Products,SupplierID,0.7775706977542409
+##TempProductBuffer,AdjustedPrice,Order Details,ProductID,0.7759576747328295
+Final_ProductReport,FinalPrice,Order Details,ProductID,0.7759576747328295
+Final_ProductReport,FinalPrice,##TempProductBuffer,TempID,0.7749747729568097
+Table_IntlProducts,AdjustedPrice,##TempProductBuffer,TempID,0.7749747729568097
+Final_ProductReport,ReportID,Products,UnitsOnOrder,0.7632677400119261
+##TempProductBuffer,AdjustedPrice,Orders,Freight,0.7604304089712346
+Final_ProductReport,FinalPrice,Orders,Freight,0.7604304089712346
+Table_IntlProducts,AdjustedPrice,Products,ReorderLevel,0.7593331768021254
+Table_IntlProducts,OriginalID,Order Details,UnitPrice,0.740684373821548
+Table_IntlProducts,OriginalID,Products,ReorderLevel,0.7349582410089294
+vw_IntlProductPricing,ProductID,Products,UnitsOnOrder,0.7306254917388745
+##TempProductBuffer,TempID,Products,UnitsOnOrder,0.7293447293447294
+##TempProductBuffer,AdjustedPrice,Products,UnitsOnOrder,0.7259168527994034
+Final_ProductReport,FinalPrice,Products,UnitsOnOrder,0.7259168527994034
+Final_ProductReport,ReportID,Table_IntlProducts,AdjustedPrice,0.7199100112485939
+Table_IntlProducts,OriginalID,Products,UnitPrice,0.7176710070160041
+Table_IntlProducts,OriginalID,##TempProductBuffer,AdjustedPrice,0.7174449701707616
+Final_ProductReport,FinalPrice,Table_IntlProducts,OriginalID,0.7174449701707616
+Table_IntlProducts,OriginalID,Products,UnitsOnOrder,0.7132389842416964
+Table_IntlProducts,OriginalID,Products,SupplierID,0.6983053452716702
+Table_IntlProducts,OriginalID,Suppliers,SupplierID,0.682796723185302
+Final_ProductReport,ReportID,##TempProductBuffer,TempID,0.0
+Table_IntlProducts,OriginalID,##TempProductBuffer,TempID,0.0
+Final_ProductReport,ReportID,Table_IntlProducts,OriginalID,0.0

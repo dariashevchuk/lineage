@@ -1,0 +1,218 @@
+[
+  {
+    "name": "##TempLuxuryBuffer",
+    "kind": "temp",
+    "scenario": "nonlinear_sel_tsf/scenario10",
+    "columns": [
+      {
+        "name": "TempID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "ProductName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "LuxuryTaxPenalty",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "SaturationIndex",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "Final_LuxuryPricingRegistry",
+    "kind": "table",
+    "scenario": "nonlinear_sel_tsf/scenario10",
+    "columns": [
+      {
+        "name": "ReportID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "ItemName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "AssessedPenalty",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "MarketResistance",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "AuditStatus",
+        "sql_type": "varchar",
+        "max_length": 25,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "Table_Premium_Confections",
+    "kind": "table",
+    "scenario": "nonlinear_sel_tsf/scenario10",
+    "columns": [
+      {
+        "name": "LuxuryAuditID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "OriginalProductID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "ProductName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "LuxuryTaxPenalty",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "SaturationIndex",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "vw_LuxuryTaxMetrics",
+    "kind": "view",
+    "scenario": "nonlinear_sel_tsf/scenario10",
+    "columns": [
+      {
+        "name": "ProductID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": false,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "ProductName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": false,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "CategoryID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "UnitPrice",
+        "sql_type": "money",
+        "max_length": null,
+        "precision": 19,
+        "scale": 4,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "LuxuryTaxPenalty",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "SaturationIndex",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

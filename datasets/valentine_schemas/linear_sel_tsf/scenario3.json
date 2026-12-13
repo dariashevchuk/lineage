@@ -1,0 +1,227 @@
+[
+  {
+    "name": "##TempInventoryBuffer",
+    "kind": "temp",
+    "scenario": "linear_sel_tsf/scenario3",
+    "columns": [
+      {
+        "name": "TempID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "ProductName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "StorageCost",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "InsurancePremium",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "Final_InventoryCostsReport",
+    "kind": "table",
+    "scenario": "linear_sel_tsf/scenario3",
+    "columns": [
+      {
+        "name": "ReportID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "ProductName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "TotalHoldingCost",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "RiskPremium",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "ReportStatus",
+        "sql_type": "varchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "Table_SupplierInventory",
+    "kind": "table",
+    "scenario": "linear_sel_tsf/scenario3",
+    "columns": [
+      {
+        "name": "InventoryMetricID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "OriginalProductID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "ProductName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "SupplierID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "StorageCost",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "InsurancePremium",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "vw_InventoryMetrics",
+    "kind": "view",
+    "scenario": "linear_sel_tsf/scenario3",
+    "columns": [
+      {
+        "name": "ProductID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": false,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "ProductName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": false,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "SupplierID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "UnitsInStock",
+        "sql_type": "smallint",
+        "max_length": null,
+        "precision": 5,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "StorageCost",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "InsurancePremium",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

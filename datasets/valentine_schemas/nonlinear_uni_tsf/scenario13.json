@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Table_UnifiedStructuralEntropyLedger",
+    "kind": "table",
+    "scenario": "nonlinear_uni_tsf/scenario13",
+    "columns": [
+      {
+        "name": "EntropyAuditID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "SourceNodeKey",
+        "sql_type": "nvarchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "NodeHierarchy",
+        "sql_type": "nvarchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "NodeIdentifier",
+        "sql_type": "nvarchar",
+        "max_length": 60,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "OrganizationalMass",
+        "sql_type": "float",
+        "max_length": null,
+        "precision": 53,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "NetworkComplexity",
+        "sql_type": "float",
+        "max_length": null,
+        "precision": 53,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "FragilityExponent",
+        "sql_type": "float",
+        "max_length": null,
+        "precision": 53,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

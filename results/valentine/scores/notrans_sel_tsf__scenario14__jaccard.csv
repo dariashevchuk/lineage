@@ -1,0 +1,103 @@
+table_1,column_1,table_2,column_2,score
+Final_CarrierSLAPenalty,AffectedCustomer,Table_FederalShipping_Violations,CustomerID,1.0
+Final_CarrierSLAPenalty,TargetDelivery,Table_FederalShipping_Violations,RequiredDate,1.0
+Final_CarrierSLAPenalty,AffectedCustomer,##TempSLABuffer,CustomerID,1.0
+Final_CarrierSLAPenalty,TargetDelivery,##TempSLABuffer,RequiredDate,1.0
+Table_FederalShipping_Violations,CustomerID,##TempSLABuffer,CustomerID,1.0
+Table_FederalShipping_Violations,RequiredDate,##TempSLABuffer,RequiredDate,1.0
+Table_FederalShipping_Violations,ViolationID,EmployeeTerritories,EmployeeID,1.0
+Table_FederalShipping_Violations,ViolationID,Employees,EmployeeID,1.0
+Table_FederalShipping_Violations,ViolationID,Orders,EmployeeID,1.0
+vw_LateShipments,ShipVia,Orders,ShipVia,1.0
+vw_LateShipments,ShipVia,Shippers,ShipperID,1.0
+Table_FederalShipping_Violations,ViolationID,Categories,CategoryID,0.8888888888888888
+Table_FederalShipping_Violations,ViolationID,Products,CategoryID,0.8888888888888888
+vw_LateShipments,ShipVia,Region,RegionID,0.75
+vw_LateShipments,ShipVia,Territories,RegionID,0.75
+vw_LateShipments,ShippedDate,Orders,ShippedDate,0.6098191214470284
+vw_LateShipments,RequiredDate,Orders,ShippedDate,0.5943152454780362
+vw_LateShipments,ShippedDate,Orders,OrderDate,0.59375
+vw_LateShipments,ShippedDate,Orders,RequiredDate,0.5925110132158591
+vw_LateShipments,RequiredDate,Orders,RequiredDate,0.5859030837004405
+vw_LateShipments,RequiredDate,Orders,OrderDate,0.5729166666666666
+Table_FederalShipping_Violations,ViolationID,Region,RegionID,0.4444444444444444
+Table_FederalShipping_Violations,ViolationID,Territories,RegionID,0.4444444444444444
+Final_CarrierSLAPenalty,TargetDelivery,vw_LateShipments,RequiredDate,0.4
+Table_FederalShipping_Violations,RequiredDate,vw_LateShipments,RequiredDate,0.4
+vw_LateShipments,RequiredDate,##TempSLABuffer,RequiredDate,0.4
+vw_LateShipments,ShipVia,Categories,CategoryID,0.375
+vw_LateShipments,ShipVia,Products,CategoryID,0.375
+Table_FederalShipping_Violations,ShippedDate,vw_LateShipments,ShippedDate,0.36363636363636365
+Final_CarrierSLAPenalty,TargetDelivery,Table_FederalShipping_Violations,ShippedDate,0.35714285714285715
+Table_FederalShipping_Violations,ShippedDate,##TempSLABuffer,RequiredDate,0.35714285714285715
+Table_FederalShipping_Violations,ViolationID,vw_LateShipments,ShipVia,0.3333333333333333
+Table_FederalShipping_Violations,ViolationID,Orders,ShipVia,0.3333333333333333
+Table_FederalShipping_Violations,ViolationID,Shippers,ShipperID,0.3333333333333333
+vw_LateShipments,ShipVia,EmployeeTerritories,EmployeeID,0.3333333333333333
+vw_LateShipments,ShipVia,Employees,EmployeeID,0.3333333333333333
+vw_LateShipments,ShipVia,Orders,EmployeeID,0.3333333333333333
+vw_LateShipments,CustomerID,Orders,CustomerID,0.3146067415730337
+Final_CarrierSLAPenalty,ReportID,Products,SupplierID,0.3103448275862069
+Final_CarrierSLAPenalty,ReportID,Suppliers,SupplierID,0.3103448275862069
+Table_FederalShipping_Violations,ViolationID,Products,SupplierID,0.3103448275862069
+Table_FederalShipping_Violations,ViolationID,Suppliers,SupplierID,0.3103448275862069
+##TempSLABuffer,TempID,Products,SupplierID,0.3103448275862069
+##TempSLABuffer,TempID,Suppliers,SupplierID,0.3103448275862069
+vw_LateShipments,CustomerID,Customers,CustomerID,0.3076923076923077
+Final_CarrierSLAPenalty,AffectedCustomer,vw_LateShipments,CustomerID,0.2857142857142857
+Table_FederalShipping_Violations,CustomerID,vw_LateShipments,CustomerID,0.2857142857142857
+vw_LateShipments,CustomerID,##TempSLABuffer,CustomerID,0.2857142857142857
+Table_FederalShipping_Violations,ShippedDate,Orders,ShippedDate,0.2454780361757106
+Table_FederalShipping_Violations,OriginalOrderID,vw_LateShipments,OrderID,0.24324324324324326
+Table_FederalShipping_Violations,ShippedDate,Orders,OrderDate,0.23541666666666666
+Final_CarrierSLAPenalty,TargetDelivery,vw_LateShipments,ShippedDate,0.23529411764705882
+Table_FederalShipping_Violations,RequiredDate,vw_LateShipments,ShippedDate,0.23529411764705882
+vw_LateShipments,ShippedDate,##TempSLABuffer,RequiredDate,0.23529411764705882
+Table_FederalShipping_Violations,ShippedDate,vw_LateShipments,RequiredDate,0.23076923076923078
+Table_FederalShipping_Violations,ShippedDate,Orders,RequiredDate,0.22466960352422907
+Final_CarrierSLAPenalty,TargetDelivery,Orders,OrderDate,0.2
+Table_FederalShipping_Violations,RequiredDate,Orders,OrderDate,0.2
+##TempSLABuffer,RequiredDate,Orders,OrderDate,0.2
+Final_CarrierSLAPenalty,TargetDelivery,Orders,ShippedDate,0.19896640826873385
+Table_FederalShipping_Violations,RequiredDate,Orders,ShippedDate,0.19896640826873385
+##TempSLABuffer,RequiredDate,Orders,ShippedDate,0.19896640826873385
+Final_CarrierSLAPenalty,TargetDelivery,Orders,RequiredDate,0.1960352422907489
+Table_FederalShipping_Violations,RequiredDate,Orders,RequiredDate,0.1960352422907489
+##TempSLABuffer,RequiredDate,Orders,RequiredDate,0.1960352422907489
+Table_FederalShipping_Violations,ViolationID,Order Details,Quantity,0.1956521739130435
+##TempSLABuffer,TempID,Order Details,Quantity,0.1702127659574468
+Final_CarrierSLAPenalty,ReportID,Products,UnitsInStock,0.15384615384615385
+Final_CarrierSLAPenalty,ReportID,Products,ReorderLevel,0.14285714285714285
+##TempSLABuffer,TempID,Products,ReorderLevel,0.14285714285714285
+Final_CarrierSLAPenalty,TargetDelivery,Employees,HireDate,0.13333333333333333
+Table_FederalShipping_Violations,RequiredDate,Employees,HireDate,0.13333333333333333
+##TempSLABuffer,RequiredDate,Employees,HireDate,0.13333333333333333
+Final_CarrierSLAPenalty,ReportID,Order Details,ProductID,0.11688311688311688
+Final_CarrierSLAPenalty,ReportID,Products,ProductID,0.11688311688311688
+Table_FederalShipping_Violations,ViolationID,Order Details,ProductID,0.11688311688311688
+Table_FederalShipping_Violations,ViolationID,Products,ProductID,0.11688311688311688
+##TempSLABuffer,TempID,Order Details,ProductID,0.11688311688311688
+##TempSLABuffer,TempID,Products,ProductID,0.11688311688311688
+##TempSLABuffer,TempID,Products,UnitsInStock,0.1111111111111111
+vw_LateShipments,ShipVia,Products,SupplierID,0.10344827586206896
+vw_LateShipments,ShipVia,Suppliers,SupplierID,0.10344827586206896
+Table_FederalShipping_Violations,ViolationID,Products,UnitsInStock,0.09090909090909091
+Final_CarrierSLAPenalty,AffectedCustomer,Orders,CustomerID,0.0898876404494382
+Table_FederalShipping_Violations,CustomerID,Orders,CustomerID,0.0898876404494382
+##TempSLABuffer,CustomerID,Orders,CustomerID,0.0898876404494382
+Final_CarrierSLAPenalty,AffectedCustomer,Customers,CustomerID,0.08791208791208792
+Table_FederalShipping_Violations,CustomerID,Customers,CustomerID,0.08791208791208792
+##TempSLABuffer,CustomerID,Customers,CustomerID,0.08791208791208792
+Final_CarrierSLAPenalty,ReportID,Order Details,Quantity,0.0784313725490196
+vw_LateShipments,RequiredDate,Employees,HireDate,0.075
+Table_FederalShipping_Violations,ViolationID,Products,ReorderLevel,0.06666666666666667
+vw_LateShipments,ShipVia,Order Details,Quantity,0.06521739130434782
+Final_CarrierSLAPenalty,ReportID,Products,UnitsOnOrder,0.05555555555555555
+##TempSLABuffer,TempID,Products,UnitsOnOrder,0.05555555555555555
+vw_LateShipments,OrderID,Order Details,OrderID,0.04534005037783375
+vw_LateShipments,OrderID,Orders,OrderID,0.04457831325301205
+vw_LateShipments,ShipVia,Order Details,ProductID,0.03896103896103896
+vw_LateShipments,ShipVia,Products,ProductID,0.03896103896103896
+vw_LateShipments,ShipVia,Products,UnitsInStock,0.018867924528301886
+Table_FederalShipping_Violations,OriginalOrderID,Order Details,OrderID,0.018421052631578946
+Table_FederalShipping_Violations,OriginalOrderID,Orders,OrderID,0.010843373493975903

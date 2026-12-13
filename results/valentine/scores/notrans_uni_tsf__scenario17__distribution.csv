@@ -1,0 +1,8 @@
+table_1,column_1,table_2,column_2,score
+Table_UniversalHierarchyLedger,ChildEntityID,Orders,OrderID,1.0
+Table_UniversalHierarchyLedger,ChildEntityID,Order Details,OrderID,0.9966113595706294
+Table_UniversalHierarchyLedger,ParentEntityID,Orders,EmployeeID,0.99597625093844
+Table_UniversalHierarchyLedger,ParentEntityID,Products,CategoryID,0.9829743907488321
+Table_UniversalHierarchyLedger,ParentEntityID,Employees,EmployeeID,0.9550930996712791
+Table_UniversalHierarchyLedger,ParentEntityID,Categories,CategoryID,0.9393081959415751
+Table_UniversalHierarchyLedger,ParentEntityID,EmployeeTerritories,EmployeeID,0.8773188230356613

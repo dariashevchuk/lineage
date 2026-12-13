@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Table_UnifiedMarketNodeLedger",
+    "kind": "table",
+    "scenario": "nonlinear_uni_tsf/scenario7",
+    "columns": [
+      {
+        "name": "NodeAuditID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "NodeSourceKey",
+        "sql_type": "nvarchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "NodeClass",
+        "sql_type": "nvarchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "NodeDescriptor",
+        "sql_type": "nvarchar",
+        "max_length": 60,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "OperationalVolume",
+        "sql_type": "float",
+        "max_length": null,
+        "precision": 53,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "StructuralScalingScore",
+        "sql_type": "float",
+        "max_length": null,
+        "precision": 53,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "ExpansionLogarithm",
+        "sql_type": "float",
+        "max_length": null,
+        "precision": 53,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

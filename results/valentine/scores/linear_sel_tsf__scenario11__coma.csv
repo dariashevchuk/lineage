@@ -1,0 +1,30 @@
+table_1,column_1,table_2,column_2,score
+vw_ProductDepreciation,CategoryID,Categories,CategoryID,0.90625
+vw_ProductDepreciation,CategoryID,Products,CategoryID,0.7941176470588236
+vw_ProductDepreciation,UnitPrice,Products,UnitPrice,0.719991403467515
+vw_ProductDepreciation,UnitPrice,Order Details,UnitPrice,0.6674739266671832
+vw_ProductDepreciation,CategoryID,Employees,EmployeeID,0.6323529411764706
+vw_ProductDepreciation,ProductName,Products,ProductName,0.6038958745844224
+vw_ProductDepreciation,ProductID,Products,ProductID,0.5941176470588235
+vw_ProductDepreciation,CategoryID,EmployeeTerritories,EmployeeID,0.5921052631578947
+vw_ProductDepreciation,ProductID,Order Details,ProductID,0.5590277777777778
+vw_ProductDepreciation,CategoryID,Territories,RegionID,0.5450819662359894
+vw_ProductDepreciation,CategoryID,Orders,EmployeeID,0.493436754176611
+vw_ProductDepreciation,CategoryID,Shippers,ShipperID,0.43181817098097364
+vw_ProductDepreciation,CategoryID,Suppliers,SupplierID,0.42567567567567566
+vw_ProductDepreciation,CategoryID,Region,RegionID,0.4166666567325592
+vw_ProductDepreciation,ProductID,Suppliers,SupplierID,0.41216216216216217
+vw_ProductDepreciation,ProductName,Suppliers,CompanyName,0.26001359240428823
+vw_ProductDepreciation,ProductID,Customers,CustomerID,0.25
+vw_ProductDepreciation,ProductName,Customers,CompanyName,0.25
+vw_ProductDepreciation,ProductName,Customers,ContactName,0.25
+vw_ProductDepreciation,CategoryID,Customers,CustomerID,0.25
+vw_ProductDepreciation,ProductName,Employees,LastName,0.25
+vw_ProductDepreciation,ProductName,Employees,FirstName,0.25
+vw_ProductDepreciation,CategoryID,Order Details,OrderID,0.25
+vw_ProductDepreciation,ProductName,Orders,ShipName,0.25
+vw_ProductDepreciation,ProductName,Shippers,CompanyName,0.25
+vw_ProductDepreciation,ProductName,Suppliers,ContactName,0.25
+vw_ProductDepreciation,ProductID,Territories,TerritoryID,0.25
+vw_ProductDepreciation,DepreciationExpense,Customers,Phone,0.08383191426595052
+vw_ProductDepreciation,UnitPrice,Customers,Fax,0.04058269788692524

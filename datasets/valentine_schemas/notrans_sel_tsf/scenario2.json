@@ -1,0 +1,137 @@
+[
+  {
+    "name": "##TempCategoryBuffer",
+    "kind": "temp",
+    "scenario": "notrans_sel_tsf/scenario2",
+    "columns": [
+      {
+        "name": "TempID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "CategoryName",
+        "sql_type": "nvarchar",
+        "max_length": 15,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "Final_InventoryCategoryReport",
+    "kind": "table",
+    "scenario": "notrans_sel_tsf/scenario2",
+    "columns": [
+      {
+        "name": "ReportID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "Label",
+        "sql_type": "nvarchar",
+        "max_length": 15,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "SyncDate",
+        "sql_type": "datetime",
+        "max_length": null,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "datetime64[ns]"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "Table_Food_Categories",
+    "kind": "table",
+    "scenario": "notrans_sel_tsf/scenario2",
+    "columns": [
+      {
+        "name": "InternalID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "OriginalCategoryID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "CategoryName",
+        "sql_type": "nvarchar",
+        "max_length": 15,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "vw_CategoryMirror",
+    "kind": "view",
+    "scenario": "notrans_sel_tsf/scenario2",
+    "columns": [
+      {
+        "name": "CategoryID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": false,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "CategoryName",
+        "sql_type": "nvarchar",
+        "max_length": 15,
+        "precision": null,
+        "scale": null,
+        "nullable": false,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "Description",
+        "sql_type": "ntext",
+        "max_length": 1073741823,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

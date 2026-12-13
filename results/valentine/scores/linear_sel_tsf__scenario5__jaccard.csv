@@ -1,0 +1,170 @@
+table_1,column_1,table_2,column_2,score
+Final_QAComplianceReport,ProductName,Table_QASchedule,ProductName,1.0
+Final_QAComplianceReport,TotalHoursAllocated,Table_QASchedule,TestingHours,1.0
+Final_QAComplianceReport,FinalBudget,Table_QASchedule,CertificationCost,1.0
+Final_QAComplianceReport,ProductName,##TempQABuffer,ProductName,1.0
+Final_QAComplianceReport,TotalHoursAllocated,##TempQABuffer,TestingHours,1.0
+Final_QAComplianceReport,FinalBudget,##TempQABuffer,CertificationCost,1.0
+Table_QASchedule,QAScheduleID,vw_ProductQAMetrics,CategoryID,1.0
+Table_QASchedule,ProductName,##TempQABuffer,ProductName,1.0
+Table_QASchedule,TestingHours,##TempQABuffer,TestingHours,1.0
+Table_QASchedule,CertificationCost,##TempQABuffer,CertificationCost,1.0
+Table_QASchedule,QAScheduleID,Categories,CategoryID,1.0
+Table_QASchedule,QAScheduleID,Products,CategoryID,1.0
+vw_ProductQAMetrics,CategoryID,Categories,CategoryID,1.0
+vw_ProductQAMetrics,CategoryID,Products,CategoryID,1.0
+Table_QASchedule,QAScheduleID,EmployeeTerritories,EmployeeID,0.8888888888888888
+Table_QASchedule,QAScheduleID,Employees,EmployeeID,0.8888888888888888
+Table_QASchedule,QAScheduleID,Orders,EmployeeID,0.8888888888888888
+vw_ProductQAMetrics,CategoryID,EmployeeTerritories,EmployeeID,0.8888888888888888
+vw_ProductQAMetrics,CategoryID,Employees,EmployeeID,0.8888888888888888
+vw_ProductQAMetrics,CategoryID,Orders,EmployeeID,0.8888888888888888
+vw_ProductQAMetrics,ReorderLevel,Products,ReorderLevel,0.8571428571428571
+vw_ProductQAMetrics,ProductID,Order Details,ProductID,0.6883116883116883
+vw_ProductQAMetrics,ProductID,Products,ProductID,0.6883116883116883
+vw_ProductQAMetrics,ProductName,Products,ProductName,0.6883116883116883
+Final_QAComplianceReport,TotalHoursAllocated,vw_ProductQAMetrics,TestingHours,0.6666666666666666
+Table_QASchedule,ReorderLevel,vw_ProductQAMetrics,ReorderLevel,0.6666666666666666
+Table_QASchedule,TestingHours,vw_ProductQAMetrics,TestingHours,0.6666666666666666
+vw_ProductQAMetrics,TestingHours,##TempQABuffer,TestingHours,0.6666666666666666
+Table_QASchedule,ReorderLevel,Products,ReorderLevel,0.5714285714285714
+Table_QASchedule,QAScheduleID,Region,RegionID,0.5
+Table_QASchedule,QAScheduleID,Territories,RegionID,0.5
+vw_ProductQAMetrics,CategoryID,Region,RegionID,0.5
+vw_ProductQAMetrics,CategoryID,Territories,RegionID,0.5
+Final_QAComplianceReport,FinalBudget,vw_ProductQAMetrics,CertificationCost,0.4
+Table_QASchedule,CertificationCost,vw_ProductQAMetrics,CertificationCost,0.4
+vw_ProductQAMetrics,CertificationCost,##TempQABuffer,CertificationCost,0.4
+Table_QASchedule,QAScheduleID,Orders,ShipVia,0.375
+Table_QASchedule,QAScheduleID,Shippers,ShipperID,0.375
+vw_ProductQAMetrics,ProductID,Order Details,Quantity,0.375
+vw_ProductQAMetrics,CategoryID,Orders,ShipVia,0.375
+vw_ProductQAMetrics,CategoryID,Shippers,ShipperID,0.375
+vw_ProductQAMetrics,ProductID,Products,UnitsInStock,0.2839506172839506
+Final_QAComplianceReport,ReportID,Products,SupplierID,0.27586206896551724
+Final_QAComplianceReport,ReportID,Suppliers,SupplierID,0.27586206896551724
+Table_QASchedule,QAScheduleID,Products,SupplierID,0.27586206896551724
+Table_QASchedule,QAScheduleID,Suppliers,SupplierID,0.27586206896551724
+vw_ProductQAMetrics,CategoryID,Products,SupplierID,0.27586206896551724
+vw_ProductQAMetrics,CategoryID,Suppliers,SupplierID,0.27586206896551724
+##TempQABuffer,TempID,Products,SupplierID,0.27586206896551724
+##TempQABuffer,TempID,Suppliers,SupplierID,0.27586206896551724
+vw_ProductQAMetrics,ReorderLevel,Products,UnitsOnOrder,0.23076923076923078
+vw_ProductQAMetrics,ProductID,Products,SupplierID,0.22388059701492538
+vw_ProductQAMetrics,ProductID,Suppliers,SupplierID,0.22388059701492538
+Table_QASchedule,QAScheduleID,Order Details,Quantity,0.17391304347826086
+vw_ProductQAMetrics,CategoryID,Order Details,Quantity,0.17391304347826086
+##TempQABuffer,TempID,Order Details,Quantity,0.17391304347826086
+vw_ProductQAMetrics,ReorderLevel,##TempQABuffer,TempID,0.16666666666666666
+vw_ProductQAMetrics,ReorderLevel,Products,SupplierID,0.16666666666666666
+vw_ProductQAMetrics,ReorderLevel,Suppliers,SupplierID,0.16666666666666666
+##TempQABuffer,TempID,Products,ReorderLevel,0.15384615384615385
+Final_QAComplianceReport,ProductName,vw_ProductQAMetrics,ProductName,0.1509433962264151
+Table_QASchedule,OriginalProductID,vw_ProductQAMetrics,ProductID,0.1509433962264151
+Table_QASchedule,ProductName,vw_ProductQAMetrics,ProductName,0.1509433962264151
+vw_ProductQAMetrics,ProductName,##TempQABuffer,ProductName,0.1509433962264151
+Table_QASchedule,OriginalProductID,vw_ProductQAMetrics,CategoryID,0.14285714285714285
+Table_QASchedule,OriginalProductID,Categories,CategoryID,0.14285714285714285
+Table_QASchedule,OriginalProductID,Products,CategoryID,0.14285714285714285
+Table_QASchedule,ReorderLevel,Products,SupplierID,0.13793103448275862
+Table_QASchedule,ReorderLevel,Suppliers,SupplierID,0.13793103448275862
+Table_QASchedule,OriginalProductID,EmployeeTerritories,EmployeeID,0.13333333333333333
+Table_QASchedule,OriginalProductID,Employees,EmployeeID,0.13333333333333333
+Table_QASchedule,OriginalProductID,Orders,EmployeeID,0.13333333333333333
+vw_ProductQAMetrics,ReorderLevel,Order Details,Quantity,0.13043478260869565
+Final_QAComplianceReport,ReportID,Products,UnitsInStock,0.11320754716981132
+##TempQABuffer,TempID,Products,UnitsInStock,0.11320754716981132
+Final_QAComplianceReport,ReportID,Order Details,ProductID,0.1038961038961039
+Final_QAComplianceReport,ReportID,Products,ProductID,0.1038961038961039
+Final_QAComplianceReport,ProductName,Products,ProductName,0.1038961038961039
+Table_QASchedule,QAScheduleID,Order Details,ProductID,0.1038961038961039
+Table_QASchedule,OriginalProductID,Order Details,ProductID,0.1038961038961039
+Table_QASchedule,QAScheduleID,Products,ProductID,0.1038961038961039
+Table_QASchedule,OriginalProductID,Products,ProductID,0.1038961038961039
+Table_QASchedule,ProductName,Products,ProductName,0.1038961038961039
+vw_ProductQAMetrics,CategoryID,Order Details,ProductID,0.1038961038961039
+vw_ProductQAMetrics,CategoryID,Products,ProductID,0.1038961038961039
+##TempQABuffer,TempID,Order Details,ProductID,0.1038961038961039
+##TempQABuffer,TempID,Products,ProductID,0.1038961038961039
+##TempQABuffer,ProductName,Products,ProductName,0.1038961038961039
+Table_QASchedule,OriginalProductID,Orders,ShipVia,0.1
+Table_QASchedule,OriginalProductID,Shippers,ShipperID,0.1
+vw_ProductQAMetrics,ReorderLevel,Products,UnitsInStock,0.09615384615384616
+Final_QAComplianceReport,ReportID,Table_QASchedule,ReorderLevel,0.09090909090909091
+Table_QASchedule,ReorderLevel,vw_ProductQAMetrics,CategoryID,0.09090909090909091
+Table_QASchedule,ReorderLevel,##TempQABuffer,TempID,0.09090909090909091
+Table_QASchedule,ReorderLevel,Categories,CategoryID,0.09090909090909091
+Table_QASchedule,ReorderLevel,Products,CategoryID,0.09090909090909091
+Table_QASchedule,OriginalProductID,Region,RegionID,0.09090909090909091
+Table_QASchedule,OriginalProductID,Territories,RegionID,0.09090909090909091
+Table_QASchedule,QAScheduleID,vw_ProductQAMetrics,ProductID,0.08928571428571429
+vw_ProductQAMetrics,ProductID,Categories,CategoryID,0.08928571428571429
+vw_ProductQAMetrics,ProductID,Products,CategoryID,0.08928571428571429
+Table_QASchedule,OriginalProductID,Products,SupplierID,0.08823529411764706
+Table_QASchedule,OriginalProductID,Suppliers,SupplierID,0.08823529411764706
+vw_ProductQAMetrics,ProductID,EmployeeTerritories,EmployeeID,0.08771929824561403
+vw_ProductQAMetrics,ProductID,Employees,EmployeeID,0.08771929824561403
+vw_ProductQAMetrics,ProductID,Orders,EmployeeID,0.08771929824561403
+Table_QASchedule,ReorderLevel,Order Details,Quantity,0.08695652173913043
+Table_QASchedule,ReorderLevel,EmployeeTerritories,EmployeeID,0.08333333333333333
+Table_QASchedule,ReorderLevel,Employees,EmployeeID,0.08333333333333333
+Table_QASchedule,ReorderLevel,Orders,EmployeeID,0.08333333333333333
+Final_QAComplianceReport,ReportID,Order Details,Quantity,0.08
+Table_QASchedule,OriginalProductID,Order Details,Quantity,0.08
+vw_ProductQAMetrics,TestingHours,Products,UnitPrice,0.07936507936507936
+Table_QASchedule,ReorderLevel,Products,UnitsInStock,0.0784313725490196
+vw_ProductQAMetrics,ReorderLevel,Order Details,ProductID,0.07792207792207792
+vw_ProductQAMetrics,ReorderLevel,Products,ProductID,0.07792207792207792
+Final_QAComplianceReport,ReportID,vw_ProductQAMetrics,ReorderLevel,0.07692307692307693
+Table_QASchedule,QAScheduleID,vw_ProductQAMetrics,ReorderLevel,0.07692307692307693
+Table_QASchedule,OriginalProductID,vw_ProductQAMetrics,ReorderLevel,0.07692307692307693
+Table_QASchedule,ReorderLevel,Products,UnitsOnOrder,0.07692307692307693
+vw_ProductQAMetrics,ReorderLevel,Categories,CategoryID,0.07692307692307693
+vw_ProductQAMetrics,ReorderLevel,Products,CategoryID,0.07692307692307693
+Table_QASchedule,QAScheduleID,Products,UnitsInStock,0.07272727272727272
+Table_QASchedule,OriginalProductID,Products,UnitsInStock,0.07272727272727272
+vw_ProductQAMetrics,CategoryID,Products,UnitsInStock,0.07272727272727272
+Final_QAComplianceReport,ReportID,Products,ReorderLevel,0.07142857142857142
+Table_QASchedule,QAScheduleID,Products,ReorderLevel,0.07142857142857142
+Table_QASchedule,OriginalProductID,Products,ReorderLevel,0.07142857142857142
+vw_ProductQAMetrics,ReorderLevel,EmployeeTerritories,EmployeeID,0.07142857142857142
+vw_ProductQAMetrics,ReorderLevel,Employees,EmployeeID,0.07142857142857142
+vw_ProductQAMetrics,ReorderLevel,Orders,EmployeeID,0.07142857142857142
+vw_ProductQAMetrics,CategoryID,Products,ReorderLevel,0.07142857142857142
+Final_QAComplianceReport,ReportID,vw_ProductQAMetrics,ProductID,0.07017543859649122
+vw_ProductQAMetrics,ProductID,##TempQABuffer,TempID,0.07017543859649122
+vw_ProductQAMetrics,ProductID,Products,UnitsOnOrder,0.06779661016949153
+Table_QASchedule,OriginalProductID,##TempQABuffer,TempID,0.06666666666666667
+##TempQABuffer,TempID,EmployeeTerritories,EmployeeID,0.0625
+##TempQABuffer,TempID,Employees,EmployeeID,0.0625
+##TempQABuffer,TempID,Orders,EmployeeID,0.0625
+Final_QAComplianceReport,ReportID,Products,UnitsOnOrder,0.058823529411764705
+##TempQABuffer,TempID,Products,UnitsOnOrder,0.058823529411764705
+vw_ProductQAMetrics,ProductID,Orders,ShipVia,0.05660377358490566
+vw_ProductQAMetrics,ProductID,Shippers,ShipperID,0.05660377358490566
+vw_ProductQAMetrics,ProductID,Region,RegionID,0.05555555555555555
+vw_ProductQAMetrics,ProductID,Territories,RegionID,0.05555555555555555
+vw_ProductQAMetrics,ProductID,Products,ReorderLevel,0.05263157894736842
+Table_QASchedule,ReorderLevel,Order Details,ProductID,0.05194805194805195
+Table_QASchedule,ReorderLevel,Products,ProductID,0.05194805194805195
+Final_QAComplianceReport,TotalHoursAllocated,Products,UnitPrice,0.047619047619047616
+Table_QASchedule,TestingHours,Products,UnitPrice,0.047619047619047616
+##TempQABuffer,TestingHours,Products,UnitPrice,0.047619047619047616
+vw_ProductQAMetrics,TestingHours,Order Details,UnitPrice,0.043478260869565216
+Table_QASchedule,ReorderLevel,vw_ProductQAMetrics,ProductID,0.03636363636363636
+Final_QAComplianceReport,TotalHoursAllocated,Order Details,UnitPrice,0.02608695652173913
+Table_QASchedule,TestingHours,Order Details,UnitPrice,0.02608695652173913
+##TempQABuffer,TestingHours,Order Details,UnitPrice,0.02608695652173913
+vw_ProductQAMetrics,CertificationCost,Orders,Freight,0.020531400966183576
+vw_ProductQAMetrics,CertificationCost,Order Details,OrderID,0.00966183574879227
+Final_QAComplianceReport,FinalBudget,Order Details,OrderID,0.005208333333333333
+Table_QASchedule,CertificationCost,Order Details,OrderID,0.005208333333333333
+##TempQABuffer,CertificationCost,Order Details,OrderID,0.005208333333333333
+Final_QAComplianceReport,FinalBudget,Orders,Freight,0.004975124378109453
+Table_QASchedule,CertificationCost,Orders,Freight,0.004975124378109453
+##TempQABuffer,CertificationCost,Orders,Freight,0.004975124378109453
+vw_ProductQAMetrics,CertificationCost,Orders,OrderID,0.004618937644341801
+Final_QAComplianceReport,FinalBudget,Orders,OrderID,0.0023923444976076554
+Table_QASchedule,CertificationCost,Orders,OrderID,0.0023923444976076554
+##TempQABuffer,CertificationCost,Orders,OrderID,0.0023923444976076554
+vw_ProductQAMetrics,TestingHours,Orders,Freight,0.0012437810945273632

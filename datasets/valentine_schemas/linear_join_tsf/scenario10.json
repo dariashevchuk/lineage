@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Table_InventoryFinancialsLedger",
+    "kind": "table",
+    "scenario": "linear_join_tsf/scenario10",
+    "columns": [
+      {
+        "name": "FinancialAuditID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "ProductID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "SupplierID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "ProductName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "CompanyName",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "InflatedUnitCost",
+        "sql_type": "money",
+        "max_length": null,
+        "precision": 19,
+        "scale": 4,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "StorageRiskIndex",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 18,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "VendorTierScore",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 18,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

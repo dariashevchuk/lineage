@@ -1,0 +1,88 @@
+table_1,column_1,table_2,column_2,score
+Final_InventoryCategoryReport,Label,Table_Food_Categories,CategoryName,1.0
+Final_InventoryCategoryReport,Label,##TempCategoryBuffer,CategoryName,1.0
+Table_Food_Categories,CategoryName,##TempCategoryBuffer,CategoryName,1.0
+Table_Food_Categories,InternalID,Orders,ShipVia,1.0
+Table_Food_Categories,InternalID,Shippers,ShipperID,1.0
+vw_CategoryMirror,CategoryID,Categories,CategoryID,1.0
+vw_CategoryMirror,CategoryName,Categories,CategoryName,1.0
+vw_CategoryMirror,Description,Categories,Description,1.0
+vw_CategoryMirror,CategoryID,Products,CategoryID,1.0
+vw_CategoryMirror,CategoryID,EmployeeTerritories,EmployeeID,0.8888888888888888
+vw_CategoryMirror,CategoryID,Employees,EmployeeID,0.8888888888888888
+vw_CategoryMirror,CategoryID,Orders,EmployeeID,0.8888888888888888
+Table_Food_Categories,InternalID,Region,RegionID,0.75
+Table_Food_Categories,InternalID,Territories,RegionID,0.75
+Table_Food_Categories,OriginalCategoryID,Orders,ShipVia,0.5
+Table_Food_Categories,OriginalCategoryID,Shippers,ShipperID,0.5
+vw_CategoryMirror,CategoryID,Region,RegionID,0.5
+vw_CategoryMirror,CategoryID,Territories,RegionID,0.5
+Table_Food_Categories,OriginalCategoryID,Region,RegionID,0.4
+Table_Food_Categories,OriginalCategoryID,Territories,RegionID,0.4
+Final_InventoryCategoryReport,Label,vw_CategoryMirror,CategoryName,0.375
+Final_InventoryCategoryReport,Label,Categories,CategoryName,0.375
+Table_Food_Categories,InternalID,vw_CategoryMirror,CategoryID,0.375
+Table_Food_Categories,OriginalCategoryID,vw_CategoryMirror,CategoryID,0.375
+Table_Food_Categories,CategoryName,vw_CategoryMirror,CategoryName,0.375
+Table_Food_Categories,InternalID,Categories,CategoryID,0.375
+Table_Food_Categories,OriginalCategoryID,Categories,CategoryID,0.375
+Table_Food_Categories,CategoryName,Categories,CategoryName,0.375
+Table_Food_Categories,InternalID,Products,CategoryID,0.375
+Table_Food_Categories,OriginalCategoryID,Products,CategoryID,0.375
+vw_CategoryMirror,CategoryID,##TempCategoryBuffer,TempID,0.375
+vw_CategoryMirror,CategoryName,##TempCategoryBuffer,CategoryName,0.375
+vw_CategoryMirror,CategoryID,Orders,ShipVia,0.375
+vw_CategoryMirror,CategoryID,Shippers,ShipperID,0.375
+##TempCategoryBuffer,TempID,Categories,CategoryID,0.375
+##TempCategoryBuffer,CategoryName,Categories,CategoryName,0.375
+##TempCategoryBuffer,TempID,Products,CategoryID,0.375
+Final_InventoryCategoryReport,ReportID,EmployeeTerritories,EmployeeID,0.3333333333333333
+Final_InventoryCategoryReport,ReportID,Employees,EmployeeID,0.3333333333333333
+Final_InventoryCategoryReport,ReportID,Orders,EmployeeID,0.3333333333333333
+Table_Food_Categories,InternalID,EmployeeTerritories,EmployeeID,0.3333333333333333
+Table_Food_Categories,OriginalCategoryID,EmployeeTerritories,EmployeeID,0.3333333333333333
+Table_Food_Categories,InternalID,Employees,EmployeeID,0.3333333333333333
+Table_Food_Categories,OriginalCategoryID,Employees,EmployeeID,0.3333333333333333
+Table_Food_Categories,InternalID,Orders,EmployeeID,0.3333333333333333
+Table_Food_Categories,OriginalCategoryID,Orders,EmployeeID,0.3333333333333333
+##TempCategoryBuffer,TempID,EmployeeTerritories,EmployeeID,0.3333333333333333
+##TempCategoryBuffer,TempID,Employees,EmployeeID,0.3333333333333333
+##TempCategoryBuffer,TempID,Orders,EmployeeID,0.3333333333333333
+vw_CategoryMirror,CategoryID,Products,SupplierID,0.27586206896551724
+vw_CategoryMirror,CategoryID,Suppliers,SupplierID,0.27586206896551724
+Final_InventoryCategoryReport,ReportID,vw_CategoryMirror,CategoryID,0.2222222222222222
+Final_InventoryCategoryReport,ReportID,Categories,CategoryID,0.2222222222222222
+Final_InventoryCategoryReport,ReportID,Products,CategoryID,0.2222222222222222
+Final_InventoryCategoryReport,ReportID,Table_Food_Categories,OriginalCategoryID,0.2
+vw_CategoryMirror,CategoryID,Order Details,Quantity,0.17391304347826086
+##TempCategoryBuffer,TempID,Region,RegionID,0.16666666666666666
+##TempCategoryBuffer,TempID,Territories,RegionID,0.16666666666666666
+##TempCategoryBuffer,TempID,Products,ReorderLevel,0.1111111111111111
+vw_CategoryMirror,CategoryID,Order Details,ProductID,0.1038961038961039
+vw_CategoryMirror,CategoryID,Products,ProductID,0.1038961038961039
+Final_InventoryCategoryReport,ReportID,Products,SupplierID,0.10344827586206896
+Final_InventoryCategoryReport,ReportID,Suppliers,SupplierID,0.10344827586206896
+Table_Food_Categories,InternalID,Products,SupplierID,0.10344827586206896
+Table_Food_Categories,OriginalCategoryID,Products,SupplierID,0.10344827586206896
+Table_Food_Categories,InternalID,Suppliers,SupplierID,0.10344827586206896
+Table_Food_Categories,OriginalCategoryID,Suppliers,SupplierID,0.10344827586206896
+##TempCategoryBuffer,TempID,Products,SupplierID,0.10344827586206896
+##TempCategoryBuffer,TempID,Suppliers,SupplierID,0.10344827586206896
+vw_CategoryMirror,CategoryID,Products,UnitsInStock,0.07272727272727272
+vw_CategoryMirror,CategoryID,Products,ReorderLevel,0.07142857142857142
+Final_InventoryCategoryReport,ReportID,Order Details,Quantity,0.06521739130434782
+Table_Food_Categories,InternalID,Order Details,Quantity,0.06521739130434782
+Table_Food_Categories,OriginalCategoryID,Order Details,Quantity,0.06521739130434782
+##TempCategoryBuffer,TempID,Order Details,Quantity,0.06521739130434782
+##TempCategoryBuffer,TempID,Products,UnitsInStock,0.058823529411764705
+Final_InventoryCategoryReport,ReportID,Order Details,ProductID,0.03896103896103896
+Final_InventoryCategoryReport,ReportID,Products,ProductID,0.03896103896103896
+Table_Food_Categories,InternalID,Order Details,ProductID,0.03896103896103896
+Table_Food_Categories,OriginalCategoryID,Order Details,ProductID,0.03896103896103896
+Table_Food_Categories,InternalID,Products,ProductID,0.03896103896103896
+Table_Food_Categories,OriginalCategoryID,Products,ProductID,0.03896103896103896
+##TempCategoryBuffer,TempID,Order Details,ProductID,0.03896103896103896
+##TempCategoryBuffer,TempID,Products,ProductID,0.03896103896103896
+Final_InventoryCategoryReport,ReportID,Products,UnitsInStock,0.018867924528301886
+Table_Food_Categories,InternalID,Products,UnitsInStock,0.018867924528301886
+Table_Food_Categories,OriginalCategoryID,Products,UnitsInStock,0.018867924528301886

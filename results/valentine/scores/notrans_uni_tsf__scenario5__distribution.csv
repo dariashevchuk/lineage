@@ -1,0 +1,14 @@
+table_1,column_1,table_2,column_2,score
+Table_GlobalAddressRegistry,PostalCode,Orders,ShipPostalCode,0.9978398503092987
+Table_GlobalAddressRegistry,StreetAddress,Orders,ShipAddress,0.9957309374716575
+Table_GlobalAddressRegistry,CountryName,Orders,ShipCountry,0.9956255401192633
+Table_GlobalAddressRegistry,CityName,Orders,ShipCity,0.9952768093573187
+Table_GlobalAddressRegistry,CountryName,Customers,Country,0.9875128494364924
+Table_GlobalAddressRegistry,PostalCode,Customers,PostalCode,0.9847671922087421
+Table_GlobalAddressRegistry,StreetAddress,Customers,Address,0.984428614088616
+Table_GlobalAddressRegistry,CityName,Customers,City,0.9688774654969858
+Table_GlobalAddressRegistry,CountryName,Suppliers,Country,0.9664080761953202
+Table_GlobalAddressRegistry,CityName,Suppliers,City,0.9338879176207542
+Table_GlobalAddressRegistry,CityName,Employees,City,0.9233626021900821
+Table_GlobalAddressRegistry,StreetAddress,Employees,Address,0.8882621968102743
+Table_GlobalAddressRegistry,PostalCode,Employees,PostalCode,0.8423720782861681

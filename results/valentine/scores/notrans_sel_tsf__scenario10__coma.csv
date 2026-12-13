@@ -1,0 +1,32 @@
+table_1,column_1,table_2,column_2,score
+vw_OutOfStockProducts,CategoryID,Categories,CategoryID,0.8076923076923077
+vw_OutOfStockProducts,CategoryID,Products,CategoryID,0.7012195121951219
+vw_OutOfStockProducts,SupplierID,Products,SupplierID,0.6524390243902439
+vw_OutOfStockProducts,SupplierID,Suppliers,SupplierID,0.6470588235294118
+vw_OutOfStockProducts,ProductName,Products,ProductName,0.567697897190001
+vw_OutOfStockProducts,ProductID,Products,ProductID,0.5609756097560976
+vw_OutOfStockProducts,ProductID,Order Details,ProductID,0.5412935323383085
+vw_OutOfStockProducts,CategoryID,Employees,EmployeeID,0.5357142857142857
+vw_OutOfStockProducts,CategoryID,Region,RegionID,0.4722222089767456
+vw_OutOfStockProducts,CategoryID,Territories,RegionID,0.46551724035164405
+vw_OutOfStockProducts,CategoryID,Orders,EmployeeID,0.4440119760479042
+vw_OutOfStockProducts,CategoryID,EmployeeTerritories,EmployeeID,0.4351851851851852
+vw_OutOfStockProducts,SupplierID,EmployeeTerritories,EmployeeID,0.42592592592592593
+vw_OutOfStockProducts,SupplierID,Shippers,ShipperID,0.375
+vw_OutOfStockProducts,CategoryID,Shippers,ShipperID,0.375
+vw_OutOfStockProducts,ProductID,Customers,CustomerID,0.25
+vw_OutOfStockProducts,ProductName,Customers,CompanyName,0.25
+vw_OutOfStockProducts,ProductName,Customers,ContactName,0.25
+vw_OutOfStockProducts,SupplierID,Customers,CustomerID,0.25
+vw_OutOfStockProducts,CategoryID,Customers,CustomerID,0.25
+vw_OutOfStockProducts,ProductName,Employees,LastName,0.25
+vw_OutOfStockProducts,ProductName,Employees,FirstName,0.25
+vw_OutOfStockProducts,SupplierID,Order Details,OrderID,0.25
+vw_OutOfStockProducts,CategoryID,Order Details,OrderID,0.25
+vw_OutOfStockProducts,ProductID,Orders,OrderID,0.25
+vw_OutOfStockProducts,ProductID,Orders,CustomerID,0.25
+vw_OutOfStockProducts,ProductName,Orders,ShipName,0.25
+vw_OutOfStockProducts,ProductName,Shippers,CompanyName,0.25
+vw_OutOfStockProducts,ProductName,Suppliers,CompanyName,0.25
+vw_OutOfStockProducts,ProductName,Suppliers,ContactName,0.25
+vw_OutOfStockProducts,ProductID,Territories,TerritoryID,0.25

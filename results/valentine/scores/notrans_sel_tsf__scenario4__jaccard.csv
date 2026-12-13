@@ -1,0 +1,57 @@
+table_1,column_1,table_2,column_2,score
+Final_EUMarketingRegistry,TargetCompany,Table_German_Customers,CompanyName,1.0
+Final_EUMarketingRegistry,TargetCompany,##TempCustomerBuffer,CompanyName,1.0
+Table_German_Customers,CompanyName,##TempCustomerBuffer,CompanyName,1.0
+Table_German_Customers,LocalCustID,EmployeeTerritories,EmployeeID,0.8181818181818182
+Table_German_Customers,LocalCustID,Employees,EmployeeID,0.8181818181818182
+Table_German_Customers,LocalCustID,Orders,EmployeeID,0.8181818181818182
+Table_German_Customers,LocalCustID,Categories,CategoryID,0.7272727272727273
+Table_German_Customers,LocalCustID,Products,CategoryID,0.7272727272727273
+vw_EuropeanCustomers,CustomerID,Customers,CustomerID,0.4065934065934066
+vw_EuropeanCustomers,CompanyName,Customers,CompanyName,0.4065934065934066
+vw_EuropeanCustomers,CompanyName,Orders,ShipName,0.391304347826087
+vw_EuropeanCustomers,CustomerID,Orders,CustomerID,0.38461538461538464
+Table_German_Customers,LocalCustID,Products,SupplierID,0.3793103448275862
+Table_German_Customers,LocalCustID,Suppliers,SupplierID,0.3793103448275862
+##TempCustomerBuffer,TempID,Products,SupplierID,0.3793103448275862
+##TempCustomerBuffer,TempID,Suppliers,SupplierID,0.3793103448275862
+Table_German_Customers,LocalCustID,Region,RegionID,0.36363636363636365
+Table_German_Customers,LocalCustID,Territories,RegionID,0.36363636363636365
+vw_EuropeanCustomers,Country,Suppliers,Country,0.3125
+Final_EUMarketingRegistry,TargetCompany,vw_EuropeanCustomers,CompanyName,0.2972972972972973
+Table_German_Customers,OriginalCustomerID,vw_EuropeanCustomers,CustomerID,0.2972972972972973
+Table_German_Customers,CompanyName,vw_EuropeanCustomers,CompanyName,0.2972972972972973
+vw_EuropeanCustomers,CompanyName,##TempCustomerBuffer,CompanyName,0.2972972972972973
+Table_German_Customers,LocalCustID,Orders,ShipVia,0.2727272727272727
+Table_German_Customers,LocalCustID,Shippers,ShipperID,0.2727272727272727
+Table_German_Customers,LocalCustID,Order Details,Quantity,0.2391304347826087
+vw_EuropeanCustomers,Country,Customers,Country,0.23809523809523808
+vw_EuropeanCustomers,Country,Orders,ShipCountry,0.23809523809523808
+Final_EUMarketingRegistry,ReportID,Products,SupplierID,0.21212121212121213
+Final_EUMarketingRegistry,ReportID,Suppliers,SupplierID,0.21212121212121213
+vw_EuropeanCustomers,Country,Employees,Country,0.16666666666666666
+##TempCustomerBuffer,TempID,Order Details,Quantity,0.16326530612244897
+##TempCustomerBuffer,TempID,Products,UnitsInStock,0.14814814814814814
+Final_EUMarketingRegistry,ReportID,Order Details,ProductID,0.14285714285714285
+Final_EUMarketingRegistry,ReportID,Products,ProductID,0.14285714285714285
+Table_German_Customers,LocalCustID,Order Details,ProductID,0.14285714285714285
+Table_German_Customers,LocalCustID,Products,ProductID,0.14285714285714285
+##TempCustomerBuffer,TempID,Order Details,ProductID,0.14285714285714285
+##TempCustomerBuffer,TempID,Products,ProductID,0.14285714285714285
+Final_EUMarketingRegistry,TargetCompany,Orders,ShipName,0.13333333333333333
+Table_German_Customers,CompanyName,Orders,ShipName,0.13333333333333333
+##TempCustomerBuffer,CompanyName,Orders,ShipName,0.13333333333333333
+Final_EUMarketingRegistry,ReportID,Products,UnitsInStock,0.12727272727272726
+Table_German_Customers,LocalCustID,Products,UnitsInStock,0.12727272727272726
+Final_EUMarketingRegistry,ReportID,Products,ReorderLevel,0.125
+Table_German_Customers,LocalCustID,Products,ReorderLevel,0.125
+##TempCustomerBuffer,TempID,Products,ReorderLevel,0.125
+Table_German_Customers,OriginalCustomerID,Orders,CustomerID,0.12359550561797752
+Final_EUMarketingRegistry,TargetCompany,Customers,CompanyName,0.12087912087912088
+Table_German_Customers,OriginalCustomerID,Customers,CustomerID,0.12087912087912088
+Table_German_Customers,CompanyName,Customers,CompanyName,0.12087912087912088
+##TempCustomerBuffer,CompanyName,Customers,CompanyName,0.12087912087912088
+Final_EUMarketingRegistry,ReportID,Order Details,Quantity,0.11764705882352941
+Final_EUMarketingRegistry,ReportID,Products,UnitsOnOrder,0.05
+Table_German_Customers,LocalCustID,Products,UnitsOnOrder,0.05
+##TempCustomerBuffer,TempID,Products,UnitsOnOrder,0.05

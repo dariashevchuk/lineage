@@ -1,0 +1,12 @@
+table_1,column_1,table_2,column_2,score
+Table_PredictiveTextDictionary,SourceDomain,Suppliers,Region,0.7862470862470862
+Table_PredictiveTextDictionary,DictionaryID,Products,ProductID,0.78
+Table_PredictiveTextDictionary,SourceDomain,Suppliers,HomePage,0.7669751301330249
+Table_PredictiveTextDictionary,SourceDomain,Customers,Region,0.7518570862470862
+Table_PredictiveTextDictionary,SourceDomain,Employees,Region,0.7292938072470863
+Table_PredictiveTextDictionary,SourceDomain,Suppliers,Country,0.7222222222222222
+Table_PredictiveTextDictionary,EntityName,Suppliers,CompanyName,0.7200000000000001
+Table_PredictiveTextDictionary,DictionaryID,Order Details,ProductID,0.71486784401
+Table_PredictiveTextDictionary,EntityName,Products,ProductName,0.7142857142857143
+Table_PredictiveTextDictionary,EntityName,Suppliers,ContactName,0.7142857142857143
+Table_PredictiveTextDictionary,SourceDomain,Employees,HomePhone,0.7087060616593408

@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Table_UnifiedTelecomLedger",
+    "kind": "table",
+    "scenario": "notrans_uni_tsf/scenario19",
+    "columns": [
+      {
+        "name": "TelecomLineID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "EntityClassification",
+        "sql_type": "varchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "SystemEntityID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "RegisteredNumber",
+        "sql_type": "nvarchar",
+        "max_length": 24,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

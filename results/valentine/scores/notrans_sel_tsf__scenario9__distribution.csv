@@ -1,0 +1,65 @@
+table_1,column_1,table_2,column_2,score
+Final_ClearanceArchival,ItemName,##TempClearanceBuffer,ProductName,1.0
+Table_Beverage_Clearance,ProductName,##TempClearanceBuffer,ProductName,1.0
+Final_ClearanceArchival,ItemName,Table_Beverage_Clearance,ProductName,1.0
+Final_ClearanceArchival,LastKnownPrice,##TempClearanceBuffer,UnitPrice,1.0
+Table_Beverage_Clearance,UnitPrice,##TempClearanceBuffer,UnitPrice,1.0
+Final_ClearanceArchival,LastKnownPrice,Table_Beverage_Clearance,UnitPrice,1.0
+##TempClearanceBuffer,TempID,Orders,ShipVia,1.0
+##TempClearanceBuffer,TempID,Region,RegionID,1.0
+##TempClearanceBuffer,TempID,Shippers,ShipperID,1.0
+##TempClearanceBuffer,TempID,Territories,RegionID,1.0
+Table_Beverage_Clearance,LocalClearanceID,Territories,RegionID,1.0
+Final_ClearanceArchival,ReportID,Orders,EmployeeID,1.0
+Final_ClearanceArchival,ReportID,Products,CategoryID,1.0
+Table_Beverage_Clearance,OriginalProductID,vw_DiscontinuedProducts,ProductID,1.0
+vw_DiscontinuedProducts,ProductName,Products,ProductName,0.9490268767377201
+vw_DiscontinuedProducts,ProductID,Order Details,Quantity,0.9411562580533566
+vw_DiscontinuedProducts,UnitPrice,Orders,Freight,0.9316217005085695
+vw_DiscontinuedProducts,UnitPrice,Products,UnitsInStock,0.9296789764274216
+vw_DiscontinuedProducts,ProductID,Products,UnitPrice,0.925788705512851
+vw_DiscontinuedProducts,ProductID,Suppliers,SupplierID,0.9212893938616193
+vw_DiscontinuedProducts,UnitPrice,Products,SupplierID,0.9200391534751812
+vw_DiscontinuedProducts,UnitPrice,Suppliers,SupplierID,0.9156092991565453
+vw_DiscontinuedProducts,ProductID,Products,UnitsInStock,0.9118324199876413
+vw_DiscontinuedProducts,ProductID,Order Details,UnitPrice,0.9052121348756451
+vw_DiscontinuedProducts,CategoryID,Employees,EmployeeID,0.9014084507042254
+vw_DiscontinuedProducts,CategoryID,EmployeeTerritories,EmployeeID,0.89150501672224
+vw_DiscontinuedProducts,CategoryID,Employees,ReportsTo,0.8914285714284697
+vw_DiscontinuedProducts,CategoryID,Orders,EmployeeID,0.8873123086639739
+vw_DiscontinuedProducts,CategoryID,Categories,CategoryID,0.8847198222658835
+vw_DiscontinuedProducts,UnitPrice,Products,ReorderLevel,0.8838480459140078
+vw_DiscontinuedProducts,UnitPrice,Order Details,Quantity,0.8825138734261273
+vw_DiscontinuedProducts,UnitPrice,Products,ProductID,0.8581005586594633
+vw_DiscontinuedProducts,ProductID,Orders,Freight,0.8577492883558764
+vw_DiscontinuedProducts,ProductID,Products,ProductID,0.854588979421826
+vw_DiscontinuedProducts,CategoryID,Products,CategoryID,0.8531093638310342
+vw_DiscontinuedProducts,ProductID,Products,SupplierID,0.8488019057406161
+vw_DiscontinuedProducts,UnitPrice,Products,UnitPrice,0.8442931374308875
+Table_Beverage_Clearance,OriginalProductID,Order Details,Quantity,0.8357457520455303
+vw_DiscontinuedProducts,UnitPrice,Order Details,ProductID,0.828680228084433
+vw_DiscontinuedProducts,ProductID,Order Details,ProductID,0.8246127265234032
+vw_DiscontinuedProducts,UnitPrice,Order Details,UnitPrice,0.8191625012753193
+vw_DiscontinuedProducts,ProductID,Products,ReorderLevel,0.8189415041783734
+vw_DiscontinuedProducts,ProductID,Products,UnitsOnOrder,0.8119402985073463
+Table_Beverage_Clearance,OriginalProductID,Products,UnitsInStock,0.8026488553973636
+Table_Beverage_Clearance,LocalClearanceID,Shippers,ShipperID,0.8
+vw_DiscontinuedProducts,UnitPrice,Products,UnitsOnOrder,0.7995049504950812
+Table_Beverage_Clearance,OriginalProductID,Products,UnitPrice,0.7927702735182146
+Final_ClearanceArchival,ReportID,Categories,CategoryID,0.7897752313796405
+Table_Beverage_Clearance,OriginalProductID,Orders,Freight,0.7885647372953999
+Table_Beverage_Clearance,OriginalProductID,Order Details,UnitPrice,0.788443718972334
+Table_Beverage_Clearance,OriginalProductID,Products,UnitsOnOrder,0.7868453105970421
+Final_ClearanceArchival,ReportID,Employees,EmployeeID,0.7804878048780488
+Table_Beverage_Clearance,OriginalProductID,Products,ProductID,0.776500638569858
+Table_Beverage_Clearance,OriginalProductID,Order Details,ProductID,0.768414504738528
+Table_Beverage_Clearance,LocalClearanceID,Region,RegionID,0.7500000000001875
+Final_ClearanceArchival,ReportID,EmployeeTerritories,EmployeeID,0.7341363102233623
+Table_Beverage_Clearance,OriginalProductID,Suppliers,SupplierID,0.7314285714285714
+Table_Beverage_Clearance,OriginalProductID,Products,SupplierID,0.7141958811509406
+Table_Beverage_Clearance,LocalClearanceID,Orders,ShipVia,0.7128134661628612
+Table_Beverage_Clearance,OriginalProductID,Products,ReorderLevel,0.7054973821989473
+Final_ClearanceArchival,ReportID,Employees,ReportsTo,0.6933333333331854
+Table_Beverage_Clearance,LocalClearanceID,##TempClearanceBuffer,TempID,0.0
+Final_ClearanceArchival,ReportID,vw_DiscontinuedProducts,CategoryID,0.0
+Table_Beverage_Clearance,OriginalProductID,vw_DiscontinuedProducts,UnitPrice,0.0

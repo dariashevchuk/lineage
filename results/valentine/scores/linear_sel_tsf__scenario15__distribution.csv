@@ -1,0 +1,60 @@
+table_1,column_1,table_2,column_2,score
+Table_CanadaExpedited,Freight,vw_CanadianShippingSurcharges,Freight,1.0
+Final_ExpeditedShippingReport,CustomerID,##TempExpeditedBuffer,CustomerID,1.0
+Table_CanadaExpedited,CustomerID,##TempExpeditedBuffer,CustomerID,1.0
+Final_ExpeditedShippingReport,CustomerID,Table_CanadaExpedited,CustomerID,1.0
+Final_ExpeditedShippingReport,TotalPriorityCost,##TempExpeditedBuffer,PriorityCost,1.0
+Table_CanadaExpedited,PriorityCost,##TempExpeditedBuffer,PriorityCost,1.0
+vw_CanadianShippingSurcharges,PriorityCost,##TempExpeditedBuffer,PriorityCost,1.0
+Final_ExpeditedShippingReport,TotalPriorityCost,Table_CanadaExpedited,PriorityCost,1.0
+Final_ExpeditedShippingReport,TotalPriorityCost,vw_CanadianShippingSurcharges,PriorityCost,1.0
+Table_CanadaExpedited,PriorityCost,vw_CanadianShippingSurcharges,PriorityCost,1.0
+Final_ExpeditedShippingReport,TotalWeekendSurcharge,##TempExpeditedBuffer,WeekendSurcharge,1.0
+Table_CanadaExpedited,WeekendSurcharge,##TempExpeditedBuffer,WeekendSurcharge,1.0
+vw_CanadianShippingSurcharges,WeekendSurcharge,##TempExpeditedBuffer,WeekendSurcharge,1.0
+Final_ExpeditedShippingReport,TotalWeekendSurcharge,Table_CanadaExpedited,WeekendSurcharge,1.0
+Final_ExpeditedShippingReport,TotalWeekendSurcharge,vw_CanadianShippingSurcharges,WeekendSurcharge,1.0
+Table_CanadaExpedited,WeekendSurcharge,vw_CanadianShippingSurcharges,WeekendSurcharge,1.0
+##TempExpeditedBuffer,TempID,Products,ProductID,1.0
+Final_ExpeditedShippingReport,ReportID,Products,ProductID,1.0
+##TempExpeditedBuffer,TempID,Order Details,ProductID,0.9783272454094493
+vw_CanadianShippingSurcharges,Freight,Orders,Freight,0.9670467974255337
+##TempExpeditedBuffer,TempID,Order Details,UnitPrice,0.9644666956111406
+Final_ExpeditedShippingReport,ReportID,Order Details,ProductID,0.9623993294033786
+Table_CanadaExpedited,OriginalOrderID,Orders,OrderID,0.950502645079474
+vw_CanadianShippingSurcharges,OrderID,Orders,OrderID,0.947751233229565
+Table_CanadaExpedited,OriginalOrderID,vw_CanadianShippingSurcharges,OrderID,0.9362735305414469
+vw_CanadianShippingSurcharges,CustomerID,##TempExpeditedBuffer,CustomerID,0.9306569343061957
+Final_ExpeditedShippingReport,CustomerID,vw_CanadianShippingSurcharges,CustomerID,0.9306569343061957
+Table_CanadaExpedited,CustomerID,vw_CanadianShippingSurcharges,CustomerID,0.9306569343061957
+Final_ExpeditedShippingReport,ReportID,Order Details,UnitPrice,0.9202356556221832
+Final_ExpeditedShippingReport,ReportID,Products,UnitPrice,0.9180466195545522
+##TempExpeditedBuffer,TempID,Products,UnitPrice,0.9163108382393312
+##TempExpeditedBuffer,TempID,Order Details,Quantity,0.9009762013887211
+Final_ExpeditedShippingReport,ReportID,Products,UnitsInStock,0.899661489961219
+Final_ExpeditedShippingReport,ReportID,Order Details,Quantity,0.8993195471518175
+##TempExpeditedBuffer,TempID,Products,UnitsInStock,0.8933287718100974
+##TempExpeditedBuffer,TempID,Products,ReorderLevel,0.882094046791407
+vw_CanadianShippingSurcharges,OrderID,Order Details,OrderID,0.8819374439061689
+Table_CanadaExpedited,ExpeditedID,Products,SupplierID,0.8695476489228198
+Table_CanadaExpedited,ExpeditedID,Products,UnitsOnOrder,0.8660162359424302
+##TempExpeditedBuffer,TempID,Products,UnitsOnOrder,0.8656389855793578
+Table_CanadaExpedited,ExpeditedID,Products,ReorderLevel,0.8567076535903034
+##TempExpeditedBuffer,TempID,Suppliers,SupplierID,0.8496831792125785
+Table_CanadaExpedited,ExpeditedID,Suppliers,SupplierID,0.8480387001787553
+Table_CanadaExpedited,Freight,Orders,Freight,0.8417223803652679
+Table_CanadaExpedited,OriginalOrderID,Order Details,OrderID,0.8401067776133392
+Final_ExpeditedShippingReport,ReportID,Products,UnitsOnOrder,0.8400328137817884
+##TempExpeditedBuffer,TempID,Products,SupplierID,0.8357712127519714
+Table_CanadaExpedited,ExpeditedID,Order Details,Quantity,0.8217770415975303
+Table_CanadaExpedited,ExpeditedID,Order Details,UnitPrice,0.7969572836808319
+Table_CanadaExpedited,ExpeditedID,Products,UnitsInStock,0.7655867138579302
+Table_CanadaExpedited,ExpeditedID,Products,UnitPrice,0.7643678160917958
+Table_CanadaExpedited,ExpeditedID,Products,ProductID,0.7230861984952925
+Table_CanadaExpedited,ExpeditedID,Order Details,ProductID,0.69935892098907
+Final_ExpeditedShippingReport,ReportID,##TempExpeditedBuffer,TempID,0.0
+Table_CanadaExpedited,ExpeditedID,##TempExpeditedBuffer,TempID,0.0
+Final_ExpeditedShippingReport,ReportID,Products,ReorderLevel,0.0
+Final_ExpeditedShippingReport,ReportID,Products,SupplierID,0.0
+Final_ExpeditedShippingReport,ReportID,Suppliers,SupplierID,0.0
+Final_ExpeditedShippingReport,ReportID,Table_CanadaExpedited,ExpeditedID,0.0

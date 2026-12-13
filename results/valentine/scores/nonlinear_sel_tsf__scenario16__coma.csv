@@ -1,0 +1,57 @@
+table_1,column_1,table_2,column_2,score
+vw_AerospaceShippingMetrics,CategoryID,Categories,CategoryID,0.75
+vw_AerospaceShippingMetrics,UnitPrice,Products,UnitPrice,0.6482733416270061
+vw_AerospaceShippingMetrics,UnitPrice,Order Details,UnitPrice,0.6076965711225809
+vw_AerospaceShippingMetrics,ProductName,Products,ProductName,0.5742232828255159
+vw_AerospaceShippingMetrics,ProductID,Products,ProductID,0.572289156626506
+vw_AerospaceShippingMetrics,CategoryID,Products,CategoryID,0.572289156626506
+vw_AerospaceShippingMetrics,ProductID,Order Details,ProductID,0.5462226640159046
+vw_AerospaceShippingMetrics,CategoryID,Employees,EmployeeID,0.48333333333333334
+vw_AerospaceShippingMetrics,CategoryID,EmployeeTerritories,EmployeeID,0.35
+vw_AerospaceShippingMetrics,CategoryID,Suppliers,SupplierID,0.35
+vw_AerospaceShippingMetrics,ProductID,Suppliers,SupplierID,0.33571428571428574
+vw_AerospaceShippingMetrics,ProductID,EmployeeTerritories,EmployeeID,0.32272727272727275
+vw_AerospaceShippingMetrics,ThermalIndex,Suppliers,SupplierID,0.3043923718588693
+vw_AerospaceShippingMetrics,CategoryID,Orders,EmployeeID,0.29366028708133973
+vw_AerospaceShippingMetrics,ThermalIndex,Products,SupplierID,0.2852177935910512
+vw_AerospaceShippingMetrics,ProductID,Orders,EmployeeID,0.2763157894736842
+vw_AerospaceShippingMetrics,ProductName,Suppliers,CompanyName,0.25601849598543985
+vw_AerospaceShippingMetrics,ProductName,Orders,ShipName,0.2558736016162845
+vw_AerospaceShippingMetrics,ProductName,Customers,CompanyName,0.25584752750150935
+vw_AerospaceShippingMetrics,ProductID,Customers,CustomerID,0.25
+vw_AerospaceShippingMetrics,ProductName,Customers,ContactName,0.25
+vw_AerospaceShippingMetrics,CategoryID,Customers,CustomerID,0.25
+vw_AerospaceShippingMetrics,ThermalIndex,Customers,CustomerID,0.25
+vw_AerospaceShippingMetrics,ThermalIndex,EmployeeTerritories,TerritoryID,0.25
+vw_AerospaceShippingMetrics,ProductName,Employees,LastName,0.25
+vw_AerospaceShippingMetrics,ProductName,Employees,FirstName,0.25
+vw_AerospaceShippingMetrics,CategoryID,Order Details,OrderID,0.25
+vw_AerospaceShippingMetrics,ThermalIndex,Order Details,OrderID,0.25
+vw_AerospaceShippingMetrics,ProductID,Orders,OrderID,0.25
+vw_AerospaceShippingMetrics,ProductID,Orders,CustomerID,0.25
+vw_AerospaceShippingMetrics,CategoryID,Orders,OrderID,0.25
+vw_AerospaceShippingMetrics,CategoryID,Orders,CustomerID,0.25
+vw_AerospaceShippingMetrics,ThermalIndex,Orders,OrderID,0.25
+vw_AerospaceShippingMetrics,ThermalIndex,Orders,CustomerID,0.25
+vw_AerospaceShippingMetrics,ThermalIndex,Orders,EmployeeID,0.25
+vw_AerospaceShippingMetrics,ProductID,Region,RegionID,0.25
+vw_AerospaceShippingMetrics,CategoryID,Region,RegionID,0.25
+vw_AerospaceShippingMetrics,ThermalIndex,Region,RegionID,0.25
+vw_AerospaceShippingMetrics,ProductID,Shippers,ShipperID,0.25
+vw_AerospaceShippingMetrics,ProductName,Shippers,CompanyName,0.25
+vw_AerospaceShippingMetrics,CategoryID,Shippers,ShipperID,0.25
+vw_AerospaceShippingMetrics,ThermalIndex,Shippers,ShipperID,0.25
+vw_AerospaceShippingMetrics,ProductName,Suppliers,ContactName,0.25
+vw_AerospaceShippingMetrics,ProductID,Territories,TerritoryID,0.25
+vw_AerospaceShippingMetrics,ProductID,Territories,RegionID,0.25
+vw_AerospaceShippingMetrics,CategoryID,Territories,TerritoryID,0.25
+vw_AerospaceShippingMetrics,CategoryID,Territories,RegionID,0.25
+vw_AerospaceShippingMetrics,ThermalIndex,Territories,TerritoryID,0.25
+vw_AerospaceShippingMetrics,ThermalIndex,Territories,RegionID,0.25
+vw_AerospaceShippingMetrics,DragCoefficient,Orders,ShipVia,0.248512122548368
+vw_AerospaceShippingMetrics,DragCoefficient,Territories,RegionID,0.22997926352387768
+vw_AerospaceShippingMetrics,DragCoefficient,Order Details,Discount,0.2226178425680809
+vw_AerospaceShippingMetrics,DragCoefficient,Employees,ReportsTo,0.16399669647216797
+vw_AerospaceShippingMetrics,UnitPrice,Customers,Fax,0.026889887650807697
+vw_AerospaceShippingMetrics,DragCoefficient,Customers,Phone,0.02515923915450106
+vw_AerospaceShippingMetrics,UnitPrice,Customers,Address,0.024967306667996438

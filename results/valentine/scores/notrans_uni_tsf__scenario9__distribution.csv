@@ -1,0 +1,5 @@
+table_1,column_1,table_2,column_2,score
+Table_GlobalRoleMatrix,OriginalEntityID,Customers,CustomerID,1.0
+Table_GlobalRoleMatrix,OriginalEntityID,Orders,CustomerID,0.9902707864905606
+Table_GlobalRoleMatrix,JobTitle,Customers,ContactTitle,0.9786057712167281
+Table_GlobalRoleMatrix,JobTitle,Suppliers,ContactTitle,0.967017153696531

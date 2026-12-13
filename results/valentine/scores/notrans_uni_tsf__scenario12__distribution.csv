@@ -1,0 +1,6 @@
+table_1,column_1,table_2,column_2,score
+Table_UniversalEventLedger,OriginalRecordID,Orders,OrderID,0.9484706616743939
+Table_UniversalEventLedger,EventDate,Orders,OrderDate,0.9421351389379522
+Table_UniversalEventLedger,EventDate,Orders,ShippedDate,0.9411549539674549
+Table_UniversalEventLedger,OriginalRecordID,Order Details,OrderID,0.9229293792968569
+Table_UniversalEventLedger,EventDate,Orders,RequiredDate,0.9158685562287772

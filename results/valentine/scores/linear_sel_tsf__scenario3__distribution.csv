@@ -1,0 +1,109 @@
+table_1,column_1,table_2,column_2,score
+Final_InventoryCostsReport,ProductName,##TempInventoryBuffer,ProductName,1.0
+Table_SupplierInventory,ProductName,##TempInventoryBuffer,ProductName,1.0
+Final_InventoryCostsReport,ProductName,Table_SupplierInventory,ProductName,1.0
+Final_InventoryCostsReport,RiskPremium,##TempInventoryBuffer,InsurancePremium,1.0
+Table_SupplierInventory,InsurancePremium,##TempInventoryBuffer,InsurancePremium,1.0
+Final_InventoryCostsReport,RiskPremium,Table_SupplierInventory,InsurancePremium,1.0
+Final_InventoryCostsReport,TotalHoldingCost,##TempInventoryBuffer,StorageCost,1.0
+Table_SupplierInventory,StorageCost,##TempInventoryBuffer,StorageCost,1.0
+Final_InventoryCostsReport,TotalHoldingCost,Table_SupplierInventory,StorageCost,1.0
+Table_SupplierInventory,InventoryMetricID,Region,RegionID,1.0
+Table_SupplierInventory,OriginalProductID,Region,RegionID,1.0
+Table_SupplierInventory,InventoryMetricID,Shippers,ShipperID,1.0
+Table_SupplierInventory,OriginalProductID,Shippers,ShipperID,1.0
+Table_SupplierInventory,SupplierID,Shippers,ShipperID,1.0
+##TempInventoryBuffer,TempID,Products,ProductID,1.0
+##TempInventoryBuffer,TempID,Suppliers,SupplierID,1.0
+vw_InventoryMetrics,ProductID,##TempInventoryBuffer,TempID,1.0
+Final_InventoryCostsReport,ReportID,Products,ProductID,1.0
+Final_InventoryCostsReport,ReportID,Suppliers,SupplierID,1.0
+vw_InventoryMetrics,SupplierID,Products,SupplierID,0.9945195858294573
+vw_InventoryMetrics,ProductName,Products,ProductName,0.9908431135419922
+vw_InventoryMetrics,ProductID,Products,ProductID,0.9891516520275504
+vw_InventoryMetrics,ProductID,Suppliers,SupplierID,0.9878930517568668
+Table_SupplierInventory,InventoryMetricID,Orders,ShipVia,0.9767770280868676
+Table_SupplierInventory,OriginalProductID,Orders,ShipVia,0.9767770280868676
+vw_InventoryMetrics,ProductID,Order Details,ProductID,0.9736709584605746
+vw_InventoryMetrics,UnitsInStock,Products,UnitsInStock,0.9704045377440066
+Final_InventoryCostsReport,ReportID,Order Details,ProductID,0.9612186879792703
+vw_InventoryMetrics,SupplierID,Suppliers,SupplierID,0.9601371624516472
+vw_InventoryMetrics,ProductID,Products,SupplierID,0.9584465956390102
+Table_SupplierInventory,SupplierID,Territories,RegionID,0.9454170957775742
+Final_InventoryCostsReport,ReportID,Products,SupplierID,0.942028985507656
+Final_InventoryCostsReport,ReportID,Products,UnitPrice,0.938473758172225
+##TempInventoryBuffer,TempID,Order Details,UnitPrice,0.9380167667428596
+##TempInventoryBuffer,TempID,Orders,Freight,0.9340362090010879
+Table_SupplierInventory,InventoryMetricID,Categories,CategoryID,0.9330093717460044
+vw_InventoryMetrics,UnitsInStock,Suppliers,SupplierID,0.9301574485260589
+Final_InventoryCostsReport,ReportID,Orders,Freight,0.9292617632378964
+vw_InventoryMetrics,SupplierID,##TempInventoryBuffer,TempID,0.928256928256559
+Final_InventoryCostsReport,ReportID,Order Details,UnitPrice,0.9281607707052949
+Table_SupplierInventory,InventoryMetricID,Products,CategoryID,0.9251340352692053
+Final_InventoryCostsReport,ReportID,vw_InventoryMetrics,SupplierID,0.9230214530376779
+vw_InventoryMetrics,UnitsInStock,Orders,Freight,0.9170322689300168
+Table_SupplierInventory,InventoryMetricID,Orders,EmployeeID,0.916268022613924
+##TempInventoryBuffer,TempID,Products,SupplierID,0.9145034532034223
+vw_InventoryMetrics,InsurancePremium,##TempInventoryBuffer,InsurancePremium,0.9142448997812598
+Final_InventoryCostsReport,RiskPremium,vw_InventoryMetrics,InsurancePremium,0.9142448997812598
+Table_SupplierInventory,InsurancePremium,vw_InventoryMetrics,InsurancePremium,0.9142448997812598
+vw_InventoryMetrics,StorageCost,##TempInventoryBuffer,StorageCost,0.9130406588416118
+Final_InventoryCostsReport,TotalHoldingCost,vw_InventoryMetrics,StorageCost,0.9130406588416118
+Table_SupplierInventory,StorageCost,vw_InventoryMetrics,StorageCost,0.9130406588416118
+Final_InventoryCostsReport,ReportID,Products,UnitsInStock,0.9094138543516874
+Final_InventoryCostsReport,ReportID,vw_InventoryMetrics,UnitsInStock,0.9094138543516874
+Final_InventoryCostsReport,ReportID,vw_InventoryMetrics,ProductID,0.9089295224569501
+vw_InventoryMetrics,ProductID,Orders,Freight,0.908293283471603
+vw_InventoryMetrics,ProductID,Products,UnitsInStock,0.9061938283719814
+vw_InventoryMetrics,SupplierID,Products,ReorderLevel,0.9052959392549335
+##TempInventoryBuffer,TempID,Products,UnitPrice,0.9040128410912699
+vw_InventoryMetrics,UnitsInStock,Order Details,Quantity,0.9012224177492062
+Table_SupplierInventory,InventoryMetricID,Employees,EmployeeID,0.8888888888888888
+vw_InventoryMetrics,UnitsInStock,Products,SupplierID,0.8888465548530285
+vw_InventoryMetrics,ProductID,Products,ReorderLevel,0.8864861572196903
+vw_InventoryMetrics,SupplierID,Order Details,UnitPrice,0.8818449221879869
+vw_InventoryMetrics,SupplierID,Order Details,Quantity,0.8812091558028985
+vw_InventoryMetrics,UnitsInStock,Products,ProductID,0.8787495561275741
+##TempInventoryBuffer,TempID,Order Details,ProductID,0.8773916671634454
+vw_InventoryMetrics,UnitsInStock,Products,UnitPrice,0.8701575837160573
+##TempInventoryBuffer,TempID,Order Details,Quantity,0.8653209953495806
+vw_InventoryMetrics,SupplierID,Products,UnitsOnOrder,0.8570954723862914
+Table_SupplierInventory,SupplierID,Region,RegionID,0.8566648075852976
+Table_SupplierInventory,InventoryMetricID,Territories,RegionID,0.8546125647191589
+Table_SupplierInventory,OriginalProductID,Territories,RegionID,0.8546125647191589
+Final_InventoryCostsReport,ReportID,Order Details,Quantity,0.8524013744972164
+vw_InventoryMetrics,UnitsInStock,Products,ReorderLevel,0.8475631834312013
+vw_InventoryMetrics,SupplierID,Products,UnitPrice,0.8475282062460068
+vw_InventoryMetrics,UnitsInStock,Order Details,ProductID,0.8461429981669288
+vw_InventoryMetrics,UnitsInStock,Order Details,UnitPrice,0.841461378006938
+vw_InventoryMetrics,ProductID,Order Details,Quantity,0.8343773204120083
+Table_SupplierInventory,InventoryMetricID,Employees,ReportsTo,0.8342245989304456
+##TempInventoryBuffer,TempID,Products,UnitsInStock,0.8329266308768505
+vw_InventoryMetrics,UnitsInStock,##TempInventoryBuffer,TempID,0.8329266308768505
+Table_SupplierInventory,SupplierID,Orders,ShipVia,0.8313301282051699
+Table_SupplierInventory,OriginalProductID,Orders,EmployeeID,0.824677084274259
+Table_SupplierInventory,OriginalProductID,Categories,CategoryID,0.8232456644082381
+vw_InventoryMetrics,ProductID,Products,UnitPrice,0.8186089519132682
+Table_SupplierInventory,OriginalProductID,Products,CategoryID,0.817395770909867
+vw_InventoryMetrics,SupplierID,Products,UnitsInStock,0.8065677844561439
+Final_InventoryCostsReport,ReportID,Products,ReorderLevel,0.8060453400503778
+Table_SupplierInventory,OriginalProductID,Employees,ReportsTo,0.8027444253862543
+Table_SupplierInventory,InventoryMetricID,EmployeeTerritories,EmployeeID,0.8022042694343456
+Table_SupplierInventory,OriginalProductID,Employees,EmployeeID,0.8
+vw_InventoryMetrics,UnitsInStock,Products,UnitsOnOrder,0.7968615714387576
+vw_InventoryMetrics,ProductID,Order Details,UnitPrice,0.7962845494228069
+vw_InventoryMetrics,SupplierID,Orders,Freight,0.7944426285554685
+##TempInventoryBuffer,TempID,Products,ReorderLevel,0.7804878048780488
+##TempInventoryBuffer,TempID,Products,UnitsOnOrder,0.7804878048780488
+vw_InventoryMetrics,SupplierID,Products,ProductID,0.7539039795401955
+Table_SupplierInventory,SupplierID,Orders,EmployeeID,0.7413121143226558
+Table_SupplierInventory,SupplierID,Categories,CategoryID,0.7362366474940696
+vw_InventoryMetrics,ProductID,Products,UnitsOnOrder,0.7352048558422124
+Table_SupplierInventory,SupplierID,Employees,ReportsTo,0.7323943661969768
+vw_InventoryMetrics,SupplierID,Order Details,ProductID,0.7295607195243444
+Table_SupplierInventory,OriginalProductID,EmployeeTerritories,EmployeeID,0.7295285359800041
+Table_SupplierInventory,SupplierID,Employees,EmployeeID,0.7272727272727273
+Table_SupplierInventory,SupplierID,Products,CategoryID,0.7264150943398213
+Table_SupplierInventory,SupplierID,EmployeeTerritories,EmployeeID,0.6674679487178974
+Final_InventoryCostsReport,ReportID,##TempInventoryBuffer,TempID,0.0
+Final_InventoryCostsReport,ReportID,Products,UnitsOnOrder,0.0

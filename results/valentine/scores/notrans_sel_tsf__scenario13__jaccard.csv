@@ -1,0 +1,106 @@
+table_1,column_1,table_2,column_2,score
+Final_VIPCatalog,ItemName,Table_Premium_Confections,ProductName,1.0
+Final_VIPCatalog,ListedPrice,Table_Premium_Confections,UnitPrice,1.0
+Final_VIPCatalog,ItemName,##TempPremiumBuffer,ProductName,1.0
+Final_VIPCatalog,ListedPrice,##TempPremiumBuffer,UnitPrice,1.0
+Table_Premium_Confections,ProductName,##TempPremiumBuffer,ProductName,1.0
+Table_Premium_Confections,UnitPrice,##TempPremiumBuffer,UnitPrice,1.0
+vw_PremiumProducts,CategoryID,Categories,CategoryID,0.75
+vw_PremiumProducts,CategoryID,Products,CategoryID,0.75
+vw_PremiumProducts,CategoryID,EmployeeTerritories,EmployeeID,0.6666666666666666
+vw_PremiumProducts,CategoryID,Employees,EmployeeID,0.6666666666666666
+vw_PremiumProducts,CategoryID,Orders,EmployeeID,0.6666666666666666
+vw_PremiumProducts,CategoryID,Region,RegionID,0.42857142857142855
+vw_PremiumProducts,CategoryID,Territories,RegionID,0.42857142857142855
+Final_VIPCatalog,ReportID,Orders,ShipVia,0.3333333333333333
+Final_VIPCatalog,ReportID,Shippers,ShipperID,0.3333333333333333
+Table_Premium_Confections,LocalPremiumID,Orders,ShipVia,0.3333333333333333
+Table_Premium_Confections,LocalPremiumID,Shippers,ShipperID,0.3333333333333333
+##TempPremiumBuffer,TempID,Orders,ShipVia,0.3333333333333333
+##TempPremiumBuffer,TempID,Shippers,ShipperID,0.3333333333333333
+vw_PremiumProducts,CategoryID,Orders,ShipVia,0.2857142857142857
+vw_PremiumProducts,CategoryID,Shippers,ShipperID,0.2857142857142857
+Final_VIPCatalog,ReportID,Region,RegionID,0.25
+Final_VIPCatalog,ReportID,Territories,RegionID,0.25
+Table_Premium_Confections,LocalPremiumID,Region,RegionID,0.25
+Table_Premium_Confections,LocalPremiumID,Territories,RegionID,0.25
+##TempPremiumBuffer,TempID,Region,RegionID,0.25
+##TempPremiumBuffer,TempID,Territories,RegionID,0.25
+vw_PremiumProducts,CategoryID,Products,SupplierID,0.20689655172413793
+vw_PremiumProducts,CategoryID,Suppliers,SupplierID,0.20689655172413793
+Final_VIPCatalog,ReportID,vw_PremiumProducts,CategoryID,0.16666666666666666
+Table_Premium_Confections,LocalPremiumID,vw_PremiumProducts,CategoryID,0.16666666666666666
+Final_VIPCatalog,ItemName,vw_PremiumProducts,ProductName,0.14285714285714285
+Final_VIPCatalog,ListedPrice,vw_PremiumProducts,UnitPrice,0.14285714285714285
+Table_Premium_Confections,OriginalProductID,vw_PremiumProducts,ProductID,0.14285714285714285
+Table_Premium_Confections,ProductName,vw_PremiumProducts,ProductName,0.14285714285714285
+Table_Premium_Confections,UnitPrice,vw_PremiumProducts,UnitPrice,0.14285714285714285
+Table_Premium_Confections,OriginalProductID,Products,ReorderLevel,0.14285714285714285
+vw_PremiumProducts,ProductName,##TempPremiumBuffer,ProductName,0.14285714285714285
+vw_PremiumProducts,UnitPrice,##TempPremiumBuffer,UnitPrice,0.14285714285714285
+vw_PremiumProducts,CategoryID,Order Details,Quantity,0.13043478260869565
+Final_VIPCatalog,ReportID,Categories,CategoryID,0.125
+Final_VIPCatalog,ReportID,Products,CategoryID,0.125
+Table_Premium_Confections,LocalPremiumID,Categories,CategoryID,0.125
+Table_Premium_Confections,LocalPremiumID,Products,CategoryID,0.125
+vw_PremiumProducts,ProductID,Products,SupplierID,0.125
+vw_PremiumProducts,ProductID,Suppliers,SupplierID,0.125
+##TempPremiumBuffer,TempID,Categories,CategoryID,0.125
+##TempPremiumBuffer,TempID,Products,CategoryID,0.125
+vw_PremiumProducts,UnitPrice,Products,UnitPrice,0.11290322580645161
+Final_VIPCatalog,ReportID,EmployeeTerritories,EmployeeID,0.1111111111111111
+Final_VIPCatalog,ReportID,Employees,EmployeeID,0.1111111111111111
+Final_VIPCatalog,ReportID,Orders,EmployeeID,0.1111111111111111
+Table_Premium_Confections,LocalPremiumID,EmployeeTerritories,EmployeeID,0.1111111111111111
+Table_Premium_Confections,LocalPremiumID,Employees,EmployeeID,0.1111111111111111
+Table_Premium_Confections,LocalPremiumID,Orders,EmployeeID,0.1111111111111111
+##TempPremiumBuffer,TempID,EmployeeTerritories,EmployeeID,0.1111111111111111
+##TempPremiumBuffer,TempID,Employees,EmployeeID,0.1111111111111111
+##TempPremiumBuffer,TempID,Orders,EmployeeID,0.1111111111111111
+Table_Premium_Confections,OriginalProductID,Products,UnitsOnOrder,0.1
+vw_PremiumProducts,ProductID,Order Details,ProductID,0.09090909090909091
+vw_PremiumProducts,ProductID,Products,ProductID,0.09090909090909091
+vw_PremiumProducts,ProductName,Products,ProductName,0.09090909090909091
+vw_PremiumProducts,CategoryID,Order Details,ProductID,0.07792207792207792
+vw_PremiumProducts,CategoryID,Products,ProductID,0.07792207792207792
+vw_PremiumProducts,ProductID,Products,ReorderLevel,0.07692307692307693
+vw_PremiumProducts,ProductID,Products,UnitsInStock,0.07407407407407407
+vw_PremiumProducts,ProductID,EmployeeTerritories,EmployeeID,0.06666666666666667
+vw_PremiumProducts,ProductID,Employees,EmployeeID,0.06666666666666667
+vw_PremiumProducts,ProductID,Orders,EmployeeID,0.06666666666666667
+vw_PremiumProducts,ProductID,Products,UnitsOnOrder,0.0625
+vw_PremiumProducts,UnitPrice,Order Details,UnitPrice,0.06140350877192982
+vw_PremiumProducts,ProductID,Order Details,Quantity,0.06
+vw_PremiumProducts,CategoryID,Products,UnitsInStock,0.05555555555555555
+Final_VIPCatalog,ReportID,Products,SupplierID,0.034482758620689655
+Final_VIPCatalog,ReportID,Suppliers,SupplierID,0.034482758620689655
+Table_Premium_Confections,LocalPremiumID,Products,SupplierID,0.034482758620689655
+Table_Premium_Confections,OriginalProductID,Products,SupplierID,0.034482758620689655
+Table_Premium_Confections,LocalPremiumID,Suppliers,SupplierID,0.034482758620689655
+Table_Premium_Confections,OriginalProductID,Suppliers,SupplierID,0.034482758620689655
+##TempPremiumBuffer,TempID,Products,SupplierID,0.034482758620689655
+##TempPremiumBuffer,TempID,Suppliers,SupplierID,0.034482758620689655
+Final_VIPCatalog,ReportID,Order Details,Quantity,0.021739130434782608
+Table_Premium_Confections,LocalPremiumID,Order Details,Quantity,0.021739130434782608
+Table_Premium_Confections,OriginalProductID,Order Details,Quantity,0.021739130434782608
+##TempPremiumBuffer,TempID,Order Details,Quantity,0.021739130434782608
+Final_VIPCatalog,ReportID,Products,UnitsInStock,0.0196078431372549
+Table_Premium_Confections,OriginalProductID,Products,UnitsInStock,0.0196078431372549
+Final_VIPCatalog,ListedPrice,Products,UnitPrice,0.016129032258064516
+Table_Premium_Confections,UnitPrice,Products,UnitPrice,0.016129032258064516
+##TempPremiumBuffer,UnitPrice,Products,UnitPrice,0.016129032258064516
+Final_VIPCatalog,ReportID,Order Details,ProductID,0.012987012987012988
+Final_VIPCatalog,ReportID,Products,ProductID,0.012987012987012988
+Final_VIPCatalog,ItemName,Products,ProductName,0.012987012987012988
+Table_Premium_Confections,LocalPremiumID,Order Details,ProductID,0.012987012987012988
+Table_Premium_Confections,OriginalProductID,Order Details,ProductID,0.012987012987012988
+Table_Premium_Confections,LocalPremiumID,Products,ProductID,0.012987012987012988
+Table_Premium_Confections,OriginalProductID,Products,ProductID,0.012987012987012988
+Table_Premium_Confections,ProductName,Products,ProductName,0.012987012987012988
+##TempPremiumBuffer,TempID,Order Details,ProductID,0.012987012987012988
+##TempPremiumBuffer,TempID,Products,ProductID,0.012987012987012988
+##TempPremiumBuffer,ProductName,Products,ProductName,0.012987012987012988
+Final_VIPCatalog,ListedPrice,Order Details,UnitPrice,0.008771929824561403
+Table_Premium_Confections,UnitPrice,Order Details,UnitPrice,0.008771929824561403
+##TempPremiumBuffer,UnitPrice,Order Details,UnitPrice,0.008771929824561403
+vw_PremiumProducts,UnitPrice,Orders,Freight,0.0012422360248447205

@@ -1,0 +1,177 @@
+table_1,column_1,table_2,column_2,score
+Final_SustainabilityReport,CustomerID,Table_EcoShipping,CustomerID,1.0
+Final_SustainabilityReport,CustomerID,##TempEcoBuffer,CustomerID,1.0
+Table_EcoShipping,CustomerID,##TempEcoBuffer,CustomerID,1.0
+Table_EcoShipping,CarbonFootprintKg,##TempEcoBuffer,CarbonFootprintKg,1.0
+Table_EcoShipping,OffsetTax,##TempEcoBuffer,OffsetTax,1.0
+vw_CarbonEmissions,OrderID,Orders,OrderID,1.0
+vw_CarbonEmissions,CustomerID,Orders,CustomerID,1.0
+vw_CarbonEmissions,ShipCountry,Orders,ShipCountry,1.0
+vw_CarbonEmissions,Freight,Orders,Freight,1.0
+vw_CarbonEmissions,CustomerID,Customers,CustomerID,0.998914223669924
+vw_CarbonEmissions,OrderID,Order Details,OrderID,0.8765027322404372
+Table_EcoShipping,OffsetTax,vw_CarbonEmissions,OffsetTax,0.8613915964334953
+vw_CarbonEmissions,OffsetTax,##TempEcoBuffer,OffsetTax,0.8613915964334953
+vw_CarbonEmissions,ShipCountry,Customers,Country,0.8571428571428572
+Table_EcoShipping,Freight,vw_CarbonEmissions,Freight,0.8293309572364103
+Table_EcoShipping,Freight,Orders,Freight,0.8293309572364103
+Final_SustainabilityReport,CustomerID,Customers,CustomerID,0.812206572769953
+Table_EcoShipping,CustomerID,Customers,CustomerID,0.812206572769953
+##TempEcoBuffer,CustomerID,Customers,CustomerID,0.812206572769953
+Table_EcoShipping,CarbonFootprintKg,vw_CarbonEmissions,CarbonFootprintKg,0.79816866321724
+vw_CarbonEmissions,CarbonFootprintKg,##TempEcoBuffer,CarbonFootprintKg,0.79816866321724
+Final_SustainabilityReport,AppliedTax,Table_EcoShipping,OffsetTax,0.75
+Final_SustainabilityReport,AppliedTax,##TempEcoBuffer,OffsetTax,0.75
+vw_CarbonEmissions,ShipCountry,Suppliers,Country,0.7337435556294695
+Table_EcoShipping,EcoShippingID,Order Details,ProductID,0.6799465240641711
+Final_SustainabilityReport,TotalEmissionsKg,Table_EcoShipping,CarbonFootprintKg,0.6666666666666666
+Final_SustainabilityReport,TotalEmissionsKg,##TempEcoBuffer,CarbonFootprintKg,0.6666666666666666
+Table_EcoShipping,EcoShippingID,Orders,EmployeeID,0.6406512605042016
+Table_EcoShipping,EcoShippingID,Orders,ShipVia,0.6375
+Final_SustainabilityReport,CustomerID,vw_CarbonEmissions,CustomerID,0.6281512605042017
+Final_SustainabilityReport,CustomerID,Orders,CustomerID,0.6281512605042017
+Table_EcoShipping,CustomerID,vw_CarbonEmissions,CustomerID,0.6281512605042017
+Table_EcoShipping,CustomerID,Orders,CustomerID,0.6281512605042017
+vw_CarbonEmissions,CustomerID,##TempEcoBuffer,CustomerID,0.6281512605042017
+##TempEcoBuffer,CustomerID,Orders,CustomerID,0.6281512605042017
+Final_SustainabilityReport,AppliedTax,vw_CarbonEmissions,OffsetTax,0.6113915964334953
+Table_EcoShipping,EcoShippingID,Products,ProductID,0.5869346733668341
+Table_EcoShipping,OriginalOrderID,vw_CarbonEmissions,OrderID,0.5281512605042017
+Table_EcoShipping,OriginalOrderID,Orders,OrderID,0.5281512605042017
+Final_SustainabilityReport,AppliedTax,Products,SupplierID,0.5041092436517303
+Table_EcoShipping,OriginalOrderID,Order Details,OrderID,0.5020499108734403
+Final_SustainabilityReport,AppliedTax,Suppliers,SupplierID,0.49613862953438664
+vw_CarbonEmissions,ShipCountry,Employees,Country,0.4685850496615256
+Final_SustainabilityReport,TotalEmissionsKg,vw_CarbonEmissions,CarbonFootprintKg,0.46483532988390663
+Table_EcoShipping,EcoShippingID,Suppliers,SupplierID,0.3920529801324504
+vw_CarbonEmissions,OffsetTax,Order Details,ProductID,0.38226445099043715
+vw_CarbonEmissions,Freight,Order Details,ProductID,0.371058129482582
+Table_EcoShipping,EcoShippingID,EmployeeTerritories,EmployeeID,0.3695906432748538
+vw_CarbonEmissions,OffsetTax,Products,ProductID,0.3688671801818377
+Table_EcoShipping,EcoShippingID,Territories,RegionID,0.3628571428571429
+vw_CarbonEmissions,CarbonFootprintKg,Order Details,UnitPrice,0.34435794411520426
+vw_CarbonEmissions,OffsetTax,Order Details,Quantity,0.3415130281708931
+##TempEcoBuffer,OffsetTax,Products,ProductID,0.3395393409920697
+vw_CarbonEmissions,OffsetTax,Order Details,UnitPrice,0.3376469679868938
+vw_CarbonEmissions,Freight,Products,ProductID,0.3247430122148373
+##TempEcoBuffer,OffsetTax,Products,SupplierID,0.3166092436517303
+##TempEcoBuffer,CarbonFootprintKg,Order Details,UnitPrice,0.3134292986728716
+vw_CarbonEmissions,OffsetTax,Suppliers,SupplierID,0.3090263606505566
+##TempEcoBuffer,OffsetTax,Suppliers,SupplierID,0.30863862953438664
+Final_SustainabilityReport,ReportID,Employees,ReportsTo,0.3076923076923077
+Final_SustainabilityReport,AppliedTax,Order Details,ProductID,0.30066320857899714
+##TempEcoBuffer,OffsetTax,Order Details,ProductID,0.30066320857899714
+Final_SustainabilityReport,AppliedTax,Orders,ShipVia,0.28914676894660757
+##TempEcoBuffer,OffsetTax,Orders,ShipVia,0.28914676894660757
+Final_SustainabilityReport,AppliedTax,Order Details,UnitPrice,0.28898580146558356
+##TempEcoBuffer,OffsetTax,Order Details,UnitPrice,0.28898580146558356
+Final_SustainabilityReport,AppliedTax,Orders,EmployeeID,0.27470722919752616
+##TempEcoBuffer,OffsetTax,Orders,EmployeeID,0.27470722919752616
+Final_SustainabilityReport,AppliedTax,Orders,Freight,0.27425689456843527
+##TempEcoBuffer,OffsetTax,Orders,Freight,0.27425689456843527
+vw_CarbonEmissions,CarbonFootprintKg,Products,UnitPrice,0.2737256815094884
+Table_EcoShipping,EcoShippingID,Employees,EmployeeID,0.2687022900763359
+Final_SustainabilityReport,TotalEmissionsKg,Orders,EmployeeID,0.26328754324872955
+##TempEcoBuffer,CarbonFootprintKg,Orders,EmployeeID,0.26328754324872955
+Final_SustainabilityReport,AppliedTax,Order Details,Quantity,0.26291672133719435
+##TempEcoBuffer,OffsetTax,Order Details,Quantity,0.26291672133719435
+Table_EcoShipping,EcoShippingID,Categories,CategoryID,0.26153846153846155
+Table_EcoShipping,CarbonFootprintKg,Products,UnitPrice,0.261405068262901
+##TempEcoBuffer,CarbonFootprintKg,Products,UnitPrice,0.261405068262901
+Final_SustainabilityReport,ReportID,vw_CarbonEmissions,OrderID,0.25
+Final_SustainabilityReport,ReportID,##TempEcoBuffer,TempID,0.25
+Final_SustainabilityReport,ReportID,Categories,CategoryID,0.25
+Final_SustainabilityReport,CustomerID,Categories,CategoryID,0.25
+Final_SustainabilityReport,ReportID,EmployeeTerritories,EmployeeID,0.25
+Final_SustainabilityReport,ReportID,EmployeeTerritories,TerritoryID,0.25
+Final_SustainabilityReport,CustomerID,EmployeeTerritories,EmployeeID,0.25
+Final_SustainabilityReport,CustomerID,EmployeeTerritories,TerritoryID,0.25
+Final_SustainabilityReport,CustomerID,Employees,EmployeeID,0.25
+Final_SustainabilityReport,ReportID,Order Details,OrderID,0.25
+Final_SustainabilityReport,CustomerID,Order Details,OrderID,0.25
+Final_SustainabilityReport,ReportID,Orders,OrderID,0.25
+Final_SustainabilityReport,ReportID,Orders,EmployeeID,0.25
+Final_SustainabilityReport,ReportID,Products,CategoryID,0.25
+Final_SustainabilityReport,CustomerID,Products,CategoryID,0.25
+Final_SustainabilityReport,ReportID,Region,RegionID,0.25
+Final_SustainabilityReport,CustomerID,Region,RegionID,0.25
+Final_SustainabilityReport,ReportID,Shippers,ShipperID,0.25
+Final_SustainabilityReport,CustomerID,Shippers,ShipperID,0.25
+Final_SustainabilityReport,ReportID,Territories,TerritoryID,0.25
+Final_SustainabilityReport,ReportID,Territories,RegionID,0.25
+Final_SustainabilityReport,CustomerID,Territories,TerritoryID,0.25
+Final_SustainabilityReport,CustomerID,Territories,RegionID,0.25
+Table_EcoShipping,CustomerID,Categories,CategoryID,0.25
+Table_EcoShipping,CustomerID,EmployeeTerritories,TerritoryID,0.25
+Table_EcoShipping,CustomerID,Employees,EmployeeID,0.25
+Table_EcoShipping,CustomerID,Region,RegionID,0.25
+Table_EcoShipping,CustomerID,Shippers,ShipperID,0.25
+Table_EcoShipping,CustomerID,Territories,TerritoryID,0.25
+vw_CarbonEmissions,OrderID,##TempEcoBuffer,TempID,0.25
+vw_CarbonEmissions,OrderID,Categories,CategoryID,0.25
+vw_CarbonEmissions,CustomerID,Categories,CategoryID,0.25
+vw_CarbonEmissions,OrderID,EmployeeTerritories,EmployeeID,0.25
+vw_CarbonEmissions,OrderID,EmployeeTerritories,TerritoryID,0.25
+vw_CarbonEmissions,CustomerID,EmployeeTerritories,EmployeeID,0.25
+vw_CarbonEmissions,CustomerID,EmployeeTerritories,TerritoryID,0.25
+vw_CarbonEmissions,OrderID,Employees,EmployeeID,0.25
+vw_CarbonEmissions,CustomerID,Employees,EmployeeID,0.25
+vw_CarbonEmissions,OrderID,Products,CategoryID,0.25
+vw_CarbonEmissions,CustomerID,Products,CategoryID,0.25
+vw_CarbonEmissions,OrderID,Region,RegionID,0.25
+vw_CarbonEmissions,CustomerID,Region,RegionID,0.25
+vw_CarbonEmissions,OrderID,Shippers,ShipperID,0.25
+vw_CarbonEmissions,CustomerID,Shippers,ShipperID,0.25
+vw_CarbonEmissions,ShipCountry,Shippers,ShipperID,0.25
+vw_CarbonEmissions,OrderID,Territories,TerritoryID,0.25
+vw_CarbonEmissions,OrderID,Territories,RegionID,0.25
+vw_CarbonEmissions,CustomerID,Territories,TerritoryID,0.25
+vw_CarbonEmissions,CustomerID,Territories,RegionID,0.25
+##TempEcoBuffer,TempID,Categories,CategoryID,0.25
+##TempEcoBuffer,CustomerID,Categories,CategoryID,0.25
+##TempEcoBuffer,TempID,EmployeeTerritories,EmployeeID,0.25
+##TempEcoBuffer,TempID,EmployeeTerritories,TerritoryID,0.25
+##TempEcoBuffer,CustomerID,EmployeeTerritories,EmployeeID,0.25
+##TempEcoBuffer,CustomerID,EmployeeTerritories,TerritoryID,0.25
+##TempEcoBuffer,TempID,Employees,EmployeeID,0.25
+##TempEcoBuffer,CustomerID,Employees,EmployeeID,0.25
+##TempEcoBuffer,TempID,Order Details,OrderID,0.25
+##TempEcoBuffer,CustomerID,Order Details,OrderID,0.25
+##TempEcoBuffer,TempID,Orders,OrderID,0.25
+##TempEcoBuffer,TempID,Orders,EmployeeID,0.25
+##TempEcoBuffer,TempID,Products,CategoryID,0.25
+##TempEcoBuffer,CustomerID,Products,CategoryID,0.25
+##TempEcoBuffer,TempID,Region,RegionID,0.25
+##TempEcoBuffer,CustomerID,Region,RegionID,0.25
+##TempEcoBuffer,TempID,Shippers,ShipperID,0.25
+##TempEcoBuffer,CustomerID,Shippers,ShipperID,0.25
+##TempEcoBuffer,TempID,Territories,TerritoryID,0.25
+##TempEcoBuffer,TempID,Territories,RegionID,0.25
+##TempEcoBuffer,CustomerID,Territories,TerritoryID,0.25
+##TempEcoBuffer,CustomerID,Territories,RegionID,0.25
+Table_EcoShipping,EcoShippingID,Region,RegionID,0.23174603174603176
+Final_SustainabilityReport,AppliedTax,EmployeeTerritories,EmployeeID,0.2290366881074961
+##TempEcoBuffer,OffsetTax,EmployeeTerritories,EmployeeID,0.2290366881074961
+Table_EcoShipping,EcoShippingID,Shippers,ShipperID,0.224
+Table_EcoShipping,OffsetTax,Employees,TitleOfCourtesy,0.2
+vw_CarbonEmissions,OffsetTax,Employees,TitleOfCourtesy,0.2
+vw_CarbonEmissions,ShipCountry,Order Details,Discount,0.2
+##TempEcoBuffer,OffsetTax,Employees,TitleOfCourtesy,0.2
+vw_CarbonEmissions,OffsetTax,Customers,Fax,0.13417939588145764
+Final_SustainabilityReport,AppliedTax,Customers,Fax,0.13147965526081504
+Table_EcoShipping,OffsetTax,Customers,Fax,0.13147965526081504
+##TempEcoBuffer,OffsetTax,Customers,Fax,0.13147965526081504
+vw_CarbonEmissions,OffsetTax,Customers,Phone,0.13050335004974264
+Final_SustainabilityReport,AppliedTax,Customers,Phone,0.12431062778956453
+Table_EcoShipping,OffsetTax,Customers,Phone,0.12431062778956453
+##TempEcoBuffer,OffsetTax,Customers,Phone,0.12431062778956453
+Table_EcoShipping,Freight,Customers,Fax,0.12412313641053845
+vw_CarbonEmissions,Freight,Customers,Fax,0.12130558875299269
+Table_EcoShipping,Freight,Customers,Phone,0.11983100013553816
+vw_CarbonEmissions,Freight,Customers,Phone,0.11941682606385404
+vw_CarbonEmissions,OffsetTax,Customers,Address,0.1180497054556682
+Final_SustainabilityReport,AuditStatus,Customers,PostalCode,0.058823529411764705
+Final_SustainabilityReport,AuditStatus,Employees,PostalCode,0.058823529411764705
+Final_SustainabilityReport,AuditStatus,Suppliers,PostalCode,0.058823529411764705
+Final_SustainabilityReport,AuditStatus,Products,UnitsOnOrder,0.05263157894736842
+Final_SustainabilityReport,AuditStatus,Orders,ShipPostalCode,0.047619047619047616

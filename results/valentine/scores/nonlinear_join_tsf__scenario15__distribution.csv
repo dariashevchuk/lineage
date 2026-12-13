@@ -1,0 +1,10 @@
+table_1,column_1,table_2,column_2,score
+Table_StaffTerritoryYieldLedger,OrderID,Orders,OrderID,0.9859968075349478
+Table_StaffTerritoryYieldLedger,OrderID,Order Details,OrderID,0.9838108777199813
+Table_StaffTerritoryYieldLedger,EmployeeID,Territories,RegionID,0.9444048467572187
+Table_StaffTerritoryYieldLedger,TerritoryID,Territories,TerritoryID,0.9149867199844424
+Table_StaffTerritoryYieldLedger,EmployeeID,Shippers,ShipperID,0.9035702369033495
+Table_StaffTerritoryYieldLedger,EmployeeID,Region,RegionID,0.8869101534716964
+Table_StaffTerritoryYieldLedger,EmployeeID,Orders,ShipVia,0.8863140653756931
+Table_StaffTerritoryYieldLedger,EmployeeLastName,Employees,LastName,0.8709853021230266
+Table_StaffTerritoryYieldLedger,TerritoryID,EmployeeTerritories,TerritoryID,0.7982480119157269

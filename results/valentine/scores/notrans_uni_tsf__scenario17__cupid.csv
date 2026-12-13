@@ -1,0 +1,8 @@
+table_1,column_1,table_2,column_2,score
+Table_UniversalHierarchyLedger,HierarchyID,Order Details,OrderID,0.7682011773433334
+Table_UniversalHierarchyLedger,HierarchyID,Orders,OrderID,0.7615762869814334
+Table_UniversalHierarchyLedger,RelationshipContext,Suppliers,CompanyName,0.7410256410256411
+Table_UniversalHierarchyLedger,HierarchyID,Products,CategoryID,0.7181818181818181
+Table_UniversalHierarchyLedger,RelationshipContext,Customers,CompanyName,0.7066356410256411
+Table_UniversalHierarchyLedger,HierarchyID,Shippers,ShipperID,0.7007237492439857
+Table_UniversalHierarchyLedger,HierarchyID,Products,ProductID,0.7000000000000001

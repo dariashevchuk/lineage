@@ -1,0 +1,17 @@
+table_1,column_1,table_2,column_2,score
+Table_GlobalLocations,OriginalID,Customers,CustomerID,1.0
+Table_GlobalLocations,OriginalID,Orders,CustomerID,0.9902707864905606
+Table_GlobalLocations,PostalCode,Orders,ShipPostalCode,0.9815859330208367
+Table_GlobalLocations,City,Customers,City,0.980198168468617
+Table_GlobalLocations,PostalCode,Customers,PostalCode,0.9747327959516013
+Table_GlobalLocations,Country,Customers,Country,0.9737635733083851
+Table_GlobalLocations,Region,Customers,Region,0.9680753669416042
+Table_GlobalLocations,Country,Orders,ShipCountry,0.9674320077908933
+Table_GlobalLocations,City,Suppliers,City,0.9663065977837562
+Table_GlobalLocations,Country,Suppliers,Country,0.9647551596593973
+Table_GlobalLocations,City,Orders,ShipCity,0.9505660839927486
+Table_GlobalLocations,PostalCode,Suppliers,PostalCode,0.9476767311518242
+Table_GlobalLocations,Region,Orders,ShipRegion,0.9370297173316992
+Table_GlobalLocations,City,Employees,City,0.9312712117362907
+Table_GlobalLocations,Region,Suppliers,Region,0.9139238994085938
+Table_GlobalLocations,PostalCode,Employees,PostalCode,0.8660351826792962

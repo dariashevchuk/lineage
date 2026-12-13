@@ -1,0 +1,7 @@
+table_1,column_1,table_2,column_2,score
+Table_PostalCodeDensityIndex,ReferenceType,Suppliers,Address,0.811111111111111
+Table_PostalCodeDensityIndex,ReferenceType,Customers,Address,0.7767211111111111
+Table_PostalCodeDensityIndex,ReferenceType,Employees,Address,0.7541578321111111
+Table_PostalCodeDensityIndex,ReferenceType,Categories,Description,0.7507382051282053
+Table_PostalCodeDensityIndex,ReferenceType,Products,ProductName,0.7030959752321981
+Table_PostalCodeDensityIndex,ReferenceType,Suppliers,ContactTitle,0.7000000000000001

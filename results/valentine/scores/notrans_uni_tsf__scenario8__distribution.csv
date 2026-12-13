@@ -1,0 +1,4 @@
+table_1,column_1,table_2,column_2,score
+Table_PostalCodeDensityIndex,PostalCode,Orders,ShipPostalCode,0.9975009848443881
+Table_PostalCodeDensityIndex,PostalCode,Customers,PostalCode,0.9849568896236319
+Table_PostalCodeDensityIndex,PostalCode,Suppliers,PostalCode,0.9404923988381747

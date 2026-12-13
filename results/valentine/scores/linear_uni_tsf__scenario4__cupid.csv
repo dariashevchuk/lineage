@@ -1,0 +1,9 @@
+table_1,column_1,table_2,column_2,score
+Table_CarbonImpactLedger,ImpactID,Order Details,ProductID,0.7682011773433334
+Table_CarbonImpactLedger,ImpactID,Products,ProductID,0.7562101257882944
+Table_CarbonImpactLedger,ImpactID,Orders,OrderID,0.75
+Table_CarbonImpactLedger,ImpactSector,Suppliers,ContactTitle,0.7425641025641027
+Table_CarbonImpactLedger,ImpactID,EmployeeTerritories,TerritoryID,0.73
+Table_CarbonImpactLedger,ImpactSector,Suppliers,ContactName,0.7235164835164836
+Table_CarbonImpactLedger,ImpactID,Region,RegionID,0.719047619047619
+Table_CarbonImpactLedger,ImpactSector,Customers,ContactTitle,0.7081741025641027

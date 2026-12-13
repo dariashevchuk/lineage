@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Table_SecurityIntegrityLedger",
+    "kind": "table",
+    "scenario": "linear_uni_tsf/scenario14",
+    "columns": [
+      {
+        "name": "SecurityID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "AuditDomain",
+        "sql_type": "varchar",
+        "max_length": 25,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "SourcePKID",
+        "sql_type": "nvarchar",
+        "max_length": 15,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "EntityLabel",
+        "sql_type": "nvarchar",
+        "max_length": 40,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "IntegrityMetric",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 18,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

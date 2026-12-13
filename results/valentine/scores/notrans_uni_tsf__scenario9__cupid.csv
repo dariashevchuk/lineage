@@ -1,0 +1,26 @@
+table_1,column_1,table_2,column_2,score
+Table_GlobalRoleMatrix,JobTitle,Products,ProductName,0.8425641025641026
+Table_GlobalRoleMatrix,Domain,Suppliers,Region,0.8384615384615385
+Table_GlobalRoleMatrix,Domain,Customers,Region,0.8040715384615386
+Table_GlobalRoleMatrix,MatrixID,Products,ProductID,0.8
+Table_GlobalRoleMatrix,JobTitle,Suppliers,ContactTitle,0.7857142857142858
+Table_GlobalRoleMatrix,Domain,Employees,Region,0.7815082594615386
+Table_GlobalRoleMatrix,JobTitle,Employees,Title,0.766856244809524
+Table_GlobalRoleMatrix,Domain,Suppliers,Country,0.7666666666666667
+Table_GlobalRoleMatrix,JobTitle,Employees,LastName,0.7551346330879122
+Table_GlobalRoleMatrix,JobTitle,Suppliers,ContactName,0.7549450549450549
+Table_GlobalRoleMatrix,JobTitle,Customers,ContactTitle,0.7513242857142859
+Table_GlobalRoleMatrix,JobTitle,Suppliers,CompanyName,0.7355465587044535
+Table_GlobalRoleMatrix,MatrixID,Order Details,ProductID,0.73486784401
+Table_GlobalRoleMatrix,Domain,Customers,Country,0.7322766666666668
+Table_GlobalRoleMatrix,JobTitle,Categories,CategoryName,0.7303963247863249
+Table_GlobalRoleMatrix,MatrixID,EmployeeTerritories,TerritoryID,0.7262210230769232
+Table_GlobalRoleMatrix,MatrixID,Order Details,OrderID,0.7257769349190909
+Table_GlobalRoleMatrix,JobTitle,Customers,ContactName,0.720555054945055
+Table_GlobalRoleMatrix,JobTitle,Employees,TitleOfCourtesy,0.7192371971904763
+Table_GlobalRoleMatrix,MatrixID,Orders,OrderID,0.719152044557191
+Table_GlobalRoleMatrix,MatrixID,Products,CategoryID,0.7181818181818181
+Table_GlobalRoleMatrix,JobTitle,Employees,FirstName,0.7122774902307694
+Table_GlobalRoleMatrix,Domain,Employees,Country,0.7097133876666668
+Table_GlobalRoleMatrix,MatrixID,Region,RegionID,0.7042444876028042
+Table_GlobalRoleMatrix,JobTitle,Customers,CompanyName,0.7011565587044536

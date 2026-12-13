@@ -1,0 +1,183 @@
+table_1,column_1,table_2,column_2,score
+Table_Premium_Confections,ProductName,##TempLuxuryBuffer,ProductName,1.0000000596046448
+Table_Premium_Confections,SaturationIndex,##TempLuxuryBuffer,SaturationIndex,1.0
+Table_Premium_Confections,LuxuryTaxPenalty,##TempLuxuryBuffer,LuxuryTaxPenalty,0.9999999701976776
+vw_LuxuryTaxMetrics,CategoryID,Categories,CategoryID,0.9333333333333333
+vw_LuxuryTaxMetrics,CategoryID,Products,CategoryID,0.8869047619047619
+Final_LuxuryPricingRegistry,ItemName,Table_Premium_Confections,ProductName,0.7500000596046448
+Final_LuxuryPricingRegistry,ItemName,##TempLuxuryBuffer,ProductName,0.7500000596046448
+Final_LuxuryPricingRegistry,AssessedPenalty,Table_Premium_Confections,LuxuryTaxPenalty,0.6999999701976776
+Final_LuxuryPricingRegistry,AssessedPenalty,##TempLuxuryBuffer,LuxuryTaxPenalty,0.6999999701976776
+vw_LuxuryTaxMetrics,CategoryID,Employees,EmployeeID,0.65625
+vw_LuxuryTaxMetrics,UnitPrice,Products,UnitPrice,0.6499678180331275
+vw_LuxuryTaxMetrics,CategoryID,Orders,EmployeeID,0.6418757467144565
+Table_Premium_Confections,ProductName,vw_LuxuryTaxMetrics,ProductName,0.6250000149011612
+vw_LuxuryTaxMetrics,ProductName,##TempLuxuryBuffer,ProductName,0.6250000149011612
+Table_Premium_Confections,SaturationIndex,vw_LuxuryTaxMetrics,SaturationIndex,0.625
+vw_LuxuryTaxMetrics,SaturationIndex,##TempLuxuryBuffer,SaturationIndex,0.625
+Table_Premium_Confections,LuxuryTaxPenalty,vw_LuxuryTaxMetrics,LuxuryTaxPenalty,0.6249999925494194
+vw_LuxuryTaxMetrics,LuxuryTaxPenalty,##TempLuxuryBuffer,LuxuryTaxPenalty,0.6249999925494194
+vw_LuxuryTaxMetrics,CategoryID,Territories,RegionID,0.5916666666666667
+vw_LuxuryTaxMetrics,ProductName,Products,ProductName,0.5889655408405122
+vw_LuxuryTaxMetrics,ProductID,Products,ProductID,0.5833333333333334
+vw_LuxuryTaxMetrics,CategoryID,EmployeeTerritories,EmployeeID,0.5625
+vw_LuxuryTaxMetrics,UnitPrice,Order Details,UnitPrice,0.5619858644214619
+vw_LuxuryTaxMetrics,ProductID,Order Details,ProductID,0.5461767626613704
+Table_Premium_Confections,OriginalProductID,vw_LuxuryTaxMetrics,ProductID,0.525
+vw_LuxuryTaxMetrics,CategoryID,Region,RegionID,0.5227272727272727
+Table_Premium_Confections,ProductName,Products,ProductName,0.5167494805959555
+##TempLuxuryBuffer,ProductName,Products,ProductName,0.5167494805959555
+Final_LuxuryPricingRegistry,MarketResistance,Table_Premium_Confections,SaturationIndex,0.5
+Final_LuxuryPricingRegistry,MarketResistance,##TempLuxuryBuffer,SaturationIndex,0.5
+Final_LuxuryPricingRegistry,ReportID,Shippers,ShipperID,0.5
+##TempLuxuryBuffer,TempID,Shippers,ShipperID,0.5
+Final_LuxuryPricingRegistry,ReportID,Region,RegionID,0.45
+Table_Premium_Confections,LuxuryAuditID,Shippers,ShipperID,0.45
+vw_LuxuryTaxMetrics,CategoryID,Shippers,ShipperID,0.45
+##TempLuxuryBuffer,TempID,Region,RegionID,0.45
+vw_LuxuryTaxMetrics,CategoryID,Suppliers,SupplierID,0.4305555555555556
+Table_Premium_Confections,OriginalProductID,Products,ProductID,0.41282051282051285
+Table_Premium_Confections,OriginalProductID,Order Details,ProductID,0.40449550449550453
+Table_Premium_Confections,LuxuryAuditID,Region,RegionID,0.4
+##TempLuxuryBuffer,TempID,Territories,RegionID,0.39814814814814814
+Table_Premium_Confections,LuxuryAuditID,Territories,RegionID,0.3851851851851852
+Final_LuxuryPricingRegistry,ItemName,vw_LuxuryTaxMetrics,ProductName,0.3750000149011612
+Final_LuxuryPricingRegistry,ReportID,vw_LuxuryTaxMetrics,CategoryID,0.375
+Final_LuxuryPricingRegistry,ReportID,Categories,CategoryID,0.3611111111111111
+Final_LuxuryPricingRegistry,ReportID,Territories,RegionID,0.3611111111111111
+##TempLuxuryBuffer,TempID,Categories,CategoryID,0.3611111111111111
+Final_LuxuryPricingRegistry,ReportID,Employees,EmployeeID,0.35
+##TempLuxuryBuffer,TempID,Employees,EmployeeID,0.35
+Final_LuxuryPricingRegistry,ReportID,Products,CategoryID,0.33974358974358976
+##TempLuxuryBuffer,TempID,Products,CategoryID,0.3333333333333333
+##TempLuxuryBuffer,TempID,EmployeeTerritories,EmployeeID,0.33
+Final_LuxuryPricingRegistry,ReportID,Orders,EmployeeID,0.3270156438026474
+Table_Premium_Confections,LuxuryAuditID,vw_LuxuryTaxMetrics,CategoryID,0.325
+Final_LuxuryPricingRegistry,AssessedPenalty,vw_LuxuryTaxMetrics,LuxuryTaxPenalty,0.3249999925494194
+##TempLuxuryBuffer,ProductName,Order Details,ProductID,0.3125
+Table_Premium_Confections,LuxuryAuditID,Categories,CategoryID,0.3111111111111111
+##TempLuxuryBuffer,TempID,Orders,EmployeeID,0.3083634175691937
+Final_LuxuryPricingRegistry,ReportID,Employees,ReportsTo,0.3076923076923077
+Table_Premium_Confections,LuxuryAuditID,Employees,EmployeeID,0.30000000000000004
+Final_LuxuryPricingRegistry,ReportID,EmployeeTerritories,EmployeeID,0.3
+Final_LuxuryPricingRegistry,ReportID,Suppliers,SupplierID,0.2833333333333333
+Table_Premium_Confections,LuxuryAuditID,Products,CategoryID,0.2833333333333333
+##TempLuxuryBuffer,TempID,Suppliers,SupplierID,0.2833333333333333
+Table_Premium_Confections,LuxuryAuditID,Orders,EmployeeID,0.2746089049338147
+Final_LuxuryPricingRegistry,ItemName,Products,ProductName,0.2667494805959555
+Final_LuxuryPricingRegistry,ReportID,Order Details,ProductID,0.252997002997003
+vw_LuxuryTaxMetrics,ProductName,Suppliers,CompanyName,0.2523063350882795
+vw_LuxuryTaxMetrics,ProductName,Customers,ContactName,0.25141284660417207
+Final_LuxuryPricingRegistry,ReportID,##TempLuxuryBuffer,TempID,0.25
+Final_LuxuryPricingRegistry,ItemName,Categories,CategoryName,0.25
+Final_LuxuryPricingRegistry,ReportID,Customers,CustomerID,0.25
+Final_LuxuryPricingRegistry,ItemName,Customers,CompanyName,0.25
+Final_LuxuryPricingRegistry,ItemName,Customers,ContactName,0.25
+Final_LuxuryPricingRegistry,ItemName,Employees,LastName,0.25
+Final_LuxuryPricingRegistry,ItemName,Employees,FirstName,0.25
+Final_LuxuryPricingRegistry,ReportID,Order Details,OrderID,0.25
+Final_LuxuryPricingRegistry,ItemName,Orders,ShipName,0.25
+Final_LuxuryPricingRegistry,ItemName,Shippers,CompanyName,0.25
+Final_LuxuryPricingRegistry,ItemName,Suppliers,CompanyName,0.25
+Final_LuxuryPricingRegistry,ItemName,Suppliers,ContactName,0.25
+Table_Premium_Confections,ProductName,Categories,CategoryName,0.25
+Table_Premium_Confections,ProductName,Customers,CompanyName,0.25
+Table_Premium_Confections,ProductName,Customers,ContactName,0.25
+Table_Premium_Confections,SaturationIndex,Customers,CustomerID,0.25
+Table_Premium_Confections,SaturationIndex,EmployeeTerritories,EmployeeID,0.25
+Table_Premium_Confections,SaturationIndex,EmployeeTerritories,TerritoryID,0.25
+Table_Premium_Confections,ProductName,Employees,LastName,0.25
+Table_Premium_Confections,ProductName,Employees,FirstName,0.25
+Table_Premium_Confections,SaturationIndex,Order Details,OrderID,0.25
+Table_Premium_Confections,ProductName,Orders,ShipName,0.25
+Table_Premium_Confections,SaturationIndex,Orders,OrderID,0.25
+Table_Premium_Confections,SaturationIndex,Orders,CustomerID,0.25
+Table_Premium_Confections,SaturationIndex,Orders,EmployeeID,0.25
+Table_Premium_Confections,SaturationIndex,Products,SupplierID,0.25
+Table_Premium_Confections,SaturationIndex,Products,CategoryID,0.25
+Table_Premium_Confections,ProductName,Shippers,CompanyName,0.25
+Table_Premium_Confections,ProductName,Suppliers,CompanyName,0.25
+Table_Premium_Confections,ProductName,Suppliers,ContactName,0.25
+Table_Premium_Confections,SaturationIndex,Suppliers,SupplierID,0.25
+Table_Premium_Confections,SaturationIndex,Territories,TerritoryID,0.25
+vw_LuxuryTaxMetrics,CategoryID,##TempLuxuryBuffer,TempID,0.25
+vw_LuxuryTaxMetrics,ProductID,Customers,CustomerID,0.25
+vw_LuxuryTaxMetrics,ProductName,Customers,CompanyName,0.25
+vw_LuxuryTaxMetrics,CategoryID,Customers,CustomerID,0.25
+vw_LuxuryTaxMetrics,SaturationIndex,Customers,CustomerID,0.25
+vw_LuxuryTaxMetrics,SaturationIndex,EmployeeTerritories,TerritoryID,0.25
+vw_LuxuryTaxMetrics,ProductName,Employees,LastName,0.25
+vw_LuxuryTaxMetrics,ProductName,Employees,FirstName,0.25
+vw_LuxuryTaxMetrics,CategoryID,Order Details,OrderID,0.25
+vw_LuxuryTaxMetrics,SaturationIndex,Order Details,OrderID,0.25
+vw_LuxuryTaxMetrics,ProductID,Orders,OrderID,0.25
+vw_LuxuryTaxMetrics,ProductID,Orders,CustomerID,0.25
+vw_LuxuryTaxMetrics,ProductName,Orders,ShipName,0.25
+vw_LuxuryTaxMetrics,SaturationIndex,Orders,OrderID,0.25
+vw_LuxuryTaxMetrics,SaturationIndex,Orders,CustomerID,0.25
+vw_LuxuryTaxMetrics,ProductName,Shippers,CompanyName,0.25
+vw_LuxuryTaxMetrics,ProductName,Suppliers,ContactName,0.25
+vw_LuxuryTaxMetrics,ProductID,Territories,TerritoryID,0.25
+vw_LuxuryTaxMetrics,SaturationIndex,Territories,TerritoryID,0.25
+##TempLuxuryBuffer,ProductName,Categories,CategoryName,0.25
+##TempLuxuryBuffer,TempID,Customers,CustomerID,0.25
+##TempLuxuryBuffer,ProductName,Customers,CompanyName,0.25
+##TempLuxuryBuffer,ProductName,Customers,ContactName,0.25
+##TempLuxuryBuffer,SaturationIndex,Customers,CustomerID,0.25
+##TempLuxuryBuffer,SaturationIndex,EmployeeTerritories,TerritoryID,0.25
+##TempLuxuryBuffer,ProductName,Employees,LastName,0.25
+##TempLuxuryBuffer,ProductName,Employees,FirstName,0.25
+##TempLuxuryBuffer,TempID,Order Details,OrderID,0.25
+##TempLuxuryBuffer,SaturationIndex,Order Details,OrderID,0.25
+##TempLuxuryBuffer,ProductName,Orders,ShipName,0.25
+##TempLuxuryBuffer,SaturationIndex,Orders,OrderID,0.25
+##TempLuxuryBuffer,SaturationIndex,Orders,CustomerID,0.25
+##TempLuxuryBuffer,SaturationIndex,Products,SupplierID,0.25
+##TempLuxuryBuffer,ProductName,Shippers,CompanyName,0.25
+##TempLuxuryBuffer,ProductName,Suppliers,CompanyName,0.25
+##TempLuxuryBuffer,ProductName,Suppliers,ContactName,0.25
+##TempLuxuryBuffer,SaturationIndex,Suppliers,SupplierID,0.25
+##TempLuxuryBuffer,SaturationIndex,Territories,TerritoryID,0.25
+Table_Premium_Confections,LuxuryAuditID,Suppliers,SupplierID,0.23333333333333334
+Table_Premium_Confections,OriginalProductID,Suppliers,SupplierID,0.23333333333333334
+Table_Premium_Confections,LuxuryAuditID,EmployeeTerritories,EmployeeID,0.23
+Final_LuxuryPricingRegistry,AuditStatus,Table_Premium_Confections,LuxuryAuditID,0.2
+vw_LuxuryTaxMetrics,UnitPrice,Employees,ReportsTo,0.14830719629923503
+vw_LuxuryTaxMetrics,LuxuryTaxPenalty,Products,ReorderLevel,0.10015146434307098
+vw_LuxuryTaxMetrics,LuxuryTaxPenalty,Employees,HireDate,0.07851874083280563
+vw_LuxuryTaxMetrics,LuxuryTaxPenalty,Orders,OrderDate,0.0717295480885386
+vw_LuxuryTaxMetrics,LuxuryTaxPenalty,Orders,ShippedDate,0.07137586059523564
+vw_LuxuryTaxMetrics,LuxuryTaxPenalty,Orders,RequiredDate,0.07117147200708605
+Final_LuxuryPricingRegistry,AuditStatus,Customers,PostalCode,0.058823529411764705
+Final_LuxuryPricingRegistry,AuditStatus,Employees,PostalCode,0.058823529411764705
+Final_LuxuryPricingRegistry,AuditStatus,Suppliers,PostalCode,0.058823529411764705
+Final_LuxuryPricingRegistry,AssessedPenalty,Customers,Address,0.05856824641066473
+Final_LuxuryPricingRegistry,AssessedPenalty,Products,ReorderLevel,0.05635724503260393
+Table_Premium_Confections,LuxuryTaxPenalty,Products,ReorderLevel,0.05635724503260393
+##TempLuxuryBuffer,LuxuryTaxPenalty,Products,ReorderLevel,0.05635724503260393
+Final_LuxuryPricingRegistry,AssessedPenalty,Employees,Address,0.05555555555555555
+Final_LuxuryPricingRegistry,AssessedPenalty,Suppliers,Address,0.05555555555555555
+Final_LuxuryPricingRegistry,MarketResistance,Customers,Address,0.05518200824749006
+Final_LuxuryPricingRegistry,MarketResistance,Employees,Address,0.05263157894736842
+Final_LuxuryPricingRegistry,AuditStatus,Products,UnitsInStock,0.05263157894736842
+Final_LuxuryPricingRegistry,AuditStatus,Products,UnitsOnOrder,0.05263157894736842
+Final_LuxuryPricingRegistry,MarketResistance,Suppliers,Address,0.05263157894736842
+Final_LuxuryPricingRegistry,AuditStatus,Orders,ShipPostalCode,0.047619047619047616
+Final_LuxuryPricingRegistry,AssessedPenalty,Orders,ShipAddress,0.046288382875333794
+Final_LuxuryPricingRegistry,MarketResistance,Orders,ShipAddress,0.04432533487887296
+Table_Premium_Confections,LuxuryTaxPenalty,Employees,BirthDate,0.03190124332904816
+##TempLuxuryBuffer,LuxuryTaxPenalty,Employees,BirthDate,0.03190124332904816
+vw_LuxuryTaxMetrics,LuxuryTaxPenalty,Customers,Phone,0.028077664423962027
+vw_LuxuryTaxMetrics,LuxuryTaxPenalty,Customers,Fax,0.026954115221374912
+vw_LuxuryTaxMetrics,LuxuryTaxPenalty,Customers,Address,0.02415052664523222
+Table_Premium_Confections,LuxuryTaxPenalty,Orders,OrderDate,0.01701331195991966
+##TempLuxuryBuffer,LuxuryTaxPenalty,Orders,OrderDate,0.01701331195991966
+Table_Premium_Confections,LuxuryTaxPenalty,Orders,RequiredDate,0.015071656299412036
+##TempLuxuryBuffer,LuxuryTaxPenalty,Orders,RequiredDate,0.015071656299412036
+Final_LuxuryPricingRegistry,AssessedPenalty,Order Details,Discount,0.014361316209787374
+Table_Premium_Confections,LuxuryTaxPenalty,Order Details,Discount,0.014361316209787374
+##TempLuxuryBuffer,LuxuryTaxPenalty,Order Details,Discount,0.014361316209787374
+Final_LuxuryPricingRegistry,AssessedPenalty,Order Details,Quantity,0.013850033134370894
+##TempLuxuryBuffer,LuxuryTaxPenalty,Order Details,Quantity,0.013850033134370894
+Final_LuxuryPricingRegistry,AssessedPenalty,Order Details,UnitPrice,0.013270368109216224
+Table_Premium_Confections,LuxuryTaxPenalty,Order Details,UnitPrice,0.013270368109216224

@@ -1,0 +1,37 @@
+table_1,column_1,table_2,column_2,score
+vw_ReorderLogistics,SupplierID,Suppliers,SupplierID,0.8369565217391304
+vw_ReorderLogistics,SupplierID,Products,SupplierID,0.824468085106383
+vw_ReorderLogistics,ProductName,Products,ProductName,0.6971100340498255
+vw_ReorderLogistics,ProductID,Products,ProductID,0.6808510638297872
+vw_ReorderLogistics,UnitsOnOrder,Products,UnitsOnOrder,0.6808510638297872
+vw_ReorderLogistics,ProductID,Order Details,ProductID,0.6140609636184857
+vw_ReorderLogistics,SupplierID,Orders,EmployeeID,0.6047815820543093
+vw_ReorderLogistics,SupplierID,Territories,RegionID,0.5785714285714285
+vw_ReorderLogistics,SupplierID,EmployeeTerritories,EmployeeID,0.5606060606060606
+vw_ReorderLogistics,SupplierID,Categories,CategoryID,0.53
+vw_ReorderLogistics,SupplierID,Employees,EmployeeID,0.5192307692307692
+vw_ReorderLogistics,SupplierID,Region,RegionID,0.41666666666666663
+vw_ReorderLogistics,SupplierID,Shippers,ShipperID,0.3749999970197678
+vw_ReorderLogistics,ProductID,Shippers,ShipperID,0.3499999940395355
+vw_ReorderLogistics,ProductID,Orders,ShipVia,0.3441558440854727
+vw_ReorderLogistics,RestockDays,Products,UnitsInStock,0.28023516237402013
+vw_ReorderLogistics,ProductName,Customers,ContactName,0.2568722714980443
+vw_ReorderLogistics,ProductName,Suppliers,ContactName,0.2532744368781214
+vw_ReorderLogistics,UnitsOnOrder,Orders,OrderDate,0.25295556495153076
+vw_ReorderLogistics,ProductName,Customers,CompanyName,0.2525463309828882
+vw_ReorderLogistics,ProductName,Orders,ShipName,0.25167192372690267
+vw_ReorderLogistics,ProductName,Categories,CategoryName,0.25
+vw_ReorderLogistics,ProductID,Customers,CustomerID,0.25
+vw_ReorderLogistics,SupplierID,Customers,CustomerID,0.25
+vw_ReorderLogistics,ProductName,Employees,LastName,0.25
+vw_ReorderLogistics,ProductName,Employees,FirstName,0.25
+vw_ReorderLogistics,ProductName,Shippers,CompanyName,0.25
+vw_ReorderLogistics,ProductName,Suppliers,CompanyName,0.25
+vw_ReorderLogistics,UnitsOnOrder,Order Details,UnitPrice,0.24607732363975623
+vw_ReorderLogistics,UnitsOnOrder,Order Details,Quantity,0.22517207472959685
+vw_ReorderLogistics,RestockDays,Order Details,UnitPrice,0.22442320736460278
+vw_ReorderLogistics,ExpeditedCost,Order Details,Discount,0.1533143206214717
+vw_ReorderLogistics,RestockDays,Customers,Address,0.1066790861742837
+vw_ReorderLogistics,ExpeditedCost,Suppliers,PostalCode,0.07309007508258251
+vw_ReorderLogistics,ExpeditedCost,Customers,PostalCode,0.05263157894736842
+vw_ReorderLogistics,ExpeditedCost,Orders,ShipPostalCode,0.043478260869565216

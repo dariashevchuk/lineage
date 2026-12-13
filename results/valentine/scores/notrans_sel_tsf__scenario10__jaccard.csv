@@ -1,0 +1,44 @@
+table_1,column_1,table_2,column_2,score
+vw_OutOfStockProducts,CategoryID,Region,RegionID,0.4
+vw_OutOfStockProducts,CategoryID,Territories,RegionID,0.4
+vw_OutOfStockProducts,CategoryID,Categories,CategoryID,0.375
+vw_OutOfStockProducts,CategoryID,Products,CategoryID,0.375
+vw_OutOfStockProducts,CategoryID,EmployeeTerritories,EmployeeID,0.3333333333333333
+vw_OutOfStockProducts,CategoryID,Employees,EmployeeID,0.3333333333333333
+vw_OutOfStockProducts,CategoryID,Orders,EmployeeID,0.3333333333333333
+vw_OutOfStockProducts,CategoryID,Orders,ShipVia,0.2
+vw_OutOfStockProducts,CategoryID,Shippers,ShipperID,0.2
+vw_OutOfStockProducts,SupplierID,Categories,CategoryID,0.18181818181818182
+vw_OutOfStockProducts,SupplierID,Products,CategoryID,0.18181818181818182
+vw_OutOfStockProducts,SupplierID,Products,SupplierID,0.1724137931034483
+vw_OutOfStockProducts,SupplierID,Suppliers,SupplierID,0.1724137931034483
+vw_OutOfStockProducts,SupplierID,EmployeeTerritories,EmployeeID,0.16666666666666666
+vw_OutOfStockProducts,SupplierID,Employees,EmployeeID,0.16666666666666666
+vw_OutOfStockProducts,SupplierID,Orders,EmployeeID,0.16666666666666666
+vw_OutOfStockProducts,SupplierID,Orders,ShipVia,0.14285714285714285
+vw_OutOfStockProducts,SupplierID,Shippers,ShipperID,0.14285714285714285
+vw_OutOfStockProducts,SupplierID,Region,RegionID,0.125
+vw_OutOfStockProducts,SupplierID,Territories,RegionID,0.125
+vw_OutOfStockProducts,SupplierID,Order Details,Quantity,0.10869565217391304
+vw_OutOfStockProducts,CategoryID,Products,SupplierID,0.10344827586206896
+vw_OutOfStockProducts,CategoryID,Suppliers,SupplierID,0.10344827586206896
+vw_OutOfStockProducts,ProductID,Products,UnitsInStock,0.09803921568627451
+vw_OutOfStockProducts,ProductID,Products,SupplierID,0.0967741935483871
+vw_OutOfStockProducts,ProductID,Suppliers,SupplierID,0.0967741935483871
+vw_OutOfStockProducts,ProductID,Products,ReorderLevel,0.09090909090909091
+vw_OutOfStockProducts,ProductID,Categories,CategoryID,0.08333333333333333
+vw_OutOfStockProducts,ProductID,Products,CategoryID,0.08333333333333333
+vw_OutOfStockProducts,ProductID,EmployeeTerritories,EmployeeID,0.07692307692307693
+vw_OutOfStockProducts,ProductID,Employees,EmployeeID,0.07692307692307693
+vw_OutOfStockProducts,ProductID,Orders,EmployeeID,0.07692307692307693
+vw_OutOfStockProducts,CategoryID,Order Details,Quantity,0.06521739130434782
+vw_OutOfStockProducts,ProductID,Order Details,ProductID,0.06493506493506493
+vw_OutOfStockProducts,SupplierID,Order Details,ProductID,0.06493506493506493
+vw_OutOfStockProducts,ProductID,Products,ProductID,0.06493506493506493
+vw_OutOfStockProducts,ProductName,Products,ProductName,0.06493506493506493
+vw_OutOfStockProducts,SupplierID,Products,ProductID,0.06493506493506493
+vw_OutOfStockProducts,CategoryID,Order Details,ProductID,0.03896103896103896
+vw_OutOfStockProducts,CategoryID,Products,ProductID,0.03896103896103896
+vw_OutOfStockProducts,CategoryID,Products,UnitsInStock,0.038461538461538464
+vw_OutOfStockProducts,SupplierID,Products,UnitsInStock,0.037037037037037035
+vw_OutOfStockProducts,ProductID,Order Details,Quantity,0.02

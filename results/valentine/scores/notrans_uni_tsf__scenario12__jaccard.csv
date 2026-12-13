@@ -1,0 +1,29 @@
+table_1,column_1,table_2,column_2,score
+Table_UniversalEventLedger,OriginalRecordID,Orders,OrderID,1.0
+Table_UniversalEventLedger,EventDate,Orders,OrderDate,1.0
+Table_UniversalEventLedger,EventDate,Orders,RequiredDate,1.0
+Table_UniversalEventLedger,EventDate,Orders,ShippedDate,0.9979166666666667
+Table_UniversalEventLedger,OriginalRecordID,Order Details,OrderID,0.45542168674698796
+Table_UniversalEventLedger,EventID,Order Details,ProductID,0.077
+Table_UniversalEventLedger,EventID,Products,ProductID,0.077
+Table_UniversalEventLedger,EventID,Products,UnitsInStock,0.04995004995004995
+Table_UniversalEventLedger,EventID,Order Details,Quantity,0.046
+Table_UniversalEventLedger,EventID,Products,SupplierID,0.029
+Table_UniversalEventLedger,EventID,Suppliers,SupplierID,0.029
+Table_UniversalEventLedger,EventDate,Employees,HireDate,0.02702702702702703
+Table_UniversalEventLedger,EventID,EmployeeTerritories,EmployeeID,0.009
+Table_UniversalEventLedger,EventID,Employees,EmployeeID,0.009
+Table_UniversalEventLedger,EventID,Orders,EmployeeID,0.009
+Table_UniversalEventLedger,EventID,Products,UnitsOnOrder,0.008991008991008992
+Table_UniversalEventLedger,EventID,Categories,CategoryID,0.008
+Table_UniversalEventLedger,EventID,Products,CategoryID,0.008
+Table_UniversalEventLedger,OriginalRecordID,Orders,Freight,0.0074211502782931356
+Table_UniversalEventLedger,EventID,Products,ReorderLevel,0.005994005994005994
+Table_UniversalEventLedger,EventDate,Employees,BirthDate,0.004106776180698152
+Table_UniversalEventLedger,EventID,Region,RegionID,0.004
+Table_UniversalEventLedger,EventID,Territories,RegionID,0.004
+Table_UniversalEventLedger,EventID,Orders,ShipVia,0.003
+Table_UniversalEventLedger,EventID,Shippers,ShipperID,0.003
+Table_UniversalEventLedger,EventID,Employees,Extension,0.002982107355864811
+Table_UniversalEventLedger,EventID,Suppliers,PostalCode,0.0019474196689386564
+Table_UniversalEventLedger,OriginalRecordID,Suppliers,PostalCode,0.0011655011655011655

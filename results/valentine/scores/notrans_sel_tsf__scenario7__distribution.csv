@@ -1,0 +1,61 @@
+table_1,column_1,table_2,column_2,score
+Final_CanadianSupplierRegistry,VendorName,##TempSupplierBuffer,CompanyName,1.0
+Table_Canadian_Suppliers,CompanyName,##TempSupplierBuffer,CompanyName,1.0
+Final_CanadianSupplierRegistry,VendorName,Table_Canadian_Suppliers,CompanyName,1.0
+Final_CanadianSupplierRegistry,PointOfContact,##TempSupplierBuffer,ContactName,1.0
+Table_Canadian_Suppliers,ContactName,##TempSupplierBuffer,ContactName,1.0
+Final_CanadianSupplierRegistry,PointOfContact,Table_Canadian_Suppliers,ContactName,1.0
+Table_Canadian_Suppliers,LocalSupplierID,Shippers,ShipperID,1.0
+Table_Canadian_Suppliers,LocalSupplierID,Territories,RegionID,1.0
+##TempSupplierBuffer,TempID,Categories,CategoryID,1.0
+##TempSupplierBuffer,TempID,EmployeeTerritories,EmployeeID,1.0
+##TempSupplierBuffer,TempID,Employees,EmployeeID,1.0
+##TempSupplierBuffer,TempID,Orders,EmployeeID,1.0
+##TempSupplierBuffer,TempID,Products,CategoryID,1.0
+Final_CanadianSupplierRegistry,ReportID,Orders,EmployeeID,1.0
+Final_CanadianSupplierRegistry,ReportID,Products,CategoryID,1.0
+Table_Canadian_Suppliers,OriginalSupplierID,vw_NASuppliers,SupplierID,1.0
+vw_NASuppliers,ContactName,##TempSupplierBuffer,ContactName,0.982725527831094
+Final_CanadianSupplierRegistry,PointOfContact,vw_NASuppliers,ContactName,0.982725527831094
+Table_Canadian_Suppliers,ContactName,vw_NASuppliers,ContactName,0.982725527831094
+vw_NASuppliers,SupplierID,Suppliers,SupplierID,0.918833000051636
+vw_NASuppliers,SupplierID,Products,UnitPrice,0.9040972732352813
+vw_NASuppliers,SupplierID,Order Details,UnitPrice,0.9014839501839383
+vw_NASuppliers,SupplierID,Order Details,Quantity,0.9006350315458208
+vw_NASuppliers,CompanyName,##TempSupplierBuffer,CompanyName,0.8998242530755711
+Final_CanadianSupplierRegistry,VendorName,vw_NASuppliers,CompanyName,0.8998242530755711
+Table_Canadian_Suppliers,CompanyName,vw_NASuppliers,CompanyName,0.8998242530755711
+vw_NASuppliers,ContactName,Suppliers,ContactName,0.8980205462291305
+vw_NASuppliers,CompanyName,Suppliers,CompanyName,0.897495826377142
+vw_NASuppliers,SupplierID,Products,SupplierID,0.8911192114685839
+vw_NASuppliers,SupplierID,Products,ReorderLevel,0.8887667468227647
+Table_Canadian_Suppliers,LocalSupplierID,Region,RegionID,0.8566648075852976
+Table_Canadian_Suppliers,CompanyName,Suppliers,CompanyName,0.8480832938947306
+Table_Canadian_Suppliers,ContactName,Suppliers,ContactName,0.8460812086875432
+vw_NASuppliers,SupplierID,Products,UnitsOnOrder,0.8437091858945424
+Table_Canadian_Suppliers,OriginalSupplierID,Order Details,Quantity,0.8385923955685476
+Final_CanadianSupplierRegistry,ReportID,EmployeeTerritories,EmployeeID,0.8350877192979937
+Table_Canadian_Suppliers,LocalSupplierID,Orders,ShipVia,0.8313301282051699
+vw_NASuppliers,SupplierID,Products,UnitsInStock,0.8241339559604164
+Table_Canadian_Suppliers,OriginalSupplierID,Products,UnitsInStock,0.8218857777514977
+Final_CanadianSupplierRegistry,ReportID,Employees,EmployeeID,0.8205128205128205
+vw_NASuppliers,SupplierID,Orders,Freight,0.8001089736798169
+Table_Canadian_Suppliers,OriginalSupplierID,Orders,Freight,0.799700475381909
+Final_CanadianSupplierRegistry,ReportID,Categories,CategoryID,0.7966214714379161
+Table_Canadian_Suppliers,OriginalSupplierID,Products,ProductID,0.7957464212679269
+Table_Canadian_Suppliers,OriginalSupplierID,Products,UnitPrice,0.795446872136069
+Table_Canadian_Suppliers,OriginalSupplierID,Order Details,UnitPrice,0.7870913200892472
+Table_Canadian_Suppliers,OriginalSupplierID,Order Details,ProductID,0.7861488067383007
+Table_Canadian_Suppliers,OriginalSupplierID,Products,UnitsOnOrder,0.7704233750745801
+vw_NASuppliers,SupplierID,Products,ProductID,0.7678585523722108
+vw_NASuppliers,SupplierID,Order Details,ProductID,0.7435382981232492
+##TempSupplierBuffer,ContactName,Suppliers,ContactName,0.7420289855072464
+Final_CanadianSupplierRegistry,PointOfContact,Suppliers,ContactName,0.7420289855072464
+Table_Canadian_Suppliers,OriginalSupplierID,Suppliers,SupplierID,0.718236472945818
+##TempSupplierBuffer,CompanyName,Suppliers,CompanyName,0.713588850174216
+Final_CanadianSupplierRegistry,VendorName,Suppliers,CompanyName,0.713588850174216
+Table_Canadian_Suppliers,OriginalSupplierID,Products,ReorderLevel,0.6853146853148674
+Table_Canadian_Suppliers,OriginalSupplierID,Products,SupplierID,0.6780850031715674
+Final_CanadianSupplierRegistry,ReportID,Employees,ReportsTo,0.6215139442232462
+##TempSupplierBuffer,TempID,Employees,ReportsTo,0.0
+Final_CanadianSupplierRegistry,ReportID,##TempSupplierBuffer,TempID,0.0

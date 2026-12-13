@@ -1,0 +1,61 @@
+table_1,column_1,table_2,column_2,score
+Table_GlobalLocations,Country,Customers,Country,0.84
+Table_GlobalLocations,Country,Orders,ShipCountry,0.84
+Table_GlobalLocations,OriginalID,Customers,CustomerID,0.7583333333333333
+Table_GlobalLocations,Region,Customers,Region,0.75
+Table_GlobalLocations,OriginalID,Orders,CustomerID,0.7416666666666667
+Table_GlobalLocations,City,Customers,City,0.7263157894736842
+Table_GlobalLocations,Region,Orders,ShipRegion,0.72
+Table_GlobalLocations,City,Orders,ShipCity,0.71875
+Table_GlobalLocations,PostalCode,Customers,PostalCode,0.6991869918699187
+Table_GlobalLocations,Country,Suppliers,Country,0.64
+Table_GlobalLocations,PostalCode,Orders,ShipPostalCode,0.6299212598425197
+Table_GlobalLocations,LocationID,Order Details,ProductID,0.5968992248062015
+Table_GlobalLocations,LocationID,Products,ProductID,0.5968992248062015
+Table_GlobalLocations,LocationID,Products,UnitsInStock,0.38461538461538464
+Table_GlobalLocations,LocationID,Order Details,Quantity,0.35658914728682173
+Table_GlobalLocations,Region,Suppliers,Region,0.3333333333333333
+Table_GlobalLocations,City,Suppliers,City,0.30526315789473685
+Table_GlobalLocations,OriginalID,Products,SupplierID,0.24166666666666667
+Table_GlobalLocations,OriginalID,Suppliers,SupplierID,0.24166666666666667
+Table_GlobalLocations,PostalCode,Suppliers,PostalCode,0.23577235772357724
+Table_GlobalLocations,LocationID,Products,SupplierID,0.2248062015503876
+Table_GlobalLocations,LocationID,Suppliers,SupplierID,0.2248062015503876
+Table_GlobalLocations,OriginalID,Order Details,ProductID,0.17261904761904762
+Table_GlobalLocations,OriginalID,Products,ProductID,0.17261904761904762
+Table_GlobalLocations,OriginalID,Order Details,Quantity,0.1527777777777778
+Table_GlobalLocations,OriginalID,Products,UnitsInStock,0.13245033112582782
+Table_GlobalLocations,Country,Employees,Country,0.08
+Table_GlobalLocations,OriginalID,EmployeeTerritories,EmployeeID,0.075
+Table_GlobalLocations,OriginalID,Employees,EmployeeID,0.075
+Table_GlobalLocations,OriginalID,Orders,EmployeeID,0.075
+Table_GlobalLocations,PostalCode,Employees,PostalCode,0.07317073170731707
+Table_GlobalLocations,LocationID,EmployeeTerritories,EmployeeID,0.06976744186046512
+Table_GlobalLocations,LocationID,Employees,EmployeeID,0.06976744186046512
+Table_GlobalLocations,LocationID,Orders,EmployeeID,0.06976744186046512
+Table_GlobalLocations,LocationID,Products,UnitsOnOrder,0.06923076923076923
+Table_GlobalLocations,OriginalID,Categories,CategoryID,0.06666666666666667
+Table_GlobalLocations,OriginalID,Products,CategoryID,0.06666666666666667
+Table_GlobalLocations,LocationID,Categories,CategoryID,0.06201550387596899
+Table_GlobalLocations,LocationID,Products,CategoryID,0.06201550387596899
+Table_GlobalLocations,City,Employees,City,0.05263157894736842
+Table_GlobalLocations,LocationID,Products,ReorderLevel,0.046153846153846156
+Table_GlobalLocations,Region,Employees,Region,0.041666666666666664
+Table_GlobalLocations,OriginalID,Products,ReorderLevel,0.040983606557377046
+Table_GlobalLocations,OriginalID,Region,RegionID,0.03333333333333333
+Table_GlobalLocations,OriginalID,Territories,RegionID,0.03333333333333333
+Table_GlobalLocations,LocationID,Region,RegionID,0.031007751937984496
+Table_GlobalLocations,LocationID,Territories,RegionID,0.031007751937984496
+Table_GlobalLocations,OriginalID,Orders,ShipVia,0.025
+Table_GlobalLocations,OriginalID,Shippers,ShipperID,0.025
+Table_GlobalLocations,LocationID,Orders,ShipVia,0.023255813953488372
+Table_GlobalLocations,LocationID,Shippers,ShipperID,0.023255813953488372
+Table_GlobalLocations,Country,Suppliers,City,0.018867924528301886
+Table_GlobalLocations,OriginalID,Products,UnitsOnOrder,0.015625
+Table_GlobalLocations,City,Suppliers,Country,0.00909090909090909
+Table_GlobalLocations,PostalCode,Products,UnitsOnOrder,0.007575757575757576
+Table_GlobalLocations,LocationID,Suppliers,PostalCode,0.006369426751592357
+Table_GlobalLocations,PostalCode,Order Details,Quantity,0.005952380952380952
+Table_GlobalLocations,PostalCode,EmployeeTerritories,TerritoryID,0.005847953216374269
+Table_GlobalLocations,PostalCode,Territories,TerritoryID,0.005714285714285714
+Table_GlobalLocations,PostalCode,Orders,OrderID,0.0010504201680672268

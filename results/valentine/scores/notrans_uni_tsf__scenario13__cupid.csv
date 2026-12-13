@@ -1,0 +1,6 @@
+table_1,column_1,table_2,column_2,score
+Table_FaxBroadcastList,FaxNumber,Suppliers,Fax,0.7814814814814813
+Table_FaxBroadcastList,FaxNumber,Products,ProductName,0.7624089635854342
+Table_FaxBroadcastList,FaxNumber,Customers,Fax,0.7470914814814814
+Table_FaxBroadcastList,FaxNumber,Suppliers,CompanyName,0.7336507936507937
+Table_FaxBroadcastList,FaxNumber,Suppliers,ContactName,0.7095238095238096

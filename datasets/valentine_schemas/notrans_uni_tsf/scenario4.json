@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Table_EnterpriseTextCorpus",
+    "kind": "table",
+    "scenario": "notrans_uni_tsf/scenario4",
+    "columns": [
+      {
+        "name": "CorpusID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "SourceDomain",
+        "sql_type": "varchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "OriginalRecordID",
+        "sql_type": "nvarchar",
+        "max_length": 10,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "TextContent",
+        "sql_type": "nvarchar",
+        "max_length": -1,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

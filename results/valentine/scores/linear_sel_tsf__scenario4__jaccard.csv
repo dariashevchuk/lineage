@@ -1,0 +1,59 @@
+table_1,column_1,table_2,column_2,score
+vw_ReorderLogistics,UnitsOnOrder,Products,UnitsOnOrder,0.9
+vw_ReorderLogistics,RestockDays,EmployeeTerritories,EmployeeID,0.5
+vw_ReorderLogistics,RestockDays,Employees,EmployeeID,0.5
+vw_ReorderLogistics,RestockDays,Orders,EmployeeID,0.5
+vw_ReorderLogistics,SupplierID,Products,SupplierID,0.4827586206896552
+vw_ReorderLogistics,SupplierID,Suppliers,SupplierID,0.4827586206896552
+vw_ReorderLogistics,RestockDays,Categories,CategoryID,0.4166666666666667
+vw_ReorderLogistics,RestockDays,Products,CategoryID,0.4166666666666667
+vw_ReorderLogistics,SupplierID,Categories,CategoryID,0.375
+vw_ReorderLogistics,SupplierID,Products,CategoryID,0.375
+vw_ReorderLogistics,SupplierID,EmployeeTerritories,EmployeeID,0.35294117647058826
+vw_ReorderLogistics,SupplierID,Employees,EmployeeID,0.35294117647058826
+vw_ReorderLogistics,SupplierID,Orders,EmployeeID,0.35294117647058826
+vw_ReorderLogistics,RestockDays,Products,SupplierID,0.3103448275862069
+vw_ReorderLogistics,RestockDays,Suppliers,SupplierID,0.3103448275862069
+vw_ReorderLogistics,UnitsOnOrder,Products,ReorderLevel,0.23076923076923078
+vw_ReorderLogistics,ProductID,Order Details,ProductID,0.22077922077922077
+vw_ReorderLogistics,ProductID,Products,ProductID,0.22077922077922077
+vw_ReorderLogistics,ProductName,Products,ProductName,0.22077922077922077
+vw_ReorderLogistics,SupplierID,Order Details,Quantity,0.2
+vw_ReorderLogistics,SupplierID,Region,RegionID,0.2
+vw_ReorderLogistics,SupplierID,Territories,RegionID,0.2
+vw_ReorderLogistics,UnitsOnOrder,Order Details,Quantity,0.1956521739130435
+vw_ReorderLogistics,RestockDays,Order Details,Quantity,0.1956521739130435
+vw_ReorderLogistics,ProductID,Order Details,Quantity,0.18867924528301888
+vw_ReorderLogistics,SupplierID,Order Details,ProductID,0.18181818181818182
+vw_ReorderLogistics,SupplierID,Products,ProductID,0.18181818181818182
+vw_ReorderLogistics,RestockDays,Products,ReorderLevel,0.14285714285714285
+vw_ReorderLogistics,SupplierID,Products,UnitsInStock,0.14035087719298245
+vw_ReorderLogistics,SupplierID,Orders,ShipVia,0.13333333333333333
+vw_ReorderLogistics,SupplierID,Shippers,ShipperID,0.13333333333333333
+vw_ReorderLogistics,RestockDays,Products,UnitsInStock,0.1320754716981132
+vw_ReorderLogistics,RestockDays,Order Details,ProductID,0.11688311688311688
+vw_ReorderLogistics,RestockDays,Products,ProductID,0.11688311688311688
+vw_ReorderLogistics,ProductID,Orders,ShipVia,0.1111111111111111
+vw_ReorderLogistics,ProductID,Shippers,ShipperID,0.1111111111111111
+vw_ReorderLogistics,SupplierID,Products,ReorderLevel,0.10526315789473684
+vw_ReorderLogistics,ProductID,Region,RegionID,0.10526315789473684
+vw_ReorderLogistics,ProductID,Territories,RegionID,0.10526315789473684
+vw_ReorderLogistics,ProductID,Products,UnitsInStock,0.0967741935483871
+vw_ReorderLogistics,ProductID,Products,SupplierID,0.09523809523809523
+vw_ReorderLogistics,ProductID,Suppliers,SupplierID,0.09523809523809523
+vw_ReorderLogistics,UnitsOnOrder,Order Details,ProductID,0.08860759493670886
+vw_ReorderLogistics,UnitsOnOrder,Products,ProductID,0.08860759493670886
+vw_ReorderLogistics,ProductID,Categories,CategoryID,0.08695652173913043
+vw_ReorderLogistics,ProductID,Products,CategoryID,0.08695652173913043
+vw_ReorderLogistics,ProductID,EmployeeTerritories,EmployeeID,0.08333333333333333
+vw_ReorderLogistics,ProductID,Employees,EmployeeID,0.08333333333333333
+vw_ReorderLogistics,ProductID,Orders,EmployeeID,0.08333333333333333
+vw_ReorderLogistics,RestockDays,Region,RegionID,0.08333333333333333
+vw_ReorderLogistics,RestockDays,Territories,RegionID,0.08333333333333333
+vw_ReorderLogistics,UnitsOnOrder,Products,SupplierID,0.05555555555555555
+vw_ReorderLogistics,RestockDays,Products,UnitsOnOrder,0.05555555555555555
+vw_ReorderLogistics,UnitsOnOrder,Suppliers,SupplierID,0.05555555555555555
+vw_ReorderLogistics,UnitsOnOrder,Products,UnitsInStock,0.05263157894736842
+vw_ReorderLogistics,SupplierID,Products,UnitsOnOrder,0.043478260869565216
+vw_ReorderLogistics,ProductID,Products,UnitsOnOrder,0.038461538461538464
+vw_ReorderLogistics,UnitsOnOrder,Suppliers,PostalCode,0.02702702702702703

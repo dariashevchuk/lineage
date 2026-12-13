@@ -1,0 +1,70 @@
+table_1,column_1,table_2,column_2,score
+Final_SustainabilityReport,TotalEmissionsKg,##TempEcoBuffer,CarbonFootprintKg,1.0
+Table_EcoShipping,CarbonFootprintKg,##TempEcoBuffer,CarbonFootprintKg,1.0
+Final_SustainabilityReport,TotalEmissionsKg,Table_EcoShipping,CarbonFootprintKg,1.0
+Final_SustainabilityReport,AppliedTax,##TempEcoBuffer,OffsetTax,1.0
+Table_EcoShipping,OffsetTax,##TempEcoBuffer,OffsetTax,1.0
+Final_SustainabilityReport,AppliedTax,Table_EcoShipping,OffsetTax,1.0
+vw_CarbonEmissions,ShipCountry,Orders,ShipCountry,1.0
+vw_CarbonEmissions,OrderID,Orders,OrderID,1.0
+Final_SustainabilityReport,CustomerID,##TempEcoBuffer,CustomerID,1.0
+Table_EcoShipping,CustomerID,##TempEcoBuffer,CustomerID,1.0
+Final_SustainabilityReport,CustomerID,Table_EcoShipping,CustomerID,1.0
+vw_CarbonEmissions,CustomerID,Orders,CustomerID,1.0
+vw_CarbonEmissions,Freight,Orders,Freight,1.0
+Table_EcoShipping,EcoShippingID,Products,ProductID,1.0
+Table_EcoShipping,EcoShippingID,Suppliers,SupplierID,1.0
+vw_CarbonEmissions,OrderID,Order Details,OrderID,0.9966113595706294
+vw_CarbonEmissions,CustomerID,Customers,CustomerID,0.9893835700061604
+vw_CarbonEmissions,ShipCountry,Customers,Country,0.9859883076739162
+Table_EcoShipping,OriginalOrderID,Orders,OrderID,0.9754906279639003
+Table_EcoShipping,OriginalOrderID,vw_CarbonEmissions,OrderID,0.9739538496634355
+Table_EcoShipping,OriginalOrderID,Order Details,OrderID,0.9691593824279865
+vw_CarbonEmissions,ShipCountry,Suppliers,Country,0.9637372228396962
+Table_EcoShipping,EcoShippingID,Order Details,ProductID,0.9632089332414346
+vw_CarbonEmissions,Freight,Products,UnitsInStock,0.9595525909741764
+##TempEcoBuffer,CustomerID,Customers,CustomerID,0.9578913267559193
+##TempEcoBuffer,CustomerID,Orders,CustomerID,0.9575923730967841
+vw_CarbonEmissions,CustomerID,##TempEcoBuffer,CustomerID,0.9575923730967841
+Final_SustainabilityReport,CustomerID,Orders,CustomerID,0.9575923730967841
+Final_SustainabilityReport,CustomerID,vw_CarbonEmissions,CustomerID,0.9575923730967841
+Table_EcoShipping,CustomerID,vw_CarbonEmissions,CustomerID,0.9575923730967841
+Table_EcoShipping,CustomerID,Orders,CustomerID,0.9570937120935424
+Table_EcoShipping,EcoShippingID,Products,SupplierID,0.9534516822386826
+vw_CarbonEmissions,OffsetTax,##TempEcoBuffer,OffsetTax,0.9531723432507992
+Final_SustainabilityReport,AppliedTax,vw_CarbonEmissions,OffsetTax,0.9531723432507992
+Table_EcoShipping,OffsetTax,vw_CarbonEmissions,OffsetTax,0.9531723432507992
+Table_EcoShipping,Freight,Orders,Freight,0.9531263264092124
+Final_SustainabilityReport,CustomerID,Customers,CustomerID,0.9530196518263595
+Table_EcoShipping,CustomerID,Customers,CustomerID,0.9530196518263595
+Table_EcoShipping,Freight,vw_CarbonEmissions,Freight,0.9529621477073545
+vw_CarbonEmissions,CarbonFootprintKg,##TempEcoBuffer,CarbonFootprintKg,0.9525390997370276
+Final_SustainabilityReport,TotalEmissionsKg,vw_CarbonEmissions,CarbonFootprintKg,0.9525390997370276
+Table_EcoShipping,CarbonFootprintKg,vw_CarbonEmissions,CarbonFootprintKg,0.9525390997370276
+Table_EcoShipping,Freight,Products,SupplierID,0.9516727067053661
+vw_CarbonEmissions,Freight,Products,SupplierID,0.9427973902414504
+Table_EcoShipping,Freight,Products,ProductID,0.941847467323683
+Table_EcoShipping,Freight,Products,ReorderLevel,0.9382298189202389
+Table_EcoShipping,Freight,Products,UnitsInStock,0.9380824686945095
+vw_CarbonEmissions,Freight,Products,ReorderLevel,0.9328887514464342
+Table_EcoShipping,Freight,Suppliers,SupplierID,0.9285134458280389
+Table_EcoShipping,Freight,Order Details,ProductID,0.9156859007287476
+vw_CarbonEmissions,Freight,Suppliers,SupplierID,0.9129469458050868
+Table_EcoShipping,EcoShippingID,Orders,Freight,0.8959974481871106
+vw_CarbonEmissions,Freight,Order Details,Quantity,0.8888727118582656
+Table_EcoShipping,EcoShippingID,Products,ReorderLevel,0.8865131578943884
+vw_CarbonEmissions,Freight,Products,ProductID,0.8858870335816286
+vw_CarbonEmissions,Freight,Order Details,ProductID,0.8581060373890111
+Table_EcoShipping,Freight,Order Details,Quantity,0.8470556505749415
+Table_EcoShipping,EcoShippingID,Products,UnitsInStock,0.8423403559462426
+Table_EcoShipping,EcoShippingID,vw_CarbonEmissions,Freight,0.8383604563876317
+vw_CarbonEmissions,Freight,Products,UnitPrice,0.8371804852662645
+vw_CarbonEmissions,Freight,Order Details,UnitPrice,0.8184902067001442
+vw_CarbonEmissions,Freight,Products,UnitsOnOrder,0.789716470225955
+Table_EcoShipping,Freight,Products,UnitPrice,0.787871028398125
+Table_EcoShipping,EcoShippingID,Order Details,Quantity,0.7836143270510103
+Table_EcoShipping,Freight,Products,UnitsOnOrder,0.7611785658658595
+Table_EcoShipping,Freight,Order Details,UnitPrice,0.7608988956619717
+Table_EcoShipping,EcoShippingID,Products,UnitPrice,0.7589298040553901
+Table_EcoShipping,EcoShippingID,Order Details,UnitPrice,0.7427043978915537
+Table_EcoShipping,EcoShippingID,Products,UnitsOnOrder,0.6953952566906525

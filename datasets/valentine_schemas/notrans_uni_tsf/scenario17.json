@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Table_UniversalHierarchyLedger",
+    "kind": "table",
+    "scenario": "notrans_uni_tsf/scenario17",
+    "columns": [
+      {
+        "name": "HierarchyID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "RelationshipContext",
+        "sql_type": "varchar",
+        "max_length": 30,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "ChildEntityID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "ParentEntityID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

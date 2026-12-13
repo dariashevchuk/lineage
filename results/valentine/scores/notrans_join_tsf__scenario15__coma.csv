@@ -1,0 +1,32 @@
+table_1,column_1,table_2,column_2,score
+Table_CustomerSupportLedger,EmployeeID,EmployeeTerritories,EmployeeID,1.0
+Table_CustomerSupportLedger,EmployeeID,Employees,EmployeeID,1.0
+Table_CustomerSupportLedger,EmployeeID,Orders,EmployeeID,1.0
+Table_CustomerSupportLedger,EmployeeLastName,Employees,LastName,0.9
+Table_CustomerSupportLedger,OrderDate,Orders,OrderDate,0.8839703263907597
+Table_CustomerSupportLedger,ContactName,Customers,ContactName,0.7895086883867859
+Table_CustomerSupportLedger,CustomerID,Customers,CustomerID,0.7883597883597884
+Table_CustomerSupportLedger,EmployeeID,Products,CategoryID,0.7242857142857143
+Table_CustomerSupportLedger,EmployeeID,Categories,CategoryID,0.7075471675620888
+Table_CustomerSupportLedger,SupportAuditID,Order Details,ProductID,0.6904371584699454
+Table_CustomerSupportLedger,EmployeeID,Suppliers,SupplierID,0.671259842519685
+Table_CustomerSupportLedger,SupportAuditID,Products,ProductID,0.64
+Table_CustomerSupportLedger,CustomerID,Orders,CustomerID,0.6185344827586207
+Table_CustomerSupportLedger,EmployeeID,Territories,RegionID,0.6175496309798285
+Table_CustomerSupportLedger,OrderID,Orders,OrderID,0.6056034482758621
+Table_CustomerSupportLedger,OrderID,Order Details,OrderID,0.5614754098360656
+Table_CustomerSupportLedger,EmployeeID,Region,RegionID,0.5539215288910211
+Table_CustomerSupportLedger,ContactName,Suppliers,ContactName,0.5305820762172458
+Table_CustomerSupportLedger,EmployeeID,Shippers,ShipperID,0.4727722571627928
+Table_CustomerSupportLedger,OrderDate,Employees,BirthDate,0.3754508227945488
+Table_CustomerSupportLedger,OrderDate,Employees,HireDate,0.3708447986674086
+Table_CustomerSupportLedger,OrderDate,Products,ReorderLevel,0.30733306131443056
+Table_CustomerSupportLedger,ContactName,Categories,CategoryName,0.25
+Table_CustomerSupportLedger,OrderID,EmployeeTerritories,TerritoryID,0.25
+Table_CustomerSupportLedger,CustomerID,EmployeeTerritories,TerritoryID,0.25
+Table_CustomerSupportLedger,ContactName,Employees,FirstName,0.25
+Table_CustomerSupportLedger,ContactName,Orders,ShipName,0.25
+Table_CustomerSupportLedger,ContactName,Products,ProductName,0.25
+Table_CustomerSupportLedger,ContactName,Shippers,CompanyName,0.25
+Table_CustomerSupportLedger,OrderID,Territories,TerritoryID,0.25
+Table_CustomerSupportLedger,CustomerID,Territories,TerritoryID,0.25

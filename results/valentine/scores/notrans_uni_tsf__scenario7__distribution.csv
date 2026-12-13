@@ -1,0 +1,18 @@
+table_1,column_1,table_2,column_2,score
+Table_GlobalSearchIndex,SearchID,Products,ProductID,1.0
+Table_GlobalSearchIndex,SearchableName,Products,ProductName,0.9888523701415768
+Table_GlobalSearchIndex,SearchID,Order Details,ProductID,0.9632089332414346
+Table_GlobalSearchIndex,OriginalEntityID,Products,ProductID,0.9452719426005188
+Table_GlobalSearchIndex,OriginalEntityID,Products,UnitsInStock,0.9373532165837657
+Table_GlobalSearchIndex,OriginalEntityID,Orders,Freight,0.9177448252921033
+Table_GlobalSearchIndex,SearchID,Orders,Freight,0.9140106933801263
+Table_GlobalSearchIndex,OriginalEntityID,Order Details,ProductID,0.9128540520250842
+Table_GlobalSearchIndex,SearchID,Products,UnitsInStock,0.8948134262511453
+Table_GlobalSearchIndex,SearchableName,Shippers,CompanyName,0.8809176225237911
+Table_GlobalSearchIndex,OriginalEntityID,Order Details,Quantity,0.8750020420056092
+Table_GlobalSearchIndex,SearchableName,Categories,CategoryName,0.8617615506973367
+Table_GlobalSearchIndex,OriginalEntityID,Products,UnitPrice,0.8527415097503993
+Table_GlobalSearchIndex,OriginalEntityID,Order Details,UnitPrice,0.8387094346423554
+Table_GlobalSearchIndex,SearchID,Order Details,Quantity,0.8113056078686008
+Table_GlobalSearchIndex,SearchID,Products,UnitPrice,0.8031402785346891
+Table_GlobalSearchIndex,SearchID,Order Details,UnitPrice,0.781746172449389

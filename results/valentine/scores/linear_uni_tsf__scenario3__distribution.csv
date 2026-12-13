@@ -1,0 +1,6 @@
+table_1,column_1,table_2,column_2,score
+Table_AssetInsuranceRegistry,AssetDescriptor,Orders,ShipName,0.9882559803751207
+Table_AssetInsuranceRegistry,SourcePKID,Orders,OrderID,0.9842962145408709
+Table_AssetInsuranceRegistry,AssetDescriptor,Customers,CompanyName,0.9802592730540793
+Table_AssetInsuranceRegistry,SourcePKID,Order Details,OrderID,0.9773812045762861
+Table_AssetInsuranceRegistry,AssetDescriptor,Products,ProductName,0.958859140161146

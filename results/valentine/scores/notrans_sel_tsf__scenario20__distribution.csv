@@ -1,0 +1,69 @@
+table_1,column_1,table_2,column_2,score
+Final_FrenchHistoricalArchive,CustomerID,##TempArchiveBuffer,CustomerID,1.0
+Table_France_1997_Archive,CustomerID,##TempArchiveBuffer,CustomerID,1.0
+Final_FrenchHistoricalArchive,CustomerID,Table_France_1997_Archive,CustomerID,1.0
+Final_FrenchHistoricalArchive,TransactionDate,##TempArchiveBuffer,OrderDate,1.0
+Table_France_1997_Archive,OrderDate,##TempArchiveBuffer,OrderDate,1.0
+Final_FrenchHistoricalArchive,TransactionDate,Table_France_1997_Archive,OrderDate,1.0
+##TempArchiveBuffer,TempID,Products,ProductID,1.0
+Table_France_1997_Archive,ArchiveID,Suppliers,SupplierID,1.0
+vw_HistoricalOrders_1997,CustomerID,Orders,CustomerID,0.9932164409620379
+vw_HistoricalOrders_1997,EmployeeID,Orders,EmployeeID,0.9921275193771288
+vw_HistoricalOrders_1997,CustomerID,Customers,CustomerID,0.9894189676716414
+vw_HistoricalOrders_1997,ShipCountry,Orders,ShipCountry,0.9893395249111044
+vw_HistoricalOrders_1997,ShipCountry,Customers,Country,0.9789876674049661
+##TempArchiveBuffer,TempID,Orders,Freight,0.9726552070087439
+##TempArchiveBuffer,TempID,Order Details,ProductID,0.9714638746856301
+vw_HistoricalOrders_1997,EmployeeID,Products,CategoryID,0.9709532677834926
+##TempArchiveBuffer,OrderDate,Orders,RequiredDate,0.9686284401843884
+Final_FrenchHistoricalArchive,TransactionDate,Orders,RequiredDate,0.9686284401843884
+##TempArchiveBuffer,OrderDate,Orders,ShippedDate,0.9685638076627457
+Final_FrenchHistoricalArchive,TransactionDate,Orders,ShippedDate,0.9685638076627457
+##TempArchiveBuffer,TempID,Products,UnitsInStock,0.9648560187791465
+vw_HistoricalOrders_1997,EmployeeID,Employees,EmployeeID,0.9635420698196193
+##TempArchiveBuffer,OrderDate,Orders,OrderDate,0.9635385706861577
+vw_HistoricalOrders_1997,OrderDate,##TempArchiveBuffer,OrderDate,0.9635385706861577
+Final_FrenchHistoricalArchive,TransactionDate,Orders,OrderDate,0.9635385706861577
+Final_FrenchHistoricalArchive,TransactionDate,vw_HistoricalOrders_1997,OrderDate,0.9635385706861577
+Table_France_1997_Archive,OrderDate,vw_HistoricalOrders_1997,OrderDate,0.9635385706861577
+Table_France_1997_Archive,OriginalOrderID,vw_HistoricalOrders_1997,OrderID,0.9629997750168673
+Table_France_1997_Archive,ArchiveID,Order Details,Quantity,0.9560770954128129
+vw_HistoricalOrders_1997,ShipCountry,Suppliers,Country,0.955134991516372
+Table_France_1997_Archive,ArchiveID,Products,SupplierID,0.9534516822386826
+Table_France_1997_Archive,ArchiveID,Order Details,UnitPrice,0.9508366184091726
+vw_HistoricalOrders_1997,EmployeeID,Categories,CategoryID,0.9491105250846942
+Table_France_1997_Archive,ArchiveID,Products,UnitPrice,0.9469497461939418
+##TempArchiveBuffer,TempID,Products,UnitsOnOrder,0.8944282124105981
+Table_France_1997_Archive,ArchiveID,Products,ReorderLevel,0.8893288784392382
+vw_HistoricalOrders_1997,EmployeeID,EmployeeTerritories,EmployeeID,0.8858037454955593
+Table_France_1997_Archive,OrderDate,Orders,ShippedDate,0.883607235202415
+Table_France_1997_Archive,OrderDate,Orders,OrderDate,0.8825682307153324
+Table_France_1997_Archive,OriginalOrderID,Orders,OrderID,0.882257525810004
+vw_HistoricalOrders_1997,OrderDate,Orders,ShippedDate,0.8819411738246545
+vw_HistoricalOrders_1997,OrderDate,Orders,OrderDate,0.880709678453257
+vw_HistoricalOrders_1997,OrderID,Orders,OrderID,0.8803119286455899
+Table_France_1997_Archive,ArchiveID,Products,UnitsInStock,0.869714171516354
+vw_HistoricalOrders_1997,OrderDate,Orders,RequiredDate,0.8682814847562683
+Table_France_1997_Archive,OrderDate,Orders,RequiredDate,0.8665165685254245
+Final_FrenchHistoricalArchive,CustomerID,Customers,CustomerID,0.8649747600177197
+Table_France_1997_Archive,CustomerID,Customers,CustomerID,0.8649747600177197
+Table_France_1997_Archive,CustomerID,Orders,CustomerID,0.8639806319119735
+Table_France_1997_Archive,OriginalOrderID,Order Details,OrderID,0.8581634830866374
+Table_France_1997_Archive,ArchiveID,Orders,Freight,0.8356026512615745
+##TempArchiveBuffer,CustomerID,Customers,CustomerID,0.8348814584807568
+##TempArchiveBuffer,TempID,Order Details,Quantity,0.834381927913615
+Table_France_1997_Archive,ArchiveID,Products,UnitsOnOrder,0.8312931006035471
+vw_HistoricalOrders_1997,OrderID,Order Details,OrderID,0.8300188653135295
+vw_HistoricalOrders_1997,CustomerID,##TempArchiveBuffer,CustomerID,0.8289499996971995
+Final_FrenchHistoricalArchive,CustomerID,vw_HistoricalOrders_1997,CustomerID,0.8289499996971995
+Table_France_1997_Archive,CustomerID,vw_HistoricalOrders_1997,CustomerID,0.8289499996971995
+##TempArchiveBuffer,CustomerID,Orders,CustomerID,0.828661499949952
+Final_FrenchHistoricalArchive,CustomerID,Orders,CustomerID,0.828661499949952
+Table_France_1997_Archive,ArchiveID,Products,ProductID,0.8036501823821989
+##TempArchiveBuffer,TempID,Order Details,UnitPrice,0.7994806005965174
+##TempArchiveBuffer,TempID,Products,UnitPrice,0.7962168061115542
+Table_France_1997_Archive,ArchiveID,Order Details,ProductID,0.7763419506659033
+##TempArchiveBuffer,TempID,Products,ReorderLevel,0.0
+##TempArchiveBuffer,TempID,Products,SupplierID,0.0
+##TempArchiveBuffer,TempID,Suppliers,SupplierID,0.0
+Table_France_1997_Archive,ArchiveID,##TempArchiveBuffer,TempID,0.0

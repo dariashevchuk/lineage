@@ -1,0 +1,13 @@
+table_1,column_1,table_2,column_2,score
+Table_LogisticsMarketLedger,SourceDomain,Suppliers,Region,0.7862470862470862
+Table_LogisticsMarketLedger,SourceDomain,Suppliers,HomePage,0.7669751301330249
+Table_LogisticsMarketLedger,LedgerID,Order Details,ProductID,0.7642796087158824
+Table_LogisticsMarketLedger,LedgerID,Products,ProductID,0.7522885571608434
+Table_LogisticsMarketLedger,SourceDomain,Customers,Region,0.7518570862470862
+Table_LogisticsMarketLedger,SourceDomain,Region,RegionDescription,0.748018648018648
+Table_LogisticsMarketLedger,LedgerID,EmployeeTerritories,TerritoryID,0.7357142857142858
+Table_LogisticsMarketLedger,SourceDomain,Employees,Region,0.7292938072470863
+Table_LogisticsMarketLedger,SourceDomain,Orders,ShipRegion,0.7257964257964259
+Table_LogisticsMarketLedger,SourceDomain,Suppliers,Country,0.7222222222222222
+Table_LogisticsMarketLedger,LedgerID,Region,RegionID,0.719047619047619
+Table_LogisticsMarketLedger,SourceDomain,Employees,HomePhone,0.7087060616593408

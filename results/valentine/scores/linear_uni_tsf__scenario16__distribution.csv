@@ -1,0 +1,19 @@
+table_1,column_1,table_2,column_2,score
+Table_AssetLifecycleLedger,LifecycleID,Categories,CategoryID,1.0
+Table_AssetLifecycleLedger,LifecycleID,Employees,EmployeeID,1.0
+Table_AssetLifecycleLedger,ReferenceName,Suppliers,CompanyName,0.9429097605893186
+Table_AssetLifecycleLedger,LifecycleID,EmployeeTerritories,EmployeeID,0.9412035487113748
+Table_AssetLifecycleLedger,LifecycleID,Products,CategoryID,0.9409214092142512
+Table_AssetLifecycleLedger,LifecycleID,Orders,EmployeeID,0.9388067545641244
+Table_AssetLifecycleLedger,SourcePKID,Products,ReorderLevel,0.8842951478611611
+Table_AssetLifecycleLedger,SourcePKID,Products,UnitsOnOrder,0.8755760368662787
+Table_AssetLifecycleLedger,SourcePKID,Products,SupplierID,0.8660344088072616
+Table_AssetLifecycleLedger,ReferenceName,Employees,LastName,0.8502158751245433
+Table_AssetLifecycleLedger,SourcePKID,Suppliers,SupplierID,0.8456420178376591
+Table_AssetLifecycleLedger,SourcePKID,Order Details,Quantity,0.8165242568668563
+Table_AssetLifecycleLedger,SourcePKID,Order Details,UnitPrice,0.8041659103853951
+Table_AssetLifecycleLedger,SourcePKID,Products,UnitPrice,0.784045258979444
+Table_AssetLifecycleLedger,SourcePKID,Products,UnitsInStock,0.7654700072953864
+Table_AssetLifecycleLedger,SourcePKID,Orders,Freight,0.7587504099539031
+Table_AssetLifecycleLedger,SourcePKID,Products,ProductID,0.7223154486996421
+Table_AssetLifecycleLedger,SourcePKID,Order Details,ProductID,0.7005253940455342

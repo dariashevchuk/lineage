@@ -1,0 +1,8 @@
+table_1,column_1,table_2,column_2,score
+Table_GlobalInventoryValue,LedgerID,Order Details,ProductID,0.7642796087158824
+Table_GlobalInventoryValue,LedgerID,Products,ProductID,0.7522885571608434
+Table_GlobalInventoryValue,LedgerID,EmployeeTerritories,TerritoryID,0.7357142857142858
+Table_GlobalInventoryValue,LedgerID,Region,RegionID,0.719047619047619
+Table_GlobalInventoryValue,SourceSystem,Employees,HomePhone,0.7122774902307694
+Table_GlobalInventoryValue,SourceSystem,Orders,ShipRegion,0.7121212121212122
+Table_GlobalInventoryValue,SourceSystem,Region,RegionDescription,0.7121212121212122

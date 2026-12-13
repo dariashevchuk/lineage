@@ -1,0 +1,146 @@
+table_1,column_1,table_2,column_2,score
+Final_PayrollPayouts,EmployeeID,Table_USCommissions,EmployeeID,1.0
+Final_PayrollPayouts,EmployeeID,##TempCommissionBuffer,EmployeeID,1.0
+Table_USCommissions,EmployeeID,##TempCommissionBuffer,EmployeeID,1.0
+Table_USCommissions,BaseCommission,##TempCommissionBuffer,BaseCommission,1.0
+Table_USCommissions,DeliveryBonus,##TempCommissionBuffer,DeliveryBonus,1.0
+vw_AgentCommissions,EmployeeID,EmployeeTerritories,EmployeeID,1.0
+vw_AgentCommissions,EmployeeID,Employees,EmployeeID,1.0
+vw_AgentCommissions,OrderID,Orders,OrderID,1.0
+vw_AgentCommissions,EmployeeID,Orders,EmployeeID,1.0
+vw_AgentCommissions,CustomerID,Orders,CustomerID,1.0
+vw_AgentCommissions,Freight,Orders,Freight,1.0
+vw_AgentCommissions,CustomerID,Customers,CustomerID,0.998914223669924
+Final_PayrollPayouts,EmployeeID,Employees,EmployeeID,0.9967479674796749
+Table_USCommissions,EmployeeID,Employees,EmployeeID,0.9967479674796749
+##TempCommissionBuffer,EmployeeID,Employees,EmployeeID,0.9967479674796749
+Table_USCommissions,DeliveryBonus,vw_AgentCommissions,DeliveryBonus,0.9950407660439153
+vw_AgentCommissions,DeliveryBonus,##TempCommissionBuffer,DeliveryBonus,0.9950407660439153
+Table_USCommissions,BaseCommission,vw_AgentCommissions,BaseCommission,0.9888600213946075
+vw_AgentCommissions,BaseCommission,##TempCommissionBuffer,BaseCommission,0.9888600213946075
+Final_PayrollPayouts,EmployeeID,EmployeeTerritories,EmployeeID,0.9778625954198473
+Table_USCommissions,EmployeeID,EmployeeTerritories,EmployeeID,0.9778625954198473
+##TempCommissionBuffer,EmployeeID,EmployeeTerritories,EmployeeID,0.9778625954198473
+Final_PayrollPayouts,EmployeeID,vw_AgentCommissions,EmployeeID,0.9220055710306407
+Final_PayrollPayouts,EmployeeID,Orders,EmployeeID,0.9220055710306407
+Table_USCommissions,EmployeeID,vw_AgentCommissions,EmployeeID,0.9220055710306407
+Table_USCommissions,EmployeeID,Orders,EmployeeID,0.9220055710306407
+vw_AgentCommissions,EmployeeID,##TempCommissionBuffer,EmployeeID,0.9220055710306407
+##TempCommissionBuffer,EmployeeID,Orders,EmployeeID,0.9220055710306407
+vw_AgentCommissions,OrderID,Order Details,OrderID,0.8765027322404372
+Table_USCommissions,OriginalOrderID,vw_AgentCommissions,OrderID,0.8220055710306406
+Table_USCommissions,OriginalOrderID,Orders,OrderID,0.8220055710306406
+Final_PayrollPayouts,BonusApplied,Table_USCommissions,DeliveryBonus,0.75
+Final_PayrollPayouts,BonusApplied,##TempCommissionBuffer,DeliveryBonus,0.75
+Final_PayrollPayouts,EmployeeID,Categories,CategoryID,0.747557003257329
+Table_USCommissions,EmployeeID,Categories,CategoryID,0.747557003257329
+##TempCommissionBuffer,EmployeeID,Categories,CategoryID,0.747557003257329
+Final_PayrollPayouts,BonusApplied,vw_AgentCommissions,DeliveryBonus,0.7450407660439153
+vw_AgentCommissions,EmployeeID,Suppliers,SupplierID,0.7383585564610011
+Final_PayrollPayouts,EmployeeID,Products,CategoryID,0.7368228404099562
+Table_USCommissions,EmployeeID,Products,CategoryID,0.7368228404099562
+##TempCommissionBuffer,EmployeeID,Products,CategoryID,0.7368228404099562
+Final_PayrollPayouts,EmployeeID,Suppliers,SupplierID,0.7311023622047244
+Table_USCommissions,EmployeeID,Suppliers,SupplierID,0.7311023622047244
+##TempCommissionBuffer,EmployeeID,Suppliers,SupplierID,0.7311023622047244
+vw_AgentCommissions,EmployeeID,Products,CategoryID,0.7262954796030872
+vw_AgentCommissions,EmployeeID,Categories,CategoryID,0.7243436754176611
+vw_AgentCommissions,EmployeeID,Products,SupplierID,0.7235391400220508
+Table_USCommissions,OriginalOrderID,Order Details,OrderID,0.7184931506849315
+vw_AgentCommissions,EmployeeID,Products,ProductID,0.7125137816979052
+Final_PayrollPayouts,EmployeeID,Products,SupplierID,0.7060761346998536
+Table_USCommissions,EmployeeID,Products,SupplierID,0.7060761346998536
+##TempCommissionBuffer,EmployeeID,Products,SupplierID,0.7060761346998536
+Final_PayrollPayouts,EmployeeID,Products,ProductID,0.6972913616398243
+Table_USCommissions,EmployeeID,Products,ProductID,0.6972913616398243
+##TempCommissionBuffer,EmployeeID,Products,ProductID,0.6972913616398243
+Final_PayrollPayouts,EmployeeID,Territories,RegionID,0.671092564491654
+Table_USCommissions,EmployeeID,Territories,RegionID,0.671092564491654
+##TempCommissionBuffer,EmployeeID,Territories,RegionID,0.671092564491654
+Final_PayrollPayouts,EmployeeID,Region,RegionID,0.6647540983606557
+Table_USCommissions,EmployeeID,Region,RegionID,0.6647540983606557
+##TempCommissionBuffer,EmployeeID,Region,RegionID,0.6647540983606557
+Table_USCommissions,CommissionID,Order Details,ProductID,0.5853051058530511
+vw_AgentCommissions,EmployeeID,Territories,RegionID,0.5642695356738392
+vw_AgentCommissions,EmployeeID,Region,RegionID,0.5533573141486811
+Final_PayrollPayouts,EmployeeID,Shippers,ShipperID,0.5365353037766831
+Table_USCommissions,EmployeeID,Shippers,ShipperID,0.5365353037766831
+##TempCommissionBuffer,EmployeeID,Shippers,ShipperID,0.5365353037766831
+Final_PayrollPayouts,TotalPayout,Table_USCommissions,BaseCommission,0.5
+Final_PayrollPayouts,TotalPayout,##TempCommissionBuffer,BaseCommission,0.5
+vw_AgentCommissions,EmployeeID,Order Details,ProductID,0.49508196721311476
+Final_PayrollPayouts,TotalPayout,vw_AgentCommissions,BaseCommission,0.48886002139460744
+vw_AgentCommissions,EmployeeID,Shippers,ShipperID,0.459483793517407
+Final_PayrollPayouts,EmployeeID,Order Details,ProductID,0.45423412204234126
+##TempCommissionBuffer,EmployeeID,Order Details,ProductID,0.45423412204234126
+Final_PayrollPayouts,TotalPayout,Order Details,ProductID,0.39494162211530975
+##TempCommissionBuffer,BaseCommission,Order Details,ProductID,0.39494162211530975
+Final_PayrollPayouts,BonusApplied,Order Details,ProductID,0.3882469281758348
+##TempCommissionBuffer,DeliveryBonus,Order Details,ProductID,0.3882469281758348
+Final_PayrollPayouts,BonusApplied,Orders,Freight,0.347067171484647
+Table_USCommissions,DeliveryBonus,Orders,Freight,0.347067171484647
+##TempCommissionBuffer,DeliveryBonus,Orders,Freight,0.347067171484647
+vw_AgentCommissions,BaseCommission,Order Details,Quantity,0.346466147834486
+Final_PayrollPayouts,BonusApplied,Order Details,UnitPrice,0.3461399387155345
+Table_USCommissions,DeliveryBonus,Order Details,UnitPrice,0.3461399387155345
+##TempCommissionBuffer,DeliveryBonus,Order Details,UnitPrice,0.3461399387155345
+Final_PayrollPayouts,TotalPayout,Orders,Freight,0.3414039718075383
+Table_USCommissions,BaseCommission,Orders,Freight,0.3414039718075383
+##TempCommissionBuffer,BaseCommission,Orders,Freight,0.3414039718075383
+vw_AgentCommissions,DeliveryBonus,Order Details,UnitPrice,0.3402649092543972
+Final_PayrollPayouts,ReportID,Employees,ReportsTo,0.3076923076923077
+vw_AgentCommissions,BaseCommission,Orders,OrderDate,0.2955340465867376
+Final_PayrollPayouts,TotalPayout,Orders,OrderDate,0.2924265954487835
+Table_USCommissions,BaseCommission,Orders,OrderDate,0.2924265954487835
+##TempCommissionBuffer,BaseCommission,Orders,OrderDate,0.2924265954487835
+Final_PayrollPayouts,TotalPayout,Orders,RequiredDate,0.290535047525815
+Table_USCommissions,BaseCommission,Orders,RequiredDate,0.290535047525815
+##TempCommissionBuffer,BaseCommission,Orders,RequiredDate,0.290535047525815
+Final_PayrollPayouts,ReportID,EmployeeTerritories,TerritoryID,0.25305343511450384
+Final_PayrollPayouts,ReportID,Territories,TerritoryID,0.2530349013657056
+Final_PayrollPayouts,ReportID,vw_AgentCommissions,OrderID,0.25
+Final_PayrollPayouts,ReportID,vw_AgentCommissions,CustomerID,0.25
+Final_PayrollPayouts,ReportID,##TempCommissionBuffer,TempID,0.25
+Final_PayrollPayouts,ReportID,Customers,CustomerID,0.25
+Final_PayrollPayouts,EmployeeID,Customers,CustomerID,0.25
+Final_PayrollPayouts,ReportID,Order Details,OrderID,0.25
+Final_PayrollPayouts,ReportID,Orders,OrderID,0.25
+Final_PayrollPayouts,ReportID,Orders,CustomerID,0.25
+Table_USCommissions,CommissionID,Customers,CustomerID,0.25
+Table_USCommissions,EmployeeID,Customers,CustomerID,0.25
+Table_USCommissions,CommissionID,Territories,TerritoryID,0.25
+vw_AgentCommissions,OrderID,##TempCommissionBuffer,TempID,0.25
+vw_AgentCommissions,CustomerID,##TempCommissionBuffer,TempID,0.25
+vw_AgentCommissions,OrderID,EmployeeTerritories,TerritoryID,0.25
+vw_AgentCommissions,CustomerID,EmployeeTerritories,TerritoryID,0.25
+vw_AgentCommissions,OrderID,Territories,TerritoryID,0.25
+vw_AgentCommissions,CustomerID,Territories,TerritoryID,0.25
+##TempCommissionBuffer,TempID,Customers,CustomerID,0.25
+##TempCommissionBuffer,EmployeeID,Customers,CustomerID,0.25
+##TempCommissionBuffer,TempID,EmployeeTerritories,TerritoryID,0.25
+##TempCommissionBuffer,TempID,Order Details,OrderID,0.25
+##TempCommissionBuffer,TempID,Orders,OrderID,0.25
+##TempCommissionBuffer,TempID,Orders,CustomerID,0.25
+##TempCommissionBuffer,TempID,Territories,TerritoryID,0.25
+vw_AgentCommissions,BaseCommission,Customers,Fax,0.14505720032468122
+Final_PayrollPayouts,TotalPayout,Customers,Fax,0.14307179980807835
+Table_USCommissions,BaseCommission,Customers,Fax,0.14307179980807835
+##TempCommissionBuffer,BaseCommission,Customers,Fax,0.14307179980807835
+vw_AgentCommissions,BaseCommission,Customers,Phone,0.14250972760228459
+Final_PayrollPayouts,TotalPayout,Customers,Phone,0.1394050220505921
+Table_USCommissions,BaseCommission,Customers,Phone,0.1394050220505921
+##TempCommissionBuffer,BaseCommission,Customers,Phone,0.1394050220505921
+Final_PayrollPayouts,BonusApplied,Customers,Address,0.10758607390963364
+Table_USCommissions,DeliveryBonus,Customers,Address,0.10758607390963364
+##TempCommissionBuffer,DeliveryBonus,Customers,Address,0.10758607390963364
+vw_AgentCommissions,DeliveryBonus,Customers,Address,0.10734625929212208
+Table_USCommissions,BaseCommission,Employees,Extension,0.10526315789473684
+vw_AgentCommissions,BaseCommission,Employees,Extension,0.10526315789473684
+##TempCommissionBuffer,BaseCommission,Employees,Extension,0.10526315789473684
+Final_PayrollPayouts,PaymentStatus,Employees,PostalCode,0.05263157894736842
+Table_USCommissions,BaseCommission,Categories,Description,0.047619047619047616
+Table_USCommissions,BaseCommission,Shippers,CompanyName,0.047619047619047616
+vw_AgentCommissions,BaseCommission,Categories,Description,0.047619047619047616
+vw_AgentCommissions,BaseCommission,Shippers,CompanyName,0.047619047619047616
+##TempCommissionBuffer,BaseCommission,Categories,Description,0.047619047619047616
+##TempCommissionBuffer,BaseCommission,Shippers,CompanyName,0.047619047619047616

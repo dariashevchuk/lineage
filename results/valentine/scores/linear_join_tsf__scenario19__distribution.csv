@@ -1,0 +1,12 @@
+table_1,column_1,table_2,column_2,score
+Table_PersonnelLogisticsLedger,ShipperID,Region,RegionID,1.0
+Table_PersonnelLogisticsLedger,ShipperID,Shippers,ShipperID,1.0
+Table_PersonnelLogisticsLedger,OversightAuditID,Categories,CategoryID,1.0
+Table_PersonnelLogisticsLedger,OversightAuditID,Employees,EmployeeID,1.0
+Table_PersonnelLogisticsLedger,ShipperID,Orders,ShipVia,0.9767770280868676
+Table_PersonnelLogisticsLedger,OversightAuditID,EmployeeTerritories,EmployeeID,0.9412035487113748
+Table_PersonnelLogisticsLedger,OversightAuditID,Products,CategoryID,0.9409214092142512
+Table_PersonnelLogisticsLedger,OversightAuditID,Orders,EmployeeID,0.9388067545641244
+Table_PersonnelLogisticsLedger,ShipperID,Territories,RegionID,0.9194876486731447
+Table_PersonnelLogisticsLedger,OrderID,Orders,OrderID,0.8850172854937157
+Table_PersonnelLogisticsLedger,OrderID,Order Details,OrderID,0.8541858056271097

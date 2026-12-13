@@ -1,0 +1,70 @@
+table_1,column_1,table_2,column_2,score
+Final_CustomerDataAudit,AffectedCompany,Table_UK_DataCleanup,CompanyName,1.0
+Final_CustomerDataAudit,PointOfContact,Table_UK_DataCleanup,ContactName,1.0
+Final_CustomerDataAudit,AffectedCompany,##TempCleanupBuffer,CompanyName,1.0
+Final_CustomerDataAudit,PointOfContact,##TempCleanupBuffer,ContactName,1.0
+Table_UK_DataCleanup,CompanyName,##TempCleanupBuffer,CompanyName,1.0
+Table_UK_DataCleanup,ContactName,##TempCleanupBuffer,ContactName,1.0
+vw_MissingRegionCustomers,Country,Customers,Country,0.7619047619047619
+vw_MissingRegionCustomers,Country,Orders,ShipCountry,0.7619047619047619
+Table_UK_DataCleanup,CleanupID,Categories,CategoryID,0.75
+Table_UK_DataCleanup,CleanupID,Products,CategoryID,0.75
+Table_UK_DataCleanup,CleanupID,EmployeeTerritories,EmployeeID,0.6666666666666666
+Table_UK_DataCleanup,CleanupID,Employees,EmployeeID,0.6666666666666666
+Table_UK_DataCleanup,CleanupID,Orders,EmployeeID,0.6666666666666666
+Table_UK_DataCleanup,CleanupID,Region,RegionID,0.6666666666666666
+Table_UK_DataCleanup,CleanupID,Territories,RegionID,0.6666666666666666
+vw_MissingRegionCustomers,CustomerID,Customers,CustomerID,0.6593406593406593
+vw_MissingRegionCustomers,CompanyName,Customers,CompanyName,0.6593406593406593
+vw_MissingRegionCustomers,ContactName,Customers,ContactName,0.6593406593406593
+vw_MissingRegionCustomers,CompanyName,Orders,ShipName,0.6413043478260869
+vw_MissingRegionCustomers,CustomerID,Orders,CustomerID,0.6373626373626373
+Table_UK_DataCleanup,CleanupID,Orders,ShipVia,0.5
+Table_UK_DataCleanup,CleanupID,Shippers,ShipperID,0.5
+vw_MissingRegionCustomers,Country,Suppliers,Country,0.391304347826087
+##TempCleanupBuffer,TempID,EmployeeTerritories,EmployeeID,0.25
+##TempCleanupBuffer,TempID,Employees,EmployeeID,0.25
+##TempCleanupBuffer,TempID,Orders,EmployeeID,0.25
+Final_CustomerDataAudit,ReportID,Products,SupplierID,0.20689655172413793
+Final_CustomerDataAudit,ReportID,Suppliers,SupplierID,0.20689655172413793
+Table_UK_DataCleanup,CleanupID,Products,SupplierID,0.20689655172413793
+Table_UK_DataCleanup,CleanupID,Suppliers,SupplierID,0.20689655172413793
+##TempCleanupBuffer,TempID,Products,SupplierID,0.20689655172413793
+##TempCleanupBuffer,TempID,Suppliers,SupplierID,0.20689655172413793
+##TempCleanupBuffer,TempID,Categories,CategoryID,0.16666666666666666
+##TempCleanupBuffer,TempID,Products,CategoryID,0.16666666666666666
+Table_UK_DataCleanup,CleanupID,Order Details,Quantity,0.13043478260869565
+##TempCleanupBuffer,TempID,Order Details,Quantity,0.13043478260869565
+Final_CustomerDataAudit,ReportID,Order Details,Quantity,0.10638297872340426
+Final_CustomerDataAudit,AffectedCompany,vw_MissingRegionCustomers,CompanyName,0.1
+Final_CustomerDataAudit,PointOfContact,vw_MissingRegionCustomers,ContactName,0.1
+Table_UK_DataCleanup,OriginalCustomerID,vw_MissingRegionCustomers,CustomerID,0.1
+Table_UK_DataCleanup,CompanyName,vw_MissingRegionCustomers,CompanyName,0.1
+Table_UK_DataCleanup,ContactName,vw_MissingRegionCustomers,ContactName,0.1
+vw_MissingRegionCustomers,CompanyName,##TempCleanupBuffer,CompanyName,0.1
+vw_MissingRegionCustomers,ContactName,##TempCleanupBuffer,ContactName,0.1
+Final_CustomerDataAudit,ReportID,Products,ReorderLevel,0.08333333333333333
+Table_UK_DataCleanup,CleanupID,Products,ReorderLevel,0.08333333333333333
+##TempCleanupBuffer,TempID,Products,ReorderLevel,0.08333333333333333
+Final_CustomerDataAudit,ReportID,Order Details,ProductID,0.07792207792207792
+Final_CustomerDataAudit,ReportID,Products,ProductID,0.07792207792207792
+Table_UK_DataCleanup,CleanupID,Order Details,ProductID,0.07792207792207792
+Table_UK_DataCleanup,CleanupID,Products,ProductID,0.07792207792207792
+##TempCleanupBuffer,TempID,Order Details,ProductID,0.07792207792207792
+##TempCleanupBuffer,TempID,Products,ProductID,0.07792207792207792
+Final_CustomerDataAudit,ReportID,Products,UnitsInStock,0.07547169811320754
+Table_UK_DataCleanup,CleanupID,Products,UnitsInStock,0.07547169811320754
+Table_UK_DataCleanup,OriginalCustomerID,Orders,CustomerID,0.06741573033707865
+Final_CustomerDataAudit,AffectedCompany,Orders,ShipName,0.06666666666666667
+Table_UK_DataCleanup,CompanyName,Orders,ShipName,0.06666666666666667
+##TempCleanupBuffer,CompanyName,Orders,ShipName,0.06666666666666667
+##TempCleanupBuffer,TempID,Products,UnitsOnOrder,0.06666666666666667
+Final_CustomerDataAudit,AffectedCompany,Customers,CompanyName,0.06593406593406594
+Final_CustomerDataAudit,PointOfContact,Customers,ContactName,0.06593406593406594
+Table_UK_DataCleanup,OriginalCustomerID,Customers,CustomerID,0.06593406593406594
+Table_UK_DataCleanup,CompanyName,Customers,CompanyName,0.06593406593406594
+Table_UK_DataCleanup,ContactName,Customers,ContactName,0.06593406593406594
+##TempCleanupBuffer,CompanyName,Customers,CompanyName,0.06593406593406594
+##TempCleanupBuffer,ContactName,Customers,ContactName,0.06593406593406594
+vw_MissingRegionCustomers,Country,Employees,Country,0.058823529411764705
+##TempCleanupBuffer,TempID,Products,UnitsInStock,0.05555555555555555

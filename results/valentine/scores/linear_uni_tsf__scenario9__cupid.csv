@@ -1,0 +1,6 @@
+table_1,column_1,table_2,column_2,score
+Table_OperationalReliabilityLedger,EntityName,Suppliers,CompanyName,0.7200000000000001
+Table_OperationalReliabilityLedger,EntityName,Suppliers,ContactName,0.7142857142857143
+Table_OperationalReliabilityLedger,ReliabilityID,EmployeeTerritories,TerritoryID,0.7033333333333334
+Table_OperationalReliabilityLedger,ReliabilityID,Orders,OrderID,0.7000000000000001
+Table_OperationalReliabilityLedger,ReliabilityID,Region,RegionID,0.7000000000000001

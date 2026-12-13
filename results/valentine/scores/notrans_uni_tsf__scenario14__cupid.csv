@@ -1,0 +1,7 @@
+table_1,column_1,table_2,column_2,score
+Table_ForeignKeyAuditLedger,AuditLineID,Orders,OrderID,0.7933333333333334
+Table_ForeignKeyAuditLedger,AuditLineID,Region,RegionID,0.736
+Table_ForeignKeyAuditLedger,AuditLineID,Order Details,OrderID,0.7282011773433335
+Table_ForeignKeyAuditLedger,AuditLineID,EmployeeTerritories,TerritoryID,0.7163636363636364
+Table_ForeignKeyAuditLedger,AuditLineID,Order Details,ProductID,0.7135345106766668
+Table_ForeignKeyAuditLedger,AuditLineID,Products,ProductID,0.7015434591216279

@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Table_UniversalEventLedger",
+    "kind": "table",
+    "scenario": "notrans_uni_tsf/scenario12",
+    "columns": [
+      {
+        "name": "EventID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "SourceDomain",
+        "sql_type": "varchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "OriginalRecordID",
+        "sql_type": "nvarchar",
+        "max_length": 15,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "EventType",
+        "sql_type": "varchar",
+        "max_length": 30,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "EventDate",
+        "sql_type": "datetime",
+        "max_length": null,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "datetime64[ns]"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

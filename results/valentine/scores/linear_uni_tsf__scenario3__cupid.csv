@@ -1,0 +1,5 @@
+table_1,column_1,table_2,column_2,score
+Table_AssetInsuranceRegistry,InsuranceID,Orders,OrderID,0.7947368421052632
+Table_AssetInsuranceRegistry,InsuranceID,Order Details,OrderID,0.7296046861152632
+Table_AssetInsuranceRegistry,InsuranceID,EmployeeTerritories,TerritoryID,0.7205882352941176
+Table_AssetInsuranceRegistry,InsuranceID,Region,RegionID,0.703921568627451

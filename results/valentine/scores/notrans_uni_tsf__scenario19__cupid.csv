@@ -1,0 +1,6 @@
+table_1,column_1,table_2,column_2,score
+Table_UnifiedTelecomLedger,TelecomLineID,Products,ProductID,0.8253333333333334
+Table_UnifiedTelecomLedger,TelecomLineID,Order Details,ProductID,0.7602011773433334
+Table_UnifiedTelecomLedger,RegisteredNumber,Products,ProductName,0.7447619047619048
+Table_UnifiedTelecomLedger,RegisteredNumber,Suppliers,CompanyName,0.7447619047619048
+Table_UnifiedTelecomLedger,RegisteredNumber,Customers,CompanyName,0.7103719047619049

@@ -1,0 +1,6 @@
+table_1,column_1,table_2,column_2,score
+Table_UnifiedStructuralEntropyLedger,SourceNodeKey,Region,RegionID,0.7358041958041959
+Table_UnifiedStructuralEntropyLedger,SourceNodeKey,Territories,RegionID,0.7358041958041959
+Table_UnifiedStructuralEntropyLedger,SourceNodeKey,EmployeeTerritories,TerritoryID,0.7076190476190476
+Table_UnifiedStructuralEntropyLedger,SourceNodeKey,Territories,TerritoryID,0.7076190476190476
+Table_UnifiedStructuralEntropyLedger,SourceNodeKey,Categories,CategoryID,0.7000000000000001

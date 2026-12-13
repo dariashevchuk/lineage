@@ -1,0 +1,14 @@
+table_1,column_1,table_2,column_2,score
+Table_EnterpriseRiskLedger,ExposureDomain,Region,RegionDescription,0.7892307692307693
+Table_EnterpriseRiskLedger,RiskID,Orders,OrderID,0.7666666666666666
+Table_EnterpriseRiskLedger,RiskID,Region,RegionID,0.7533333333333333
+Table_EnterpriseRiskLedger,ExposureDomain,Suppliers,Region,0.7491704374057315
+Table_EnterpriseRiskLedger,RiskID,EmployeeTerritories,TerritoryID,0.7227272727272728
+Table_EnterpriseRiskLedger,EntityName,Suppliers,CompanyName,0.7200000000000001
+Table_EnterpriseRiskLedger,RiskID,EmployeeTerritories,EmployeeID,0.7181818181818181
+Table_EnterpriseRiskLedger,RiskID,Orders,EmployeeID,0.7181818181818181
+Table_EnterpriseRiskLedger,ExposureDomain,Customers,Region,0.7147804374057316
+Table_EnterpriseRiskLedger,EntityName,Suppliers,ContactName,0.7142857142857143
+Table_EnterpriseRiskLedger,ExposureDomain,Employees,PhotoPath,0.7097133876666667
+Table_EnterpriseRiskLedger,RiskID,Order Details,OrderID,0.7015345106766666
+Table_EnterpriseRiskLedger,RiskID,Suppliers,SupplierID,0.7000000000000001

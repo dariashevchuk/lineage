@@ -1,0 +1,182 @@
+[
+  {
+    "name": "##TempArchiveBuffer",
+    "kind": "temp",
+    "scenario": "notrans_sel_tsf/scenario20",
+    "columns": [
+      {
+        "name": "TempID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "CustomerID",
+        "sql_type": "nchar",
+        "max_length": 5,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "OrderDate",
+        "sql_type": "datetime",
+        "max_length": null,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "datetime64[ns]"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "Final_FrenchHistoricalArchive",
+    "kind": "table",
+    "scenario": "notrans_sel_tsf/scenario20",
+    "columns": [
+      {
+        "name": "ReportID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "CustomerID",
+        "sql_type": "nchar",
+        "max_length": 5,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "TransactionDate",
+        "sql_type": "datetime",
+        "max_length": null,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "datetime64[ns]"
+      },
+      {
+        "name": "ArchiveStatus",
+        "sql_type": "varchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "Table_France_1997_Archive",
+    "kind": "table",
+    "scenario": "notrans_sel_tsf/scenario20",
+    "columns": [
+      {
+        "name": "ArchiveID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "OriginalOrderID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "CustomerID",
+        "sql_type": "nchar",
+        "max_length": 5,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "OrderDate",
+        "sql_type": "datetime",
+        "max_length": null,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "datetime64[ns]"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "vw_HistoricalOrders_1997",
+    "kind": "view",
+    "scenario": "notrans_sel_tsf/scenario20",
+    "columns": [
+      {
+        "name": "OrderID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": false,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "CustomerID",
+        "sql_type": "nchar",
+        "max_length": 5,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "EmployeeID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "OrderDate",
+        "sql_type": "datetime",
+        "max_length": null,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "datetime64[ns]"
+      },
+      {
+        "name": "ShipCountry",
+        "sql_type": "nvarchar",
+        "max_length": 15,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

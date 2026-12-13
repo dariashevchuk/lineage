@@ -1,0 +1,167 @@
+table_1,column_1,table_2,column_2,score
+Final_ClearanceStrategy,EstimatedPrepCost,##TempLiquidationBuffer,BundleAssemblyCost,1.0
+Table_BeverageLiquidation,BundleAssemblyCost,##TempLiquidationBuffer,BundleAssemblyCost,1.0
+Final_ClearanceStrategy,EstimatedPrepCost,Table_BeverageLiquidation,BundleAssemblyCost,1.0
+Final_ClearanceStrategy,TargetClearancePrice,##TempLiquidationBuffer,LiquidationPrice,1.0
+Table_BeverageLiquidation,LiquidationPrice,##TempLiquidationBuffer,LiquidationPrice,1.0
+Final_ClearanceStrategy,TargetClearancePrice,Table_BeverageLiquidation,LiquidationPrice,1.0
+Final_ClearanceStrategy,ProductName,##TempLiquidationBuffer,ProductName,1.0
+Table_BeverageLiquidation,ProductName,##TempLiquidationBuffer,ProductName,1.0
+Final_ClearanceStrategy,ProductName,Table_BeverageLiquidation,ProductName,1.0
+##TempLiquidationBuffer,TempID,Employees,EmployeeID,1.0
+##TempLiquidationBuffer,TempID,Products,ProductID,1.0
+##TempLiquidationBuffer,TempID,Suppliers,SupplierID,1.0
+Final_ClearanceStrategy,ReportID,Products,ProductID,1.0
+Final_ClearanceStrategy,ReportID,Suppliers,SupplierID,1.0
+Table_BeverageLiquidation,LiquidationID,Region,RegionID,1.0
+Table_BeverageLiquidation,LiquidationID,Shippers,ShipperID,1.0
+vw_OverstockLiquidation,CategoryID,Territories,RegionID,0.9795719844358654
+Table_BeverageLiquidation,LiquidationID,Orders,ShipVia,0.9767770280868676
+vw_OverstockLiquidation,ProductName,Products,ProductName,0.9745626872955057
+vw_OverstockLiquidation,CategoryID,Shippers,ShipperID,0.9729729729727626
+vw_OverstockLiquidation,ProductID,Order Details,ProductID,0.9706874496948462
+##TempLiquidationBuffer,TempID,Orders,EmployeeID,0.9686706181199156
+##TempLiquidationBuffer,TempID,EmployeeTerritories,EmployeeID,0.962962962962535
+vw_OverstockLiquidation,CategoryID,Products,CategoryID,0.9607819117286437
+Final_ClearanceStrategy,ReportID,Products,SupplierID,0.9599999999996928
+vw_OverstockLiquidation,CategoryID,Orders,EmployeeID,0.9506283499927339
+Final_ClearanceStrategy,ReportID,Order Details,ProductID,0.9497716894973699
+##TempLiquidationBuffer,TempID,Products,SupplierID,0.9491525423732674
+vw_OverstockLiquidation,ProductName,##TempLiquidationBuffer,ProductName,0.9393481545433886
+Final_ClearanceStrategy,ProductName,vw_OverstockLiquidation,ProductName,0.9393481545433886
+Table_BeverageLiquidation,ProductName,vw_OverstockLiquidation,ProductName,0.9393481545433886
+vw_OverstockLiquidation,ProductID,Products,ProductID,0.9378468554568269
+##TempLiquidationBuffer,ProductName,Products,ProductName,0.9373169302870533
+Final_ClearanceStrategy,ProductName,Products,ProductName,0.9373169302870533
+vw_OverstockLiquidation,UnitPrice,Order Details,UnitPrice,0.9356690558144889
+##TempLiquidationBuffer,TempID,Products,CategoryID,0.934010152284302
+Table_BeverageLiquidation,LiquidationID,vw_OverstockLiquidation,CategoryID,0.9333333333329601
+vw_OverstockLiquidation,ProductID,Suppliers,SupplierID,0.9310703152063026
+vw_OverstockLiquidation,UnitPrice,Order Details,Quantity,0.9297223705731346
+vw_OverstockLiquidation,CategoryID,Employees,EmployeeID,0.9234629861979097
+Table_BeverageLiquidation,ProductName,Products,ProductName,0.9200968523003759
+Table_BeverageLiquidation,LiquidationID,Territories,RegionID,0.9197396963126995
+vw_OverstockLiquidation,ProductID,Products,SupplierID,0.9189225634633108
+##TempLiquidationBuffer,TempID,Order Details,ProductID,0.9189189189186209
+vw_OverstockLiquidation,UnitPrice,Suppliers,SupplierID,0.918267998974786
+vw_OverstockLiquidation,CategoryID,Region,RegionID,0.9164677804298743
+vw_OverstockLiquidation,UnitPrice,Products,UnitPrice,0.9125302219280315
+##TempLiquidationBuffer,TempID,Orders,Freight,0.9067514818563631
+##TempLiquidationBuffer,TempID,Order Details,Quantity,0.9045226130649631
+Table_BeverageLiquidation,OriginalProductID,vw_OverstockLiquidation,ProductID,0.903529411764978
+vw_OverstockLiquidation,UnitPrice,Products,SupplierID,0.9026724509058001
+vw_OverstockLiquidation,CategoryID,Orders,ShipVia,0.8992947480398477
+Final_ClearanceStrategy,ReportID,Order Details,Quantity,0.8981001727111995
+Final_ClearanceStrategy,ReportID,Orders,Freight,0.895833333333688
+##TempLiquidationBuffer,TempID,Order Details,UnitPrice,0.8932113519603883
+vw_OverstockLiquidation,ProductID,Orders,Freight,0.8923914700854625
+##TempLiquidationBuffer,TempID,Categories,CategoryID,0.8888888888888888
+vw_OverstockLiquidation,CategoryID,Products,UnitsOnOrder,0.8870712558582262
+Table_BeverageLiquidation,LiquidationID,Products,UnitsOnOrder,0.8857808857809271
+Table_BeverageLiquidation,LiquidationID,Categories,CategoryID,0.8745729624210208
+Table_BeverageLiquidation,LiquidationID,Orders,EmployeeID,0.8703527168729694
+vw_OverstockLiquidation,UnitPrice,Employees,EmployeeID,0.8700084961767205
+vw_OverstockLiquidation,ProductID,Products,ReorderLevel,0.869354838710007
+Table_BeverageLiquidation,LiquidationID,Products,CategoryID,0.8689479432111329
+vw_OverstockLiquidation,UnitPrice,EmployeeTerritories,EmployeeID,0.8685125115845662
+vw_OverstockLiquidation,ProductID,Employees,EmployeeID,0.8648648648648649
+Final_ClearanceStrategy,ReportID,Products,UnitPrice,0.8607935440484197
+vw_OverstockLiquidation,CategoryID,Categories,CategoryID,0.8496444010598788
+Table_BeverageLiquidation,OriginalProductID,vw_OverstockLiquidation,UnitPrice,0.8490878938640133
+vw_OverstockLiquidation,CategoryID,##TempLiquidationBuffer,TempID,0.8484848484851569
+vw_OverstockLiquidation,CategoryID,EmployeeTerritories,EmployeeID,0.8478934324659565
+vw_OverstockLiquidation,ProductID,EmployeeTerritories,EmployeeID,0.847837150127576
+vw_OverstockLiquidation,UnitPrice,Products,UnitsOnOrder,0.8470682135627026
+vw_OverstockLiquidation,ProductID,Categories,CategoryID,0.8438898045677269
+vw_OverstockLiquidation,UnitPrice,Products,CategoryID,0.8430160692210149
+Table_BeverageLiquidation,LiquidationID,Employees,EmployeeID,0.8421052631578947
+Final_ClearanceStrategy,ReportID,Order Details,UnitPrice,0.841973375097717
+vw_OverstockLiquidation,UnitPrice,Products,ReorderLevel,0.8394548994156202
+Table_BeverageLiquidation,OriginalProductID,Orders,Freight,0.8375934715114728
+vw_OverstockLiquidation,ProductID,Orders,EmployeeID,0.8366935483867932
+##TempLiquidationBuffer,TempID,Products,UnitPrice,0.8246241947030105
+vw_OverstockLiquidation,UnitPrice,Categories,CategoryID,0.8240974936769013
+Table_BeverageLiquidation,OriginalProductID,Order Details,ProductID,0.8233195459982403
+vw_OverstockLiquidation,UnitPrice,Orders,EmployeeID,0.8151300517825634
+vw_OverstockLiquidation,UnitPrice,Orders,Freight,0.8132894516593813
+Final_ClearanceStrategy,ReportID,vw_OverstockLiquidation,UnitPrice,0.8126984126984127
+vw_OverstockLiquidation,ProductID,Products,CategoryID,0.8086043360432832
+vw_OverstockLiquidation,ProductID,Order Details,Quantity,0.8034146749720485
+Final_ClearanceStrategy,ReportID,vw_OverstockLiquidation,ProductID,0.8
+Table_BeverageLiquidation,LiquidationID,vw_OverstockLiquidation,UnitPrice,0.8
+Table_BeverageLiquidation,OriginalProductID,Products,ProductID,0.7933452944057453
+vw_OverstockLiquidation,UnitPrice,Products,ProductID,0.7917983416909288
+vw_OverstockLiquidation,ProductID,Products,UnitPrice,0.7884725314240549
+vw_OverstockLiquidation,UnitPrice,Region,RegionID,0.7860798362331615
+vw_OverstockLiquidation,CategoryID,Products,ReorderLevel,0.7730369307995532
+vw_OverstockLiquidation,ProductID,Order Details,UnitPrice,0.7674186514132757
+vw_OverstockLiquidation,UnitPrice,Order Details,ProductID,0.766117615708538
+Table_BeverageLiquidation,LiquidationID,EmployeeTerritories,EmployeeID,0.7633797653960329
+vw_OverstockLiquidation,UnitPrice,Territories,RegionID,0.7582831325303295
+vw_OverstockLiquidation,UnitPrice,##TempLiquidationBuffer,TempID,0.750733137829912
+Table_BeverageLiquidation,LiquidationID,Products,ReorderLevel,0.7482473797460212
+vw_OverstockLiquidation,CategoryID,Order Details,Quantity,0.7475808156285902
+vw_OverstockLiquidation,CategoryID,Products,SupplierID,0.7460036411664716
+Table_BeverageLiquidation,LiquidationID,Order Details,Quantity,0.7334928950410078
+vw_OverstockLiquidation,CategoryID,Suppliers,SupplierID,0.729357635816478
+vw_OverstockLiquidation,ProductID,##TempLiquidationBuffer,TempID,0.7272727272727273
+Table_BeverageLiquidation,LiquidationID,vw_OverstockLiquidation,ProductID,0.7272727272727273
+Table_BeverageLiquidation,LiquidationID,Products,SupplierID,0.7253480648869028
+vw_OverstockLiquidation,CategoryID,Order Details,UnitPrice,0.7198964564730778
+Table_BeverageLiquidation,OriginalProductID,Order Details,Quantity,0.7186359298285977
+vw_OverstockLiquidation,CategoryID,Orders,Freight,0.7176350373797288
+vw_OverstockLiquidation,UnitPrice,Orders,ShipVia,0.7157640565712007
+vw_OverstockLiquidation,ProductID,Products,UnitsOnOrder,0.7119992332756399
+Table_BeverageLiquidation,LiquidationID,Suppliers,SupplierID,0.7083003952568453
+Table_BeverageLiquidation,OriginalProductID,Products,UnitPrice,0.7078901508323124
+Table_BeverageLiquidation,LiquidationID,Orders,Freight,0.7071884696600617
+vw_OverstockLiquidation,CategoryID,Products,UnitPrice,0.6993511961377018
+Table_BeverageLiquidation,LiquidationID,Order Details,UnitPrice,0.6973048660032267
+Table_BeverageLiquidation,OriginalProductID,Order Details,UnitPrice,0.6915616815274882
+vw_OverstockLiquidation,CategoryID,Products,ProductID,0.6879096823388503
+Table_BeverageLiquidation,LiquidationID,Products,UnitPrice,0.684950092063208
+Table_BeverageLiquidation,LiquidationID,Products,ProductID,0.6810035842291954
+vw_OverstockLiquidation,UnitPrice,Shippers,ShipperID,0.6790450928381963
+vw_OverstockLiquidation,CategoryID,Order Details,ProductID,0.6694317106891171
+Table_BeverageLiquidation,LiquidationID,Order Details,ProductID,0.6634547034199091
+Table_BeverageLiquidation,OriginalProductID,Products,UnitsOnOrder,0.6369552356535866
+vw_OverstockLiquidation,ProductID,Territories,RegionID,0.6313479623824348
+Final_ClearanceStrategy,ReportID,##TempLiquidationBuffer,TempID,0.0
+##TempLiquidationBuffer,TempID,Orders,ShipVia,0.0
+##TempLiquidationBuffer,TempID,Products,ReorderLevel,0.0
+##TempLiquidationBuffer,TempID,Products,UnitsOnOrder,0.0
+##TempLiquidationBuffer,TempID,Region,RegionID,0.0
+##TempLiquidationBuffer,TempID,Shippers,ShipperID,0.0
+Table_BeverageLiquidation,LiquidationID,##TempLiquidationBuffer,TempID,0.0
+Table_BeverageLiquidation,OriginalProductID,##TempLiquidationBuffer,TempID,0.0
+##TempLiquidationBuffer,TempID,Territories,RegionID,0.0
+Final_ClearanceStrategy,ReportID,Categories,CategoryID,0.0
+Table_BeverageLiquidation,OriginalProductID,Categories,CategoryID,0.0
+Final_ClearanceStrategy,ReportID,EmployeeTerritories,EmployeeID,0.0
+Table_BeverageLiquidation,OriginalProductID,EmployeeTerritories,EmployeeID,0.0
+Final_ClearanceStrategy,ReportID,Employees,EmployeeID,0.0
+Table_BeverageLiquidation,OriginalProductID,Employees,EmployeeID,0.0
+Final_ClearanceStrategy,ReportID,Orders,EmployeeID,0.0
+Final_ClearanceStrategy,ReportID,Orders,ShipVia,0.0
+Final_ClearanceStrategy,ReportID,Products,CategoryID,0.0
+Final_ClearanceStrategy,ReportID,Products,ReorderLevel,0.0
+Final_ClearanceStrategy,ReportID,Products,UnitsOnOrder,0.0
+Final_ClearanceStrategy,ReportID,Region,RegionID,0.0
+Final_ClearanceStrategy,ReportID,Shippers,ShipperID,0.0
+Final_ClearanceStrategy,ReportID,Table_BeverageLiquidation,LiquidationID,0.0
+Final_ClearanceStrategy,ReportID,Table_BeverageLiquidation,OriginalProductID,0.0
+Final_ClearanceStrategy,ReportID,Territories,RegionID,0.0
+Final_ClearanceStrategy,ReportID,vw_OverstockLiquidation,CategoryID,0.0
+Table_BeverageLiquidation,OriginalProductID,Orders,EmployeeID,0.0
+Table_BeverageLiquidation,OriginalProductID,Orders,ShipVia,0.0
+vw_OverstockLiquidation,ProductID,Orders,ShipVia,0.0
+Table_BeverageLiquidation,OriginalProductID,Products,CategoryID,0.0
+Table_BeverageLiquidation,OriginalProductID,Products,ReorderLevel,0.0
+Table_BeverageLiquidation,OriginalProductID,Products,SupplierID,0.0
+Table_BeverageLiquidation,OriginalProductID,Region,RegionID,0.0
+vw_OverstockLiquidation,ProductID,Region,RegionID,0.0
+Table_BeverageLiquidation,OriginalProductID,Shippers,ShipperID,0.0
+vw_OverstockLiquidation,ProductID,Shippers,ShipperID,0.0
+Table_BeverageLiquidation,OriginalProductID,Suppliers,SupplierID,0.0
+Table_BeverageLiquidation,OriginalProductID,Territories,RegionID,0.0
+Table_BeverageLiquidation,OriginalProductID,vw_OverstockLiquidation,CategoryID,0.0

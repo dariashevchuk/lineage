@@ -1,0 +1,29 @@
+table_1,column_1,table_2,column_2,score
+vw_OutOfStockProducts,SupplierID,Products,SupplierID,0.926481084939579
+vw_OutOfStockProducts,ProductID,Order Details,Quantity,0.9169466913842778
+vw_OutOfStockProducts,ProductID,Products,UnitPrice,0.9142210938279638
+vw_OutOfStockProducts,SupplierID,Suppliers,SupplierID,0.9078474086829641
+vw_OutOfStockProducts,ProductID,Products,UnitsInStock,0.9077409774676237
+vw_OutOfStockProducts,SupplierID,Products,ReorderLevel,0.890320449289461
+vw_OutOfStockProducts,CategoryID,EmployeeTerritories,EmployeeID,0.8876811594202094
+vw_OutOfStockProducts,ProductID,Order Details,UnitPrice,0.885021098499423
+vw_OutOfStockProducts,ProductName,Products,ProductName,0.8839939661599762
+vw_OutOfStockProducts,CategoryID,Employees,EmployeeID,0.8839779005524862
+vw_OutOfStockProducts,ProductID,Products,SupplierID,0.8801420729737017
+vw_OutOfStockProducts,CategoryID,Categories,CategoryID,0.8652824722354211
+vw_OutOfStockProducts,ProductID,Products,ProductID,0.8652494885705481
+vw_OutOfStockProducts,ProductID,Orders,Freight,0.8629680688429427
+vw_OutOfStockProducts,CategoryID,Orders,EmployeeID,0.8629489603024052
+vw_OutOfStockProducts,SupplierID,Products,UnitsOnOrder,0.8627136752136637
+vw_OutOfStockProducts,ProductID,Suppliers,SupplierID,0.8625752105893322
+vw_OutOfStockProducts,ProductID,Products,ReorderLevel,0.857711178888995
+vw_OutOfStockProducts,SupplierID,Order Details,Quantity,0.8494702441180108
+vw_OutOfStockProducts,CategoryID,Products,CategoryID,0.8347321303675541
+vw_OutOfStockProducts,ProductID,Order Details,ProductID,0.8327880554396925
+vw_OutOfStockProducts,SupplierID,Products,UnitPrice,0.8284106891701375
+vw_OutOfStockProducts,SupplierID,Order Details,UnitPrice,0.8282610797741973
+vw_OutOfStockProducts,ProductID,Products,UnitsOnOrder,0.8037825059100514
+vw_OutOfStockProducts,SupplierID,Products,UnitsInStock,0.7870842056945768
+vw_OutOfStockProducts,SupplierID,Orders,Freight,0.7784552381611409
+vw_OutOfStockProducts,SupplierID,Products,ProductID,0.7390412519944849
+vw_OutOfStockProducts,SupplierID,Order Details,ProductID,0.7164790174003515

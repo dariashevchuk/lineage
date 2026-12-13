@@ -1,0 +1,6 @@
+table_1,column_1,table_2,column_2,score
+Table_UnifiedVolumeMomentumLedger,SourceIdentifier,Orders,OrderID,0.9859904362278377
+Table_UnifiedVolumeMomentumLedger,SourceIdentifier,Order Details,OrderID,0.9825856481161541
+Table_UnifiedVolumeMomentumLedger,PrimaryLabel,Orders,ShipName,0.9725045105437958
+Table_UnifiedVolumeMomentumLedger,PrimaryLabel,Customers,CompanyName,0.9648342214636891
+Table_UnifiedVolumeMomentumLedger,PrimaryLabel,Products,ProductName,0.9645555145438169

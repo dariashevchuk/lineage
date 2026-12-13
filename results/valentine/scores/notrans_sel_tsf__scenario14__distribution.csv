@@ -1,0 +1,61 @@
+table_1,column_1,table_2,column_2,score
+Final_CarrierSLAPenalty,TargetDelivery,##TempSLABuffer,RequiredDate,1.0
+Table_FederalShipping_Violations,RequiredDate,##TempSLABuffer,RequiredDate,1.0
+Final_CarrierSLAPenalty,TargetDelivery,Table_FederalShipping_Violations,RequiredDate,1.0
+Final_CarrierSLAPenalty,AffectedCustomer,##TempSLABuffer,CustomerID,1.0
+Table_FederalShipping_Violations,CustomerID,##TempSLABuffer,CustomerID,1.0
+Final_CarrierSLAPenalty,AffectedCustomer,Table_FederalShipping_Violations,CustomerID,1.0
+Table_FederalShipping_Violations,ViolationID,Categories,CategoryID,1.0
+Table_FederalShipping_Violations,ViolationID,Employees,EmployeeID,1.0
+##TempSLABuffer,TempID,Products,ProductID,1.0
+##TempSLABuffer,TempID,Suppliers,SupplierID,1.0
+Final_CarrierSLAPenalty,ReportID,Products,ProductID,1.0
+Final_CarrierSLAPenalty,ReportID,Suppliers,SupplierID,1.0
+Final_CarrierSLAPenalty,ReportID,Products,SupplierID,0.9838187702265881
+vw_LateShipments,ShippedDate,Orders,OrderDate,0.9736544070382223
+vw_LateShipments,ShippedDate,Orders,ShippedDate,0.9731477381434488
+vw_LateShipments,RequiredDate,Orders,OrderDate,0.9706334348677796
+vw_LateShipments,RequiredDate,Orders,ShippedDate,0.9694568814229428
+Final_CarrierSLAPenalty,ReportID,Order Details,ProductID,0.9694224235558394
+vw_LateShipments,ShipVia,Region,RegionID,0.9678144477369456
+vw_LateShipments,ShipVia,Orders,ShipVia,0.9658812132806187
+vw_LateShipments,ShipVia,Shippers,ShipperID,0.9655172413795766
+vw_LateShipments,OrderID,Order Details,OrderID,0.9647072213146063
+##TempSLABuffer,TempID,Products,SupplierID,0.9643835616436666
+##TempSLABuffer,TempID,Order Details,ProductID,0.9636363636359958
+vw_LateShipments,CustomerID,Orders,CustomerID,0.9560961137572118
+##TempSLABuffer,TempID,Order Details,UnitPrice,0.9547000109688957
+vw_LateShipments,CustomerID,Customers,CustomerID,0.9543277680634864
+##TempSLABuffer,TempID,Products,UnitPrice,0.9508821660723726
+vw_LateShipments,ShippedDate,Orders,RequiredDate,0.9500638141989856
+Table_FederalShipping_Violations,CustomerID,Orders,CustomerID,0.948289104804181
+##TempSLABuffer,TempID,Orders,Freight,0.9473051877841879
+vw_LateShipments,OrderID,Orders,OrderID,0.9472807367601834
+Final_CarrierSLAPenalty,ReportID,Products,UnitsInStock,0.9467455621301776
+Final_CarrierSLAPenalty,ReportID,Order Details,UnitPrice,0.94489498856296
+Final_CarrierSLAPenalty,AffectedCustomer,Customers,CustomerID,0.9444945478397319
+Table_FederalShipping_Violations,CustomerID,Customers,CustomerID,0.9444945478397319
+Table_FederalShipping_Violations,ViolationID,EmployeeTerritories,EmployeeID,0.9412035487113748
+vw_LateShipments,RequiredDate,Orders,RequiredDate,0.9411152192508009
+Table_FederalShipping_Violations,ViolationID,Products,CategoryID,0.9409214092142512
+Final_CarrierSLAPenalty,ReportID,Orders,Freight,0.939395676853612
+Table_FederalShipping_Violations,ViolationID,Orders,EmployeeID,0.9388067545641244
+vw_LateShipments,CustomerID,##TempSLABuffer,CustomerID,0.9297851875603838
+Final_CarrierSLAPenalty,AffectedCustomer,vw_LateShipments,CustomerID,0.9297851875603838
+Table_FederalShipping_Violations,CustomerID,vw_LateShipments,CustomerID,0.9297851875603838
+Table_FederalShipping_Violations,OriginalOrderID,Order Details,OrderID,0.9215677273032338
+Final_CarrierSLAPenalty,ReportID,Products,UnitPrice,0.9196228109564436
+##TempSLABuffer,CustomerID,Customers,CustomerID,0.9136808478958887
+vw_LateShipments,ShipVia,Territories,RegionID,0.9133674895199937
+##TempSLABuffer,TempID,Order Details,Quantity,0.9039939387377083
+##TempSLABuffer,CustomerID,Orders,CustomerID,0.9036687870517853
+Final_CarrierSLAPenalty,AffectedCustomer,Orders,CustomerID,0.9036687870517853
+##TempSLABuffer,TempID,Products,UnitsInStock,0.902386117136722
+Final_CarrierSLAPenalty,ReportID,Order Details,Quantity,0.8794557823130554
+Final_CarrierSLAPenalty,ReportID,Products,ReorderLevel,0.8791208791208791
+##TempSLABuffer,TempID,Products,ReorderLevel,0.8731942215090526
+Table_FederalShipping_Violations,OriginalOrderID,vw_LateShipments,OrderID,0.8338762214983714
+Table_FederalShipping_Violations,OriginalOrderID,Orders,OrderID,0.8278353224071742
+Final_CarrierSLAPenalty,ReportID,Products,UnitsOnOrder,0.7441860465116279
+##TempSLABuffer,TempID,Products,UnitsOnOrder,0.6956521739130435
+Final_CarrierSLAPenalty,ReportID,##TempSLABuffer,TempID,0.0

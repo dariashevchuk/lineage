@@ -1,0 +1,40 @@
+table_1,column_1,table_2,column_2,score
+Table_ProcurementRiskLedger,RiskAuditID,Orders,EmployeeID,0.6988109393579073
+Table_ProcurementRiskLedger,CompanyName,Suppliers,CompanyName,0.6920853376388549
+Table_ProcurementRiskLedger,SupplierID,Suppliers,SupplierID,0.6875
+Table_ProcurementRiskLedger,RiskAuditID,EmployeeTerritories,EmployeeID,0.6833333333333333
+Table_ProcurementRiskLedger,RiskAuditID,Products,CategoryID,0.6829545454545455
+Table_ProcurementRiskLedger,RiskAuditID,Employees,EmployeeID,0.65
+Table_ProcurementRiskLedger,RiskAuditID,Territories,RegionID,0.6453125
+Table_ProcurementRiskLedger,SupplierID,Products,SupplierID,0.6420454545454546
+Table_ProcurementRiskLedger,ProductName,Products,ProductName,0.6362880359996449
+Table_ProcurementRiskLedger,ProductID,Products,ProductID,0.625
+Table_ProcurementRiskLedger,RiskAuditID,Categories,CategoryID,0.6210526315789473
+Table_ProcurementRiskLedger,ProductID,Order Details,ProductID,0.5672601384767557
+Table_ProcurementRiskLedger,SupplierID,Categories,CategoryID,0.5657894736842105
+Table_ProcurementRiskLedger,CompanyName,Customers,CompanyName,0.5
+Table_ProcurementRiskLedger,CompanyName,Shippers,CompanyName,0.5
+Table_ProcurementRiskLedger,RiskAuditID,Region,RegionID,0.4666666666666667
+Table_ProcurementRiskLedger,RiskAuditID,Shippers,ShipperID,0.41428571428571426
+Table_ProcurementRiskLedger,RiskWeightedStock,Products,UnitsInStock,0.26556448954524414
+Table_ProcurementRiskLedger,RiskAuditID,Order Details,UnitPrice,0.2517741058983506
+Table_ProcurementRiskLedger,ProductName,Categories,CategoryName,0.25
+Table_ProcurementRiskLedger,CompanyName,Categories,CategoryName,0.25
+Table_ProcurementRiskLedger,ProductID,Customers,CustomerID,0.25
+Table_ProcurementRiskLedger,SupplierID,Customers,CustomerID,0.25
+Table_ProcurementRiskLedger,ProductName,Customers,ContactName,0.25
+Table_ProcurementRiskLedger,ProductName,Employees,LastName,0.25
+Table_ProcurementRiskLedger,ProductName,Employees,FirstName,0.25
+Table_ProcurementRiskLedger,CompanyName,Employees,LastName,0.25
+Table_ProcurementRiskLedger,CompanyName,Employees,FirstName,0.25
+Table_ProcurementRiskLedger,SupplierID,Order Details,OrderID,0.25
+Table_ProcurementRiskLedger,ProductID,Orders,OrderID,0.25
+Table_ProcurementRiskLedger,ProductID,Orders,CustomerID,0.25
+Table_ProcurementRiskLedger,ProductName,Orders,ShipName,0.25
+Table_ProcurementRiskLedger,CompanyName,Orders,ShipName,0.25
+Table_ProcurementRiskLedger,ProductName,Suppliers,ContactName,0.25
+Table_ProcurementRiskLedger,ProductID,Territories,TerritoryID,0.25
+Table_ProcurementRiskLedger,RiskWeightedStock,Orders,Freight,0.2253723183086454
+Table_ProcurementRiskLedger,InvoicedCostBasis,Products,UnitPrice,0.14259746128862555
+Table_ProcurementRiskLedger,RiskWeightedStock,Customers,Fax,0.04839727282524109
+Table_ProcurementRiskLedger,InvoicedCostBasis,Customers,PostalCode,0.043478260869565216

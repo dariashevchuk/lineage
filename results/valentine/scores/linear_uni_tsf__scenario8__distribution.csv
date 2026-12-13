@@ -1,0 +1,3 @@
+table_1,column_1,table_2,column_2,score
+Table_AssetRecoveryLedger,EntityLabel,Orders,ShipName,0.980309809559534
+Table_AssetRecoveryLedger,EntityLabel,Customers,CompanyName,0.9743101807802094

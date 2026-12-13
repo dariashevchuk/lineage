@@ -1,0 +1,14 @@
+table_1,column_1,table_2,column_2,score
+Table_LogisticsMarketLedger,LedgerID,Products,ProductID,1.0
+Table_LogisticsMarketLedger,LedgerID,Suppliers,SupplierID,1.0
+Table_LogisticsMarketLedger,LedgerID,Order Details,ProductID,0.9632089332414346
+Table_LogisticsMarketLedger,LedgerID,Products,SupplierID,0.9534516822386826
+Table_LogisticsMarketLedger,EntityDescriptor,Orders,ShipName,0.935822575947174
+Table_LogisticsMarketLedger,EntityDescriptor,Customers,CompanyName,0.926917746835319
+Table_LogisticsMarketLedger,LedgerID,Orders,Freight,0.9142900038995184
+Table_LogisticsMarketLedger,LedgerID,Products,ReorderLevel,0.8874497482266731
+Table_LogisticsMarketLedger,LedgerID,Products,UnitsInStock,0.8857238978712301
+Table_LogisticsMarketLedger,LedgerID,Order Details,Quantity,0.7980982604196881
+Table_LogisticsMarketLedger,LedgerID,Products,UnitPrice,0.7929641770078579
+Table_LogisticsMarketLedger,LedgerID,Order Details,UnitPrice,0.7726050769977784
+Table_LogisticsMarketLedger,LedgerID,Products,UnitsOnOrder,0.6971829760073445

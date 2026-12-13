@@ -1,0 +1,4 @@
+table_1,column_1,table_2,column_2,score
+Table_MonetaryAuditLedger,OriginalEntityID,Orders,OrderID,1.0
+Table_MonetaryAuditLedger,OriginalEntityID,Order Details,OrderID,0.9966113595706294
+Table_MonetaryAuditLedger,RawMonetaryValue,Orders,Freight,0.9853539366281882

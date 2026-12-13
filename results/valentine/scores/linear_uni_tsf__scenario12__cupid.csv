@@ -1,0 +1,5 @@
+table_1,column_1,table_2,column_2,score
+Table_FacilityTransitLedger,LedgerID,Order Details,ProductID,0.7642796087158824
+Table_FacilityTransitLedger,LedgerID,Products,ProductID,0.7522885571608434
+Table_FacilityTransitLedger,LedgerID,EmployeeTerritories,TerritoryID,0.7357142857142858
+Table_FacilityTransitLedger,LedgerID,Region,RegionID,0.719047619047619

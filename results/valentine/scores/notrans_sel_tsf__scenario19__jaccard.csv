@@ -1,0 +1,109 @@
+table_1,column_1,table_2,column_2,score
+Final_FragilePackagingRegistry,ItemName,Table_Beverage_Bottles,ProductName,1.0
+Final_FragilePackagingRegistry,PackageFormat,Table_Beverage_Bottles,PackagingDetails,1.0
+Final_FragilePackagingRegistry,ItemName,##TempFragileBuffer,ProductName,1.0
+Final_FragilePackagingRegistry,PackageFormat,##TempFragileBuffer,PackagingDetails,1.0
+Table_Beverage_Bottles,ProductName,##TempFragileBuffer,ProductName,1.0
+Table_Beverage_Bottles,PackagingDetails,##TempFragileBuffer,PackagingDetails,1.0
+Table_Beverage_Bottles,HandlingID,Categories,CategoryID,1.0
+Table_Beverage_Bottles,HandlingID,Products,CategoryID,1.0
+Table_Beverage_Bottles,HandlingID,EmployeeTerritories,EmployeeID,0.8888888888888888
+Table_Beverage_Bottles,HandlingID,Employees,EmployeeID,0.8888888888888888
+Table_Beverage_Bottles,HandlingID,Orders,EmployeeID,0.8888888888888888
+vw_FragileProducts,CategoryID,Orders,ShipVia,0.75
+vw_FragileProducts,CategoryID,Shippers,ShipperID,0.75
+Final_FragilePackagingRegistry,PackageFormat,vw_FragileProducts,QuantityPerUnit,0.6666666666666666
+Table_Beverage_Bottles,PackagingDetails,vw_FragileProducts,QuantityPerUnit,0.6666666666666666
+vw_FragileProducts,QuantityPerUnit,##TempFragileBuffer,PackagingDetails,0.6666666666666666
+vw_FragileProducts,CategoryID,Region,RegionID,0.6
+vw_FragileProducts,CategoryID,Territories,RegionID,0.6
+Final_FragilePackagingRegistry,ItemName,vw_FragileProducts,ProductName,0.5333333333333333
+Table_Beverage_Bottles,OriginalProductID,vw_FragileProducts,ProductID,0.5333333333333333
+Table_Beverage_Bottles,ProductName,vw_FragileProducts,ProductName,0.5333333333333333
+vw_FragileProducts,ProductName,##TempFragileBuffer,ProductName,0.5333333333333333
+Table_Beverage_Bottles,HandlingID,vw_FragileProducts,CategoryID,0.5
+Table_Beverage_Bottles,HandlingID,Region,RegionID,0.5
+Table_Beverage_Bottles,HandlingID,Territories,RegionID,0.5
+vw_FragileProducts,CategoryID,Categories,CategoryID,0.5
+vw_FragileProducts,CategoryID,Products,CategoryID,0.5
+vw_FragileProducts,CategoryID,EmployeeTerritories,EmployeeID,0.4444444444444444
+vw_FragileProducts,CategoryID,Employees,EmployeeID,0.4444444444444444
+vw_FragileProducts,CategoryID,Orders,EmployeeID,0.4444444444444444
+Table_Beverage_Bottles,HandlingID,Orders,ShipVia,0.375
+Table_Beverage_Bottles,HandlingID,Shippers,ShipperID,0.375
+Final_FragilePackagingRegistry,ReportID,Products,SupplierID,0.27586206896551724
+Final_FragilePackagingRegistry,ReportID,Suppliers,SupplierID,0.27586206896551724
+Table_Beverage_Bottles,HandlingID,Products,SupplierID,0.27586206896551724
+Table_Beverage_Bottles,HandlingID,Suppliers,SupplierID,0.27586206896551724
+##TempFragileBuffer,TempID,Products,SupplierID,0.27586206896551724
+##TempFragileBuffer,TempID,Suppliers,SupplierID,0.27586206896551724
+vw_FragileProducts,ProductID,Order Details,ProductID,0.19480519480519481
+vw_FragileProducts,ProductID,Products,ProductID,0.19480519480519481
+vw_FragileProducts,ProductName,Products,ProductName,0.19480519480519481
+Table_Beverage_Bottles,HandlingID,Order Details,Quantity,0.17391304347826086
+##TempFragileBuffer,TempID,Order Details,Quantity,0.17391304347826086
+vw_FragileProducts,ProductID,Order Details,Quantity,0.17307692307692307
+vw_FragileProducts,QuantityPerUnit,Products,QuantityPerUnit,0.17142857142857143
+vw_FragileProducts,ProductID,Products,ReorderLevel,0.15789473684210525
+##TempFragileBuffer,TempID,Products,ReorderLevel,0.15384615384615385
+vw_FragileProducts,ProductID,Products,UnitsInStock,0.13793103448275862
+vw_FragileProducts,CategoryID,Products,SupplierID,0.13793103448275862
+vw_FragileProducts,CategoryID,Suppliers,SupplierID,0.13793103448275862
+vw_FragileProducts,ProductID,Orders,ShipVia,0.125
+vw_FragileProducts,ProductID,Shippers,ShipperID,0.125
+vw_FragileProducts,ProductID,Region,RegionID,0.11764705882352941
+vw_FragileProducts,ProductID,Territories,RegionID,0.11764705882352941
+Final_FragilePackagingRegistry,PackageFormat,Products,QuantityPerUnit,0.11428571428571428
+Table_Beverage_Bottles,PackagingDetails,Products,QuantityPerUnit,0.11428571428571428
+##TempFragileBuffer,PackagingDetails,Products,QuantityPerUnit,0.11428571428571428
+Final_FragilePackagingRegistry,ReportID,Products,UnitsInStock,0.11320754716981132
+##TempFragileBuffer,TempID,Products,UnitsInStock,0.11320754716981132
+Final_FragilePackagingRegistry,ReportID,Order Details,ProductID,0.1038961038961039
+Final_FragilePackagingRegistry,ReportID,Products,ProductID,0.1038961038961039
+Final_FragilePackagingRegistry,ItemName,Products,ProductName,0.1038961038961039
+Table_Beverage_Bottles,HandlingID,Order Details,ProductID,0.1038961038961039
+Table_Beverage_Bottles,OriginalProductID,Order Details,ProductID,0.1038961038961039
+Table_Beverage_Bottles,HandlingID,Products,ProductID,0.1038961038961039
+Table_Beverage_Bottles,OriginalProductID,Products,ProductID,0.1038961038961039
+Table_Beverage_Bottles,ProductName,Products,ProductName,0.1038961038961039
+##TempFragileBuffer,TempID,Order Details,ProductID,0.1038961038961039
+##TempFragileBuffer,TempID,Products,ProductID,0.1038961038961039
+##TempFragileBuffer,ProductName,Products,ProductName,0.1038961038961039
+Table_Beverage_Bottles,OriginalProductID,Orders,ShipVia,0.1
+Table_Beverage_Bottles,OriginalProductID,Shippers,ShipperID,0.1
+vw_FragileProducts,ProductID,Products,SupplierID,0.1
+vw_FragileProducts,ProductID,Suppliers,SupplierID,0.1
+Table_Beverage_Bottles,HandlingID,vw_FragileProducts,ProductID,0.09523809523809523
+vw_FragileProducts,ProductID,Categories,CategoryID,0.09523809523809523
+vw_FragileProducts,ProductID,Products,CategoryID,0.09523809523809523
+Table_Beverage_Bottles,OriginalProductID,vw_FragileProducts,CategoryID,0.09090909090909091
+Table_Beverage_Bottles,OriginalProductID,Region,RegionID,0.09090909090909091
+Table_Beverage_Bottles,OriginalProductID,Territories,RegionID,0.09090909090909091
+vw_FragileProducts,ProductID,EmployeeTerritories,EmployeeID,0.09090909090909091
+vw_FragileProducts,ProductID,Employees,EmployeeID,0.09090909090909091
+vw_FragileProducts,ProductID,Orders,EmployeeID,0.09090909090909091
+vw_FragileProducts,CategoryID,Order Details,Quantity,0.08695652173913043
+vw_FragileProducts,ProductID,Products,UnitsOnOrder,0.08695652173913043
+Final_FragilePackagingRegistry,ReportID,Order Details,Quantity,0.08
+Table_Beverage_Bottles,OriginalProductID,Order Details,Quantity,0.08
+Table_Beverage_Bottles,HandlingID,Products,UnitsInStock,0.07272727272727272
+Final_FragilePackagingRegistry,ReportID,Products,ReorderLevel,0.07142857142857142
+Table_Beverage_Bottles,HandlingID,Products,ReorderLevel,0.07142857142857142
+Table_Beverage_Bottles,OriginalProductID,Categories,CategoryID,0.06666666666666667
+Table_Beverage_Bottles,OriginalProductID,Products,CategoryID,0.06666666666666667
+Table_Beverage_Bottles,OriginalProductID,EmployeeTerritories,EmployeeID,0.0625
+Table_Beverage_Bottles,OriginalProductID,Employees,EmployeeID,0.0625
+Table_Beverage_Bottles,OriginalProductID,Orders,EmployeeID,0.0625
+##TempFragileBuffer,TempID,EmployeeTerritories,EmployeeID,0.0625
+##TempFragileBuffer,TempID,Employees,EmployeeID,0.0625
+##TempFragileBuffer,TempID,Orders,EmployeeID,0.0625
+Final_FragilePackagingRegistry,ReportID,Products,UnitsOnOrder,0.058823529411764705
+Table_Beverage_Bottles,OriginalProductID,Products,UnitsOnOrder,0.058823529411764705
+##TempFragileBuffer,TempID,Products,UnitsOnOrder,0.058823529411764705
+Table_Beverage_Bottles,OriginalProductID,Products,UnitsInStock,0.05357142857142857
+vw_FragileProducts,CategoryID,Order Details,ProductID,0.05194805194805195
+vw_FragileProducts,CategoryID,Products,ProductID,0.05194805194805195
+vw_FragileProducts,ProductID,##TempFragileBuffer,TempID,0.045454545454545456
+Table_Beverage_Bottles,OriginalProductID,Products,SupplierID,0.027777777777777776
+Table_Beverage_Bottles,OriginalProductID,Suppliers,SupplierID,0.027777777777777776
+vw_FragileProducts,CategoryID,Products,UnitsInStock,0.018518518518518517

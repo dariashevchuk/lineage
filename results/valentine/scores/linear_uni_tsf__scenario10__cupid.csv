@@ -1,0 +1,9 @@
+table_1,column_1,table_2,column_2,score
+Table_ResourceOverheadLedger,OverheadID,Region,RegionID,0.7857142857142858
+Table_ResourceOverheadLedger,OverheadID,EmployeeTerritories,TerritoryID,0.7833333333333333
+Table_ResourceOverheadLedger,OverheadCost,Orders,Freight,0.7357069143446852
+Table_ResourceOverheadLedger,OverheadID,Order Details,ProductID,0.7172207851864707
+Table_ResourceOverheadLedger,OverheadCost,Order Details,UnitPrice,0.7138594406486555
+Table_ResourceOverheadLedger,OverheadID,Products,ProductID,0.7052297336314317
+Table_ResourceOverheadLedger,OverheadCost,Products,UnitPrice,0.7018683890936165
+Table_ResourceOverheadLedger,OverheadID,Orders,OrderID,0.7005012531328321

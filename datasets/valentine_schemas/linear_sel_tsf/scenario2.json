@@ -1,0 +1,236 @@
+[
+  {
+    "name": "##TempUKLogisticsBuffer",
+    "kind": "temp",
+    "scenario": "linear_sel_tsf/scenario2",
+    "columns": [
+      {
+        "name": "TempID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "CustomerID",
+        "sql_type": "nchar",
+        "max_length": 5,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "OrderDate",
+        "sql_type": "datetime",
+        "max_length": null,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "datetime64[ns]"
+      },
+      {
+        "name": "FuelSurcharge",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "LoyaltyPoints",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "Final_UKMetricsReport",
+    "kind": "table",
+    "scenario": "linear_sel_tsf/scenario2",
+    "columns": [
+      {
+        "name": "ReportID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "CustomerID",
+        "sql_type": "nchar",
+        "max_length": 5,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "ProcessingDate",
+        "sql_type": "datetime",
+        "max_length": null,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "datetime64[ns]"
+      },
+      {
+        "name": "FinalFuelSurcharge",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "FinalLoyaltyPoints",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "AuditStatus",
+        "sql_type": "varchar",
+        "max_length": 15,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "Table_UKLogistics",
+    "kind": "table",
+    "scenario": "linear_sel_tsf/scenario2",
+    "columns": [
+      {
+        "name": "UKLogisticsID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "OriginalOrderID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "CustomerID",
+        "sql_type": "nchar",
+        "max_length": 5,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "OrderDate",
+        "sql_type": "datetime",
+        "max_length": null,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "datetime64[ns]"
+      },
+      {
+        "name": "FuelSurcharge",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "LoyaltyPoints",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "vw_UKOrderMetrics",
+    "kind": "view",
+    "scenario": "linear_sel_tsf/scenario2",
+    "columns": [
+      {
+        "name": "OrderID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": false,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "CustomerID",
+        "sql_type": "nchar",
+        "max_length": 5,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "OrderDate",
+        "sql_type": "datetime",
+        "max_length": null,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "datetime64[ns]"
+      },
+      {
+        "name": "FuelSurcharge",
+        "sql_type": "decimal",
+        "max_length": null,
+        "precision": 10,
+        "scale": 2,
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "LoyaltyPoints",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

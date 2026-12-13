@@ -1,0 +1,30 @@
+table_1,column_1,table_2,column_2,score
+Table_OrderFreightLedger,ShipperID,Shippers,ShipperID,0.9
+Table_OrderFreightLedger,OrderID,Order Details,OrderID,0.83486784401
+Table_OrderFreightLedger,OrderID,Orders,OrderID,0.8282429536481001
+Table_OrderFreightLedger,ShipName,Orders,ShipName,0.8282429536481001
+Table_OrderFreightLedger,Freight,Orders,Freight,0.8282429536481001
+Table_OrderFreightLedger,ShippedDate,Orders,ShippedDate,0.8282429536481001
+Table_OrderFreightLedger,ShipperCompany,Shippers,CompanyName,0.8066666666666666
+Table_OrderFreightLedger,ShipperID,Products,SupplierID,0.782876792454961
+Table_OrderFreightLedger,OrderID,Shippers,ShipperID,0.7823529411764707
+Table_OrderFreightLedger,ShipperID,Suppliers,SupplierID,0.772157665459057
+Table_OrderFreightLedger,ShipperID,EmployeeTerritories,EmployeeID,0.7526315789473684
+Table_OrderFreightLedger,ShipperCompany,Customers,CompanyName,0.7497133876666667
+Table_OrderFreightLedger,OrderID,Categories,CategoryID,0.7400000000000001
+Table_OrderFreightLedger,OrderID,EmployeeTerritories,TerritoryID,0.73
+Table_OrderFreightLedger,ShipperID,EmployeeTerritories,TerritoryID,0.73
+Table_OrderFreightLedger,OrderID,Territories,TerritoryID,0.73
+Table_OrderFreightLedger,ShipperID,Territories,TerritoryID,0.73
+Table_OrderFreightLedger,Freight,Order Details,Discount,0.7205821297242857
+Table_OrderFreightLedger,ShipperID,Region,RegionID,0.719047619047619
+Table_OrderFreightLedger,ShipperID,Territories,RegionID,0.719047619047619
+Table_OrderFreightLedger,ShipperCompany,Suppliers,CompanyName,0.7188243321257236
+Table_OrderFreightLedger,ShipperID,Order Details,OrderID,0.7172207851864707
+Table_OrderFreightLedger,FreightAuditID,Order Details,ProductID,0.7135345106766668
+Table_OrderFreightLedger,OrderID,Region,RegionID,0.7133333333333333
+Table_OrderFreightLedger,OrderID,Territories,RegionID,0.7133333333333333
+Table_OrderFreightLedger,ShipperID,Orders,OrderID,0.7105958948245708
+Table_OrderFreightLedger,ShipName,Shippers,Phone,0.7044444444444444
+Table_OrderFreightLedger,FreightAuditID,Products,ProductID,0.7015434591216279
+Table_OrderFreightLedger,ShipName,Shippers,CompanyName,0.7000000000000001

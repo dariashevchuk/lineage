@@ -1,0 +1,19 @@
+table_1,column_1,table_2,column_2,score
+Table_NonLinearRiskLedger,OrderID,Order Details,OrderID,0.9909687214958562
+Table_NonLinearRiskLedger,OrderID,Orders,OrderID,0.990914757641992
+Table_NonLinearRiskLedger,ProductID,Products,ProductID,0.9616068957337575
+Table_NonLinearRiskLedger,CategoryID,Territories,RegionID,0.9593267882185301
+Table_NonLinearRiskLedger,ProductID,Order Details,ProductID,0.9514441563091048
+Table_NonLinearRiskLedger,ProductName,Products,ProductName,0.9344345463808824
+Table_NonLinearRiskLedger,ProductID,Products,UnitsInStock,0.9167452717421491
+Table_NonLinearRiskLedger,ProductID,Orders,Freight,0.9163846119179804
+Table_NonLinearRiskLedger,ProductID,Suppliers,SupplierID,0.9128864141257191
+Table_NonLinearRiskLedger,CategoryID,Region,RegionID,0.8998464488997919
+Table_NonLinearRiskLedger,ProductID,Products,SupplierID,0.8968343136610256
+Table_NonLinearRiskLedger,ProductID,Products,ReorderLevel,0.8889908766745768
+Table_NonLinearRiskLedger,CategoryID,Orders,ShipVia,0.8642232403164898
+Table_NonLinearRiskLedger,ProductID,Order Details,Quantity,0.8338452300674649
+Table_NonLinearRiskLedger,CategoryID,Shippers,ShipperID,0.8
+Table_NonLinearRiskLedger,ProductID,Order Details,UnitPrice,0.7846973041978212
+Table_NonLinearRiskLedger,ProductID,Products,UnitPrice,0.7796143792428606
+Table_NonLinearRiskLedger,ProductID,Products,UnitsOnOrder,0.7387078330472581

@@ -1,0 +1,41 @@
+table_1,column_1,table_2,column_2,score
+Final_BrazilLogisticsAudit,CustomerID,Orders,CustomerID,0.9
+Final_BrazilLogisticsAudit,CustomerID,Table_Brazil_HighFreight,CustomerID,0.8656100000000001
+Final_BrazilLogisticsAudit,CustomerID,##TempOrderBuffer,CustomerID,0.8531441000000001
+Final_BrazilLogisticsAudit,CustomerID,vw_HighFreightOrders,CustomerID,0.8430467210000001
+Final_BrazilLogisticsAudit,CustomerID,Customers,CustomerID,0.83486784401
+Final_BrazilLogisticsAudit,ReportID,Orders,OrderID,0.8200000000000001
+Table_Brazil_HighFreight,CustomerID,vw_HighFreightOrders,CustomerID,0.8185302018885184
+Table_Brazil_HighFreight,Freight,vw_HighFreightOrders,Freight,0.8185302018885184
+Table_Brazil_HighFreight,CustomerID,##TempOrderBuffer,CustomerID,0.8150094635296999
+Table_Brazil_HighFreight,Freight,##TempOrderBuffer,Freight,0.8150094635296999
+Table_Brazil_HighFreight,CustomerID,Orders,CustomerID,0.8150094635296999
+Table_Brazil_HighFreight,Freight,Orders,Freight,0.8150094635296999
+vw_HighFreightOrders,CustomerID,##TempOrderBuffer,CustomerID,0.8150094635296999
+vw_HighFreightOrders,Freight,##TempOrderBuffer,Freight,0.8150094635296999
+Table_Brazil_HighFreight,CustomerID,Customers,CustomerID,0.812157665459057
+##TempOrderBuffer,CustomerID,Customers,CustomerID,0.812157665459057
+vw_HighFreightOrders,OrderID,Order Details,OrderID,0.8079766443076873
+vw_HighFreightOrders,OrderID,Orders,OrderID,0.8058149737003041
+vw_HighFreightOrders,CustomerID,Orders,CustomerID,0.8058149737003041
+vw_HighFreightOrders,ShipCountry,Orders,ShipCountry,0.8058149737003041
+vw_HighFreightOrders,Freight,Orders,Freight,0.8058149737003041
+vw_HighFreightOrders,CustomerID,Customers,CustomerID,0.8042391158275217
+##TempOrderBuffer,CustomerID,Orders,CustomerID,0.8022528399544939
+##TempOrderBuffer,Freight,Orders,Freight,0.8022528399544939
+vw_HighFreightOrders,ShipCountry,Orders,ShipRegion,0.7694513373366677
+Final_BrazilLogisticsAudit,ReportID,vw_HighFreightOrders,OrderID,0.7630467210000001
+vw_HighFreightOrders,ShipCountry,Orders,ShipCity,0.755814973700304
+Final_BrazilLogisticsAudit,ReportID,Order Details,OrderID,0.7385302018885185
+Table_Brazil_HighFreight,OriginalOrderID,vw_HighFreightOrders,OrderID,0.7385302018885185
+Table_Brazil_HighFreight,OriginalOrderID,Order Details,OrderID,0.7385302018885185
+Table_Brazil_HighFreight,OriginalOrderID,Orders,OrderID,0.7350094635297
+Table_Brazil_HighFreight,LocalOrderID,vw_HighFreightOrders,OrderID,0.7225302018885186
+Table_Brazil_HighFreight,LocalOrderID,Order Details,OrderID,0.7225302018885186
+Final_BrazilLogisticsAudit,RecordedFreight,Orders,Freight,0.7222222222222221
+Final_BrazilLogisticsAudit,ReportID,Table_Brazil_HighFreight,OriginalOrderID,0.7216100000000001
+Table_Brazil_HighFreight,LocalOrderID,Orders,OrderID,0.7190094635297001
+Final_BrazilLogisticsAudit,ReportID,Table_Brazil_HighFreight,LocalOrderID,0.7056100000000002
+Table_Brazil_HighFreight,Freight,Order Details,Discount,0.7042444876028041
+Table_Brazil_HighFreight,OriginalOrderID,Order Details,ProductID,0.7000886434469601
+Final_BrazilLogisticsAudit,ReportID,Products,CategoryID,0.7000000000000001

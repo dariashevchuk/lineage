@@ -1,0 +1,5 @@
+table_1,column_1,table_2,column_2,score
+Table_AssetMigrationStaging,OriginalRecordID,Products,ProductID,0.8085714285714286
+Table_AssetMigrationStaging,OriginalRecordID,Order Details,ProductID,0.7434392725814286
+Table_AssetMigrationStaging,OriginalRecordID,Products,CategoryID,0.7342857142857143
+Table_AssetMigrationStaging,OriginalRecordID,EmployeeTerritories,TerritoryID,0.7074298142857144

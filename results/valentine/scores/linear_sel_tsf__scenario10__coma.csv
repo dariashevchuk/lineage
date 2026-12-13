@@ -1,0 +1,184 @@
+table_1,column_1,table_2,column_2,score
+Final_FulfillmentAudit,CustomerID,Table_USFulfillment,CustomerID,1.0
+Final_FulfillmentAudit,CustomerID,##TempFulfillmentBuffer,CustomerID,1.0
+Table_USFulfillment,EmployeeID,vw_OrderFulfillmentCosts,EmployeeID,1.0
+Table_USFulfillment,CustomerID,##TempFulfillmentBuffer,CustomerID,1.0
+Table_USFulfillment,PackagingCost,##TempFulfillmentBuffer,PackagingCost,1.0
+Table_USFulfillment,ShippingInsurance,##TempFulfillmentBuffer,ShippingInsurance,1.0
+Table_USFulfillment,EmployeeID,EmployeeTerritories,EmployeeID,1.0
+Table_USFulfillment,EmployeeID,Employees,EmployeeID,1.0
+Table_USFulfillment,EmployeeID,Orders,EmployeeID,1.0
+vw_OrderFulfillmentCosts,EmployeeID,EmployeeTerritories,EmployeeID,1.0
+vw_OrderFulfillmentCosts,EmployeeID,Employees,EmployeeID,1.0
+vw_OrderFulfillmentCosts,EmployeeID,Orders,EmployeeID,1.0
+vw_OrderFulfillmentCosts,ShipCountry,Orders,ShipCountry,1.0
+vw_OrderFulfillmentCosts,CustomerID,Orders,CustomerID,0.9986522911051212
+vw_OrderFulfillmentCosts,CustomerID,Customers,CustomerID,0.9973154362416108
+vw_OrderFulfillmentCosts,Freight,Orders,Freight,0.9798283744051128
+vw_OrderFulfillmentCosts,OrderID,Orders,OrderID,0.940700808625337
+Final_FulfillmentAudit,TotalPackagingCost,Table_USFulfillment,PackagingCost,0.9074074074074074
+Final_FulfillmentAudit,TotalPackagingCost,##TempFulfillmentBuffer,PackagingCost,0.9074074074074074
+Table_USFulfillment,ShippingInsurance,vw_OrderFulfillmentCosts,ShippingInsurance,0.8624097678151798
+vw_OrderFulfillmentCosts,ShippingInsurance,##TempFulfillmentBuffer,ShippingInsurance,0.8624097678151798
+vw_OrderFulfillmentCosts,ShipCountry,Customers,Country,0.8571428571428572
+vw_OrderFulfillmentCosts,OrderID,Order Details,OrderID,0.837968561064087
+Table_USFulfillment,PackagingCost,vw_OrderFulfillmentCosts,PackagingCost,0.8359813035949868
+vw_OrderFulfillmentCosts,PackagingCost,##TempFulfillmentBuffer,PackagingCost,0.8359813035949868
+Final_FulfillmentAudit,CustomerID,Customers,CustomerID,0.8
+Table_USFulfillment,CustomerID,Customers,CustomerID,0.8
+##TempFulfillmentBuffer,CustomerID,Customers,CustomerID,0.8
+Final_FulfillmentAudit,TotalInsurance,Table_USFulfillment,ShippingInsurance,0.7592592592592593
+Final_FulfillmentAudit,TotalInsurance,##TempFulfillmentBuffer,ShippingInsurance,0.7592592592592593
+Final_FulfillmentAudit,TotalPackagingCost,vw_OrderFulfillmentCosts,PackagingCost,0.7433887110023942
+Table_USFulfillment,EmployeeID,Products,CategoryID,0.7417127071823204
+Table_USFulfillment,FulfillmentID,Order Details,ProductID,0.7377717391304348
+Table_USFulfillment,EmployeeID,Categories,CategoryID,0.7366071428571428
+vw_OrderFulfillmentCosts,EmployeeID,Suppliers,SupplierID,0.7353587115666178
+vw_OrderFulfillmentCosts,ShipCountry,Suppliers,Country,0.7282995189290944
+vw_OrderFulfillmentCosts,EmployeeID,Products,CategoryID,0.7267441860465116
+vw_OrderFulfillmentCosts,EmployeeID,Categories,CategoryID,0.7243202416918428
+vw_OrderFulfillmentCosts,EmployeeID,Products,SupplierID,0.7171682626538988
+vw_OrderFulfillmentCosts,EmployeeID,Products,ProductID,0.7034883720930232
+Table_USFulfillment,FulfillmentID,Products,ProductID,0.675414364640884
+Table_USFulfillment,EmployeeID,Suppliers,SupplierID,0.674812030075188
+Final_FulfillmentAudit,CustomerID,vw_OrderFulfillmentCosts,CustomerID,0.6372031662269129
+Table_USFulfillment,CustomerID,vw_OrderFulfillmentCosts,CustomerID,0.6372031662269129
+vw_OrderFulfillmentCosts,CustomerID,##TempFulfillmentBuffer,CustomerID,0.6372031662269129
+Table_USFulfillment,EmployeeID,Territories,RegionID,0.6257961783439491
+Final_FulfillmentAudit,TotalInsurance,vw_OrderFulfillmentCosts,ShippingInsurance,0.6216690270744389
+Final_FulfillmentAudit,CustomerID,Orders,CustomerID,0.6209850107066381
+Table_USFulfillment,CustomerID,Orders,CustomerID,0.6209850107066381
+##TempFulfillmentBuffer,CustomerID,Orders,CustomerID,0.6209850107066381
+vw_OrderFulfillmentCosts,EmployeeID,Territories,RegionID,0.5703677510608204
+Table_USFulfillment,EmployeeID,Region,RegionID,0.5694444433406547
+vw_OrderFulfillmentCosts,EmployeeID,Region,RegionID,0.5569908812777975
+Table_USFulfillment,OriginalOrderID,vw_OrderFulfillmentCosts,OrderID,0.537203166226913
+Table_USFulfillment,ShippingInsurance,Orders,ShipVia,0.5161725604942575
+##TempFulfillmentBuffer,ShippingInsurance,Orders,ShipVia,0.5161725604942575
+Table_USFulfillment,OriginalOrderID,Orders,OrderID,0.5113490364025696
+Table_USFulfillment,OriginalOrderID,Order Details,OrderID,0.47835144927536233
+vw_OrderFulfillmentCosts,ShipCountry,Employees,Country,0.47328162034044385
+vw_OrderFulfillmentCosts,EmployeeID,Order Details,ProductID,0.46795646916565903
+Table_USFulfillment,EmployeeID,Shippers,ShipperID,0.4649532699139319
+vw_OrderFulfillmentCosts,EmployeeID,Shippers,ShipperID,0.4592846269114014
+vw_OrderFulfillmentCosts,ShippingInsurance,Orders,ShipVia,0.45000607369723666
+vw_OrderFulfillmentCosts,ShippingInsurance,Orders,ShippedDate,0.3988892665401519
+vw_OrderFulfillmentCosts,ShippingInsurance,Order Details,Quantity,0.3413022097826292
+Final_FulfillmentAudit,TotalInsurance,Products,ProductID,0.33640567505557234
+##TempFulfillmentBuffer,ShippingInsurance,Products,ProductID,0.33640567505557234
+vw_OrderFulfillmentCosts,ShippingInsurance,Products,UnitsInStock,0.32838172787354514
+Final_FulfillmentAudit,TotalInsurance,Products,UnitsInStock,0.32150190957882246
+vw_OrderFulfillmentCosts,PackagingCost,Order Details,Quantity,0.3199336133816222
+Final_FulfillmentAudit,TotalPackagingCost,Products,ProductID,0.31681715190739923
+##TempFulfillmentBuffer,PackagingCost,Products,ProductID,0.31681715190739923
+Table_USFulfillment,ShippingInsurance,Products,UnitsInStock,0.316047364124277
+##TempFulfillmentBuffer,ShippingInsurance,Products,UnitsInStock,0.316047364124277
+Final_FulfillmentAudit,TotalInsurance,Order Details,Quantity,0.3043516857036646
+##TempFulfillmentBuffer,ShippingInsurance,Order Details,Quantity,0.3043516857036646
+Final_FulfillmentAudit,TotalPackagingCost,Order Details,ProductID,0.3040772935618525
+##TempFulfillmentBuffer,PackagingCost,Order Details,ProductID,0.3040772935618525
+Final_FulfillmentAudit,TotalInsurance,Order Details,ProductID,0.30329666275908984
+##TempFulfillmentBuffer,ShippingInsurance,Order Details,ProductID,0.30329666275908984
+Final_FulfillmentAudit,TotalInsurance,Products,SupplierID,0.2997837593542278
+##TempFulfillmentBuffer,ShippingInsurance,Products,SupplierID,0.2997837593542278
+Final_FulfillmentAudit,TotalInsurance,Suppliers,SupplierID,0.29824160812492656
+##TempFulfillmentBuffer,ShippingInsurance,Suppliers,SupplierID,0.29824160812492656
+Final_FulfillmentAudit,TotalInsurance,Employees,ReportsTo,0.27145111560821533
+Final_FulfillmentAudit,TotalInsurance,Order Details,UnitPrice,0.2708429219066233
+##TempFulfillmentBuffer,ShippingInsurance,Order Details,UnitPrice,0.2708429219066233
+Final_FulfillmentAudit,TotalInsurance,Orders,ShipVia,0.2661725604942575
+Final_FulfillmentAudit,TotalInsurance,Orders,Freight,0.265064043457554
+Final_FulfillmentAudit,TotalPackagingCost,Orders,Freight,0.26154722748782955
+##TempFulfillmentBuffer,PackagingCost,Orders,Freight,0.26154722748782955
+Final_FulfillmentAudit,TotalPackagingCost,Order Details,Quantity,0.2607336389845696
+##TempFulfillmentBuffer,PackagingCost,Order Details,Quantity,0.2607336389845696
+Final_FulfillmentAudit,AuditID,Table_USFulfillment,EmployeeID,0.25
+Final_FulfillmentAudit,AuditID,vw_OrderFulfillmentCosts,OrderID,0.25
+Final_FulfillmentAudit,AuditID,vw_OrderFulfillmentCosts,EmployeeID,0.25
+Final_FulfillmentAudit,AuditID,##TempFulfillmentBuffer,TempID,0.25
+Final_FulfillmentAudit,AuditID,Categories,CategoryID,0.25
+Final_FulfillmentAudit,CustomerID,Categories,CategoryID,0.25
+Final_FulfillmentAudit,AuditID,EmployeeTerritories,EmployeeID,0.25
+Final_FulfillmentAudit,AuditID,EmployeeTerritories,TerritoryID,0.25
+Final_FulfillmentAudit,CustomerID,EmployeeTerritories,EmployeeID,0.25
+Final_FulfillmentAudit,CustomerID,EmployeeTerritories,TerritoryID,0.25
+Final_FulfillmentAudit,AuditID,Employees,EmployeeID,0.25
+Final_FulfillmentAudit,CustomerID,Employees,EmployeeID,0.25
+Final_FulfillmentAudit,AuditID,Order Details,OrderID,0.25
+Final_FulfillmentAudit,CustomerID,Order Details,OrderID,0.25
+Final_FulfillmentAudit,AuditID,Orders,OrderID,0.25
+Final_FulfillmentAudit,AuditID,Orders,EmployeeID,0.25
+Final_FulfillmentAudit,AuditID,Products,CategoryID,0.25
+Final_FulfillmentAudit,CustomerID,Products,CategoryID,0.25
+Final_FulfillmentAudit,AuditID,Region,RegionID,0.25
+Final_FulfillmentAudit,CustomerID,Region,RegionID,0.25
+Final_FulfillmentAudit,AuditID,Shippers,ShipperID,0.25
+Final_FulfillmentAudit,CustomerID,Shippers,ShipperID,0.25
+Final_FulfillmentAudit,AuditID,Territories,TerritoryID,0.25
+Final_FulfillmentAudit,AuditID,Territories,RegionID,0.25
+Final_FulfillmentAudit,CustomerID,Territories,TerritoryID,0.25
+Final_FulfillmentAudit,CustomerID,Territories,RegionID,0.25
+Table_USFulfillment,EmployeeID,##TempFulfillmentBuffer,TempID,0.25
+Table_USFulfillment,CustomerID,EmployeeTerritories,TerritoryID,0.25
+Table_USFulfillment,CustomerID,Territories,TerritoryID,0.25
+vw_OrderFulfillmentCosts,OrderID,##TempFulfillmentBuffer,TempID,0.25
+vw_OrderFulfillmentCosts,EmployeeID,##TempFulfillmentBuffer,TempID,0.25
+vw_OrderFulfillmentCosts,OrderID,EmployeeTerritories,TerritoryID,0.25
+vw_OrderFulfillmentCosts,CustomerID,EmployeeTerritories,TerritoryID,0.25
+vw_OrderFulfillmentCosts,OrderID,Territories,TerritoryID,0.25
+vw_OrderFulfillmentCosts,CustomerID,Territories,TerritoryID,0.25
+##TempFulfillmentBuffer,TempID,Categories,CategoryID,0.25
+##TempFulfillmentBuffer,CustomerID,Categories,CategoryID,0.25
+##TempFulfillmentBuffer,TempID,EmployeeTerritories,EmployeeID,0.25
+##TempFulfillmentBuffer,TempID,EmployeeTerritories,TerritoryID,0.25
+##TempFulfillmentBuffer,CustomerID,EmployeeTerritories,EmployeeID,0.25
+##TempFulfillmentBuffer,CustomerID,EmployeeTerritories,TerritoryID,0.25
+##TempFulfillmentBuffer,TempID,Employees,EmployeeID,0.25
+##TempFulfillmentBuffer,CustomerID,Employees,EmployeeID,0.25
+##TempFulfillmentBuffer,TempID,Order Details,OrderID,0.25
+##TempFulfillmentBuffer,CustomerID,Order Details,OrderID,0.25
+##TempFulfillmentBuffer,TempID,Orders,OrderID,0.25
+##TempFulfillmentBuffer,TempID,Orders,EmployeeID,0.25
+##TempFulfillmentBuffer,TempID,Products,CategoryID,0.25
+##TempFulfillmentBuffer,CustomerID,Products,CategoryID,0.25
+##TempFulfillmentBuffer,TempID,Region,RegionID,0.25
+##TempFulfillmentBuffer,CustomerID,Region,RegionID,0.25
+##TempFulfillmentBuffer,TempID,Shippers,ShipperID,0.25
+##TempFulfillmentBuffer,CustomerID,Shippers,ShipperID,0.25
+##TempFulfillmentBuffer,TempID,Territories,TerritoryID,0.25
+##TempFulfillmentBuffer,TempID,Territories,RegionID,0.25
+##TempFulfillmentBuffer,CustomerID,Territories,TerritoryID,0.25
+##TempFulfillmentBuffer,CustomerID,Territories,RegionID,0.25
+Final_FulfillmentAudit,TotalInsurance,Orders,ShippedDate,0.24337333812901643
+Final_FulfillmentAudit,TotalInsurance,Orders,OrderDate,0.24321698019285018
+Final_FulfillmentAudit,TotalInsurance,Orders,RequiredDate,0.24267304683905852
+Final_FulfillmentAudit,TotalPackagingCost,Orders,RequiredDate,0.225648336798527
+Table_USFulfillment,PackagingCost,Orders,RequiredDate,0.225648336798527
+##TempFulfillmentBuffer,PackagingCost,Orders,RequiredDate,0.225648336798527
+Final_FulfillmentAudit,TotalPackagingCost,Orders,OrderDate,0.2234456717840354
+Table_USFulfillment,PackagingCost,Orders,OrderDate,0.2234456717840354
+##TempFulfillmentBuffer,PackagingCost,Orders,OrderDate,0.2234456717840354
+vw_OrderFulfillmentCosts,ShipCountry,Order Details,Discount,0.2
+vw_OrderFulfillmentCosts,ShippingInsurance,Customers,Fax,0.1472973882904686
+vw_OrderFulfillmentCosts,ShippingInsurance,Customers,Phone,0.14096497145275141
+vw_OrderFulfillmentCosts,PackagingCost,Customers,Fax,0.1306624696132718
+vw_OrderFulfillmentCosts,PackagingCost,Customers,Phone,0.12988172825550873
+Final_FulfillmentAudit,TotalInsurance,Customers,Fax,0.12350913968389433
+Table_USFulfillment,ShippingInsurance,Customers,Fax,0.12350913968389433
+##TempFulfillmentBuffer,ShippingInsurance,Customers,Fax,0.12350913968389433
+Final_FulfillmentAudit,TotalInsurance,Customers,Phone,0.11626311815701998
+Table_USFulfillment,ShippingInsurance,Customers,Phone,0.11626311815701998
+##TempFulfillmentBuffer,ShippingInsurance,Customers,Phone,0.11626311815701998
+Final_FulfillmentAudit,TotalPackagingCost,Customers,Phone,0.10981711607712966
+Table_USFulfillment,PackagingCost,Customers,Phone,0.10981711607712966
+##TempFulfillmentBuffer,PackagingCost,Customers,Phone,0.10981711607712966
+Final_FulfillmentAudit,TotalPackagingCost,Customers,Fax,0.10675915128233805
+Table_USFulfillment,PackagingCost,Customers,Fax,0.10675915128233805
+##TempFulfillmentBuffer,PackagingCost,Customers,Fax,0.10675915128233805
+Table_USFulfillment,ShippingInsurance,Employees,HireDate,0.07320667262625906
+##TempFulfillmentBuffer,ShippingInsurance,Employees,HireDate,0.07320667262625906
+vw_OrderFulfillmentCosts,ShippingInsurance,Employees,HireDate,0.06788231776310848
+Final_FulfillmentAudit,AuditStatus,Products,UnitsOnOrder,0.05263157894736842
+Table_USFulfillment,PackagingCost,Employees,PostalCode,0.05263157894736842
+vw_OrderFulfillmentCosts,PackagingCost,Employees,PostalCode,0.05263157894736842
+##TempFulfillmentBuffer,PackagingCost,Employees,PostalCode,0.05263157894736842

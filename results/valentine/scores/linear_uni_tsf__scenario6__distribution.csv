@@ -1,0 +1,17 @@
+table_1,column_1,table_2,column_2,score
+Table_EnterpriseRiskLedger,RiskID,Suppliers,SupplierID,1.0
+Table_EnterpriseRiskLedger,RiskID,Products,ProductID,0.974272233597142
+Table_EnterpriseRiskLedger,EntityName,Customers,CompanyName,0.9721091483470006
+Table_EnterpriseRiskLedger,EntityName,Orders,ShipName,0.9690228912898065
+Table_EnterpriseRiskLedger,SourcePKID,Customers,CustomerID,0.9651995353502317
+Table_EnterpriseRiskLedger,SourcePKID,Orders,CustomerID,0.9614866684621263
+Table_EnterpriseRiskLedger,RiskID,Products,SupplierID,0.9534516822386826
+Table_EnterpriseRiskLedger,EntityName,Products,ProductName,0.947071664418011
+Table_EnterpriseRiskLedger,RiskID,Order Details,ProductID,0.9338313767343829
+Table_EnterpriseRiskLedger,RiskID,Products,UnitsInStock,0.9176946674495089
+Table_EnterpriseRiskLedger,RiskID,Orders,Freight,0.9046799655596879
+Table_EnterpriseRiskLedger,RiskID,Products,ReorderLevel,0.888388319643673
+Table_EnterpriseRiskLedger,RiskID,Order Details,Quantity,0.8564114255933106
+Table_EnterpriseRiskLedger,RiskID,Products,UnitPrice,0.8386985221571259
+Table_EnterpriseRiskLedger,RiskID,Order Details,UnitPrice,0.8145543136125776
+Table_EnterpriseRiskLedger,RiskID,Products,UnitsOnOrder,0.7544036072273367

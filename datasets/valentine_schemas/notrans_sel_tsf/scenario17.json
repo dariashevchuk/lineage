@@ -1,0 +1,209 @@
+[
+  {
+    "name": "##TempVeteranBuffer",
+    "kind": "temp",
+    "scenario": "notrans_sel_tsf/scenario17",
+    "columns": [
+      {
+        "name": "TempID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "FirstName",
+        "sql_type": "nvarchar",
+        "max_length": 10,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "LastName",
+        "sql_type": "nvarchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "HireDate",
+        "sql_type": "datetime",
+        "max_length": null,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "datetime64[ns]"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "Final_MilestoneAwards",
+    "kind": "table",
+    "scenario": "notrans_sel_tsf/scenario17",
+    "columns": [
+      {
+        "name": "ReportID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "FirstName",
+        "sql_type": "nvarchar",
+        "max_length": 10,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "LastName",
+        "sql_type": "nvarchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "OnboardingDate",
+        "sql_type": "datetime",
+        "max_length": null,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "datetime64[ns]"
+      },
+      {
+        "name": "AwardStatus",
+        "sql_type": "varchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "Table_London_Veterans",
+    "kind": "table",
+    "scenario": "notrans_sel_tsf/scenario17",
+    "columns": [
+      {
+        "name": "AwardID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "OriginalEmployeeID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "FirstName",
+        "sql_type": "nvarchar",
+        "max_length": 10,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "LastName",
+        "sql_type": "nvarchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "HireDate",
+        "sql_type": "datetime",
+        "max_length": null,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "datetime64[ns]"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  },
+  {
+    "name": "vw_VeteranEmployees",
+    "kind": "view",
+    "scenario": "notrans_sel_tsf/scenario17",
+    "columns": [
+      {
+        "name": "EmployeeID",
+        "sql_type": "int",
+        "max_length": null,
+        "precision": 10,
+        "scale": 0,
+        "nullable": false,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "FirstName",
+        "sql_type": "nvarchar",
+        "max_length": 10,
+        "precision": null,
+        "scale": null,
+        "nullable": false,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "LastName",
+        "sql_type": "nvarchar",
+        "max_length": 20,
+        "precision": null,
+        "scale": null,
+        "nullable": false,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "HireDate",
+        "sql_type": "datetime",
+        "max_length": null,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "datetime64[ns]"
+      },
+      {
+        "name": "City",
+        "sql_type": "nvarchar",
+        "max_length": 15,
+        "precision": null,
+        "scale": null,
+        "nullable": true,
+        "pandas_dtype": "string"
+      }
+    ],
+    "primary_key": [],
+    "foreign_keys": []
+  }
+]

@@ -1,0 +1,176 @@
+table_1,column_1,table_2,column_2,score
+Table_SupplierPenalties,QualityFee,##TempSupplierBuffer,QualityFee,1.0000001192092896
+Final_SupplierComplianceReport,ProductName,Table_SupplierPenalties,ProductName,1.0
+Final_SupplierComplianceReport,ProductName,##TempSupplierBuffer,ProductName,1.0
+Table_SupplierPenalties,ProductName,##TempSupplierBuffer,ProductName,1.0
+Table_SupplierPenalties,RestockingSurcharge,##TempSupplierBuffer,RestockingSurcharge,0.9999999701976776
+Final_SupplierComplianceReport,TotalQualityFees,Table_SupplierPenalties,QualityFee,0.9000001192092896
+Final_SupplierComplianceReport,TotalQualityFees,##TempSupplierBuffer,QualityFee,0.9000001192092896
+Final_SupplierComplianceReport,TotalRestockSurcharges,Table_SupplierPenalties,RestockingSurcharge,0.8999999701976776
+Final_SupplierComplianceReport,TotalRestockSurcharges,##TempSupplierBuffer,RestockingSurcharge,0.8999999701976776
+vw_SupplierQualityMetrics,SupplierID,Suppliers,SupplierID,0.7857142857142857
+vw_SupplierQualityMetrics,SupplierID,Products,SupplierID,0.7611111111111111
+vw_SupplierQualityMetrics,ProductName,Products,ProductName,0.6558646361033121
+vw_SupplierQualityMetrics,ProductID,Products,ProductID,0.6444444444444444
+vw_SupplierQualityMetrics,UnitsOnOrder,Products,UnitsOnOrder,0.6444444444444444
+Table_SupplierPenalties,RestockingSurcharge,vw_SupplierQualityMetrics,RestockingSurcharge,0.6219737934214729
+vw_SupplierQualityMetrics,RestockingSurcharge,##TempSupplierBuffer,RestockingSurcharge,0.6219737934214729
+Table_SupplierPenalties,QualityFee,vw_SupplierQualityMetrics,QualityFee,0.604125018630709
+vw_SupplierQualityMetrics,QualityFee,##TempSupplierBuffer,QualityFee,0.604125018630709
+vw_SupplierQualityMetrics,SupplierID,Territories,RegionID,0.5984848484848485
+vw_SupplierQualityMetrics,ProductID,Order Details,ProductID,0.5769990128331688
+Final_SupplierComplianceReport,ProductName,vw_SupplierQualityMetrics,ProductName,0.5714285714285714
+Table_SupplierPenalties,ProductName,vw_SupplierQualityMetrics,ProductName,0.5714285714285714
+Table_SupplierPenalties,UnitsOnOrder,vw_SupplierQualityMetrics,UnitsOnOrder,0.5714285714285714
+vw_SupplierQualityMetrics,ProductName,##TempSupplierBuffer,ProductName,0.5714285714285714
+vw_SupplierQualityMetrics,SupplierID,Orders,EmployeeID,0.5625741399762751
+Final_SupplierComplianceReport,TotalRestockSurcharges,vw_SupplierQualityMetrics,RestockingSurcharge,0.5219737934214729
+Final_SupplierComplianceReport,ProductName,Products,ProductName,0.5153489724183694
+Table_SupplierPenalties,ProductName,Products,ProductName,0.5153489724183694
+##TempSupplierBuffer,ProductName,Products,ProductName,0.5153489724183694
+Table_SupplierPenalties,UnitsOnOrder,Products,UnitsOnOrder,0.5128205128205128
+vw_SupplierQualityMetrics,SupplierID,Categories,CategoryID,0.5119047619047619
+Final_SupplierComplianceReport,TotalQualityFees,vw_SupplierQualityMetrics,QualityFee,0.504125018630709
+Final_SupplierComplianceReport,ReportID,Shippers,ShipperID,0.5
+Table_SupplierPenalties,PenaltyID,Shippers,ShipperID,0.5
+vw_SupplierQualityMetrics,SupplierID,Employees,EmployeeID,0.5
+##TempSupplierBuffer,TempID,Shippers,ShipperID,0.5
+vw_SupplierQualityMetrics,SupplierID,EmployeeTerritories,EmployeeID,0.4838709677419355
+Table_SupplierPenalties,OriginalProductID,vw_SupplierQualityMetrics,ProductID,0.4714285714285714
+vw_SupplierQualityMetrics,SupplierID,Region,RegionID,0.45588235294117646
+Final_SupplierComplianceReport,ReportID,Region,RegionID,0.45
+Table_SupplierPenalties,PenaltyID,Region,RegionID,0.45
+##TempSupplierBuffer,TempID,Region,RegionID,0.45
+Table_SupplierPenalties,PenaltyID,Territories,RegionID,0.4351851851851852
+Table_SupplierPenalties,OriginalProductID,Products,ProductID,0.41282051282051285
+vw_SupplierQualityMetrics,SupplierID,Shippers,ShipperID,0.40625
+Table_SupplierPenalties,OriginalProductID,Order Details,ProductID,0.40299700299700303
+##TempSupplierBuffer,TempID,Territories,RegionID,0.39814814814814814
+vw_SupplierQualityMetrics,ProductID,Shippers,ShipperID,0.375
+Final_SupplierComplianceReport,ReportID,Categories,CategoryID,0.3611111111111111
+Final_SupplierComplianceReport,ReportID,Territories,RegionID,0.3611111111111111
+Table_SupplierPenalties,PenaltyID,Categories,CategoryID,0.3611111111111111
+##TempSupplierBuffer,TempID,Categories,CategoryID,0.3611111111111111
+Table_SupplierPenalties,PenaltyID,vw_SupplierQualityMetrics,SupplierID,0.35714285714285715
+Final_SupplierComplianceReport,ReportID,Employees,EmployeeID,0.35
+Table_SupplierPenalties,PenaltyID,Employees,EmployeeID,0.35
+##TempSupplierBuffer,TempID,Employees,EmployeeID,0.35
+vw_SupplierQualityMetrics,ProductID,Orders,ShipVia,0.3457888493475682
+Final_SupplierComplianceReport,TotalRestockSurcharges,Employees,ReportsTo,0.343231353825993
+Final_SupplierComplianceReport,ReportID,Products,CategoryID,0.33974358974358976
+Table_SupplierPenalties,PenaltyID,Products,CategoryID,0.3333333333333333
+##TempSupplierBuffer,TempID,Products,CategoryID,0.3333333333333333
+##TempSupplierBuffer,TempID,EmployeeTerritories,EmployeeID,0.33
+Final_SupplierComplianceReport,ReportID,Orders,EmployeeID,0.3270156438026474
+Table_SupplierPenalties,PenaltyID,Orders,EmployeeID,0.32460890493381467
+Final_SupplierComplianceReport,ReportID,vw_SupplierQualityMetrics,ProductID,0.3214285714285714
+vw_SupplierQualityMetrics,ProductID,##TempSupplierBuffer,TempID,0.3214285714285714
+vw_SupplierQualityMetrics,SupplierID,##TempSupplierBuffer,TempID,0.3214285714285714
+Final_SupplierComplianceReport,TotalQualityFees,Employees,ReportsTo,0.315036611755689
+Final_SupplierComplianceReport,ProductName,Order Details,ProductID,0.3125
+##TempSupplierBuffer,ProductName,Order Details,ProductID,0.3125
+##TempSupplierBuffer,TempID,Orders,EmployeeID,0.3083634175691937
+Final_SupplierComplianceReport,ReportID,Employees,ReportsTo,0.3076923076923077
+Final_SupplierComplianceReport,ReportID,EmployeeTerritories,EmployeeID,0.3
+Final_SupplierComplianceReport,ReportID,Suppliers,SupplierID,0.2833333333333333
+Table_SupplierPenalties,PenaltyID,Suppliers,SupplierID,0.2833333333333333
+##TempSupplierBuffer,TempID,Suppliers,SupplierID,0.2833333333333333
+Table_SupplierPenalties,PenaltyID,EmployeeTerritories,EmployeeID,0.28
+vw_SupplierQualityMetrics,ProductName,Customers,ContactName,0.2571366091187184
+vw_SupplierQualityMetrics,RestockingSurcharge,Employees,ReportsTo,0.2543556803748721
+vw_SupplierQualityMetrics,ProductName,Suppliers,ContactName,0.253586165252186
+vw_SupplierQualityMetrics,ProductName,Customers,CompanyName,0.2526441943616821
+vw_SupplierQualityMetrics,ProductName,Orders,ShipName,0.25167981372573905
+Final_SupplierComplianceReport,ReportID,Table_SupplierPenalties,PenaltyID,0.25
+Final_SupplierComplianceReport,ReportID,##TempSupplierBuffer,TempID,0.25
+Final_SupplierComplianceReport,ProductName,Categories,CategoryName,0.25
+Final_SupplierComplianceReport,ReportID,Customers,CustomerID,0.25
+Final_SupplierComplianceReport,ProductName,Customers,CompanyName,0.25
+Final_SupplierComplianceReport,ProductName,Customers,ContactName,0.25
+Final_SupplierComplianceReport,ProductName,Employees,LastName,0.25
+Final_SupplierComplianceReport,ProductName,Employees,FirstName,0.25
+Final_SupplierComplianceReport,ReportID,Order Details,OrderID,0.25
+Final_SupplierComplianceReport,ProductName,Orders,ShipName,0.25
+Final_SupplierComplianceReport,ProductName,Shippers,CompanyName,0.25
+Final_SupplierComplianceReport,ProductName,Suppliers,CompanyName,0.25
+Final_SupplierComplianceReport,ProductName,Suppliers,ContactName,0.25
+Table_SupplierPenalties,PenaltyID,##TempSupplierBuffer,TempID,0.25
+Table_SupplierPenalties,ProductName,Categories,CategoryName,0.25
+Table_SupplierPenalties,PenaltyID,Customers,CustomerID,0.25
+Table_SupplierPenalties,ProductName,Customers,CompanyName,0.25
+Table_SupplierPenalties,ProductName,Customers,ContactName,0.25
+Table_SupplierPenalties,PenaltyID,EmployeeTerritories,TerritoryID,0.25
+Table_SupplierPenalties,ProductName,Employees,LastName,0.25
+Table_SupplierPenalties,ProductName,Employees,FirstName,0.25
+Table_SupplierPenalties,PenaltyID,Order Details,OrderID,0.25
+Table_SupplierPenalties,ProductName,Orders,ShipName,0.25
+Table_SupplierPenalties,ProductName,Shippers,CompanyName,0.25
+Table_SupplierPenalties,ProductName,Suppliers,CompanyName,0.25
+Table_SupplierPenalties,ProductName,Suppliers,ContactName,0.25
+vw_SupplierQualityMetrics,ProductName,Categories,CategoryName,0.25
+vw_SupplierQualityMetrics,ProductID,Customers,CustomerID,0.25
+vw_SupplierQualityMetrics,SupplierID,Customers,CustomerID,0.25
+vw_SupplierQualityMetrics,ProductName,Employees,LastName,0.25
+vw_SupplierQualityMetrics,ProductName,Employees,FirstName,0.25
+vw_SupplierQualityMetrics,ProductName,Shippers,CompanyName,0.25
+vw_SupplierQualityMetrics,ProductName,Suppliers,CompanyName,0.25
+##TempSupplierBuffer,ProductName,Categories,CategoryName,0.25
+##TempSupplierBuffer,TempID,Customers,CustomerID,0.25
+##TempSupplierBuffer,ProductName,Customers,CompanyName,0.25
+##TempSupplierBuffer,ProductName,Customers,ContactName,0.25
+##TempSupplierBuffer,ProductName,Employees,LastName,0.25
+##TempSupplierBuffer,ProductName,Employees,FirstName,0.25
+##TempSupplierBuffer,TempID,Order Details,OrderID,0.25
+##TempSupplierBuffer,ProductName,Orders,ShipName,0.25
+##TempSupplierBuffer,ProductName,Shippers,CompanyName,0.25
+##TempSupplierBuffer,ProductName,Suppliers,CompanyName,0.25
+##TempSupplierBuffer,ProductName,Suppliers,ContactName,0.25
+vw_SupplierQualityMetrics,RestockingSurcharge,Products,UnitsInStock,0.2372959878709581
+vw_SupplierQualityMetrics,RestockingSurcharge,Products,ReorderLevel,0.2308396683798896
+vw_SupplierQualityMetrics,UnitsOnOrder,Orders,OrderDate,0.22240518636975
+vw_SupplierQualityMetrics,UnitsOnOrder,Order Details,UnitPrice,0.2220826126392361
+Final_SupplierComplianceReport,TotalRestockSurcharges,Order Details,Discount,0.2105151318110429
+Table_SupplierPenalties,RestockingSurcharge,Order Details,Discount,0.2105151318110429
+##TempSupplierBuffer,RestockingSurcharge,Order Details,Discount,0.2105151318110429
+vw_SupplierQualityMetrics,RestockingSurcharge,Order Details,Discount,0.20943041944550855
+Table_SupplierPenalties,UnitsOnOrder,Order Details,UnitPrice,0.2
+Table_SupplierPenalties,UnitsOnOrder,Orders,OrderDate,0.2
+Final_SupplierComplianceReport,TotalRestockSurcharges,Products,UnitsOnOrder,0.19385518114536238
+##TempSupplierBuffer,RestockingSurcharge,Products,UnitsOnOrder,0.19385518114536238
+Table_SupplierPenalties,RestockingSurcharge,Employees,ReportsTo,0.18489802049265966
+vw_SupplierQualityMetrics,QualityFee,Order Details,Quantity,0.15729762028107908
+Table_SupplierPenalties,QualityFee,Order Details,Quantity,0.14560632694970357
+##TempSupplierBuffer,QualityFee,Order Details,Quantity,0.14560632694970357
+Table_SupplierPenalties,QualityFee,Customers,City,0.1
+Table_SupplierPenalties,QualityFee,Employees,City,0.1
+Table_SupplierPenalties,QualityFee,Suppliers,City,0.1
+vw_SupplierQualityMetrics,QualityFee,Customers,City,0.1
+vw_SupplierQualityMetrics,QualityFee,Suppliers,City,0.1
+##TempSupplierBuffer,QualityFee,Customers,City,0.1
+##TempSupplierBuffer,QualityFee,Employees,City,0.1
+##TempSupplierBuffer,QualityFee,Suppliers,City,0.1
+vw_SupplierQualityMetrics,RestockingSurcharge,Orders,RequiredDate,0.07641924827548532
+Table_SupplierPenalties,QualityFee,Orders,ShipCity,0.07142857142857142
+vw_SupplierQualityMetrics,QualityFee,Orders,ShipCity,0.07142857142857142
+##TempSupplierBuffer,QualityFee,Orders,ShipCity,0.07142857142857142
+vw_SupplierQualityMetrics,RestockingSurcharge,Customers,Address,0.06805089668377295
+Final_SupplierComplianceReport,TotalQualityFees,Customers,City,0.0625
+Final_SupplierComplianceReport,TotalQualityFees,Suppliers,City,0.0625
+Final_SupplierComplianceReport,AuditStatus,Customers,PostalCode,0.058823529411764705
+Final_SupplierComplianceReport,AuditStatus,Employees,PostalCode,0.058823529411764705
+Final_SupplierComplianceReport,AuditStatus,Suppliers,PostalCode,0.058823529411764705
+Final_SupplierComplianceReport,AuditStatus,Table_SupplierPenalties,UnitsOnOrder,0.05263157894736842
+Final_SupplierComplianceReport,AuditStatus,vw_SupplierQualityMetrics,UnitsOnOrder,0.05263157894736842
+Final_SupplierComplianceReport,TotalQualityFees,Orders,ShipCity,0.05
+Table_SupplierPenalties,RestockingSurcharge,Customers,Address,0.04932386810953909
+##TempSupplierBuffer,RestockingSurcharge,Customers,Address,0.04932386810953909
+Final_SupplierComplianceReport,AuditStatus,Orders,ShipPostalCode,0.047619047619047616
+Table_SupplierPenalties,RestockingSurcharge,Suppliers,Address,0.045454545454545456
+##TempSupplierBuffer,RestockingSurcharge,Suppliers,Address,0.045454545454545456
+Final_SupplierComplianceReport,TotalRestockSurcharges,Customers,Address,0.04386932265499364
+Final_SupplierComplianceReport,TotalRestockSurcharges,Suppliers,Address,0.04
+Table_SupplierPenalties,RestockingSurcharge,Orders,ShipAddress,0.03953247012296871
+##TempSupplierBuffer,RestockingSurcharge,Orders,ShipAddress,0.03953247012296871
+Final_SupplierComplianceReport,TotalRestockSurcharges,Orders,ShipAddress,0.0355536902821199
+Table_SupplierPenalties,UnitsOnOrder,Suppliers,PostalCode,0.03333333333333333
+vw_SupplierQualityMetrics,UnitsOnOrder,Suppliers,PostalCode,0.023809523809523808

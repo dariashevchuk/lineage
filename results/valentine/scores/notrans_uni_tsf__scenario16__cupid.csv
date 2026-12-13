@@ -1,0 +1,7 @@
+table_1,column_1,table_2,column_2,score
+Table_MonetaryAuditLedger,LedgerID,Products,ProductID,0.8294117647058824
+Table_MonetaryAuditLedger,SourceContext,Suppliers,HomePage,0.7669751301330249
+Table_MonetaryAuditLedger,LedgerID,Order Details,ProductID,0.7642796087158824
+Table_MonetaryAuditLedger,OriginalEntityID,Products,ProductID,0.7400000000000001
+Table_MonetaryAuditLedger,SourceContext,Employees,HomePhone,0.7375522155054947
+Table_MonetaryAuditLedger,SourceContext,Products,ProductName,0.7371040723981901

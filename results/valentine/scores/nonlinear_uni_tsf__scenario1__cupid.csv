@@ -1,0 +1,5 @@
+table_1,column_1,table_2,column_2,score
+Table_UnifiedMarketActivityLedger,EntityName,Shippers,CompanyName,0.7200000000000001
+Table_UnifiedMarketActivityLedger,SourceEntityID,Categories,CategoryID,0.7133333333333333
+Table_UnifiedMarketActivityLedger,SourceEntityID,Region,RegionID,0.7060606060606062
+Table_UnifiedMarketActivityLedger,SourceEntityID,Territories,RegionID,0.7060606060606062

@@ -1,0 +1,35 @@
+table_1,column_1,table_2,column_2,score
+Table_OrderFreightLedger,ShipperID,Territories,RegionID,1.0
+Table_OrderFreightLedger,FreightAuditID,Products,ProductID,1.0
+Table_OrderFreightLedger,FreightAuditID,Suppliers,SupplierID,1.0
+Table_OrderFreightLedger,ShipName,Orders,ShipName,0.9692862225573596
+Table_OrderFreightLedger,ShipName,Customers,CompanyName,0.9681557631319117
+Table_OrderFreightLedger,ShippedDate,Orders,ShippedDate,0.96651435469408
+Table_OrderFreightLedger,OrderID,Orders,OrderID,0.9662681502494408
+Table_OrderFreightLedger,ShippedDate,Orders,OrderDate,0.9661521592133102
+Table_OrderFreightLedger,FreightAuditID,Order Details,ProductID,0.9632089332414346
+Table_OrderFreightLedger,OrderID,Order Details,OrderID,0.9615078859584233
+Table_OrderFreightLedger,FreightAuditID,Products,SupplierID,0.9534516822386826
+Table_OrderFreightLedger,ShippedDate,Orders,RequiredDate,0.9523392312363835
+Table_OrderFreightLedger,FreightAuditID,Orders,Freight,0.9118868786530063
+Table_OrderFreightLedger,FreightAuditID,Products,ReorderLevel,0.8893288784392382
+Table_OrderFreightLedger,FreightAuditID,Products,UnitsInStock,0.8723410726341699
+Table_OrderFreightLedger,ShipperCompany,Shippers,CompanyName,0.8
+Table_OrderFreightLedger,ShipperID,Shippers,ShipperID,0.8
+Table_OrderFreightLedger,FreightAuditID,Order Details,Quantity,0.7855331496494351
+Table_OrderFreightLedger,Freight,Orders,Freight,0.7816653381907245
+Table_OrderFreightLedger,FreightAuditID,Products,UnitPrice,0.7814380507073262
+Table_OrderFreightLedger,Freight,Order Details,ProductID,0.7800181165500131
+Table_OrderFreightLedger,FreightAuditID,Order Details,UnitPrice,0.7623276926921865
+Table_OrderFreightLedger,Freight,Products,ProductID,0.7617178324034269
+Table_OrderFreightLedger,ShipperID,Region,RegionID,0.7500000000001875
+Table_OrderFreightLedger,Freight,Products,UnitsInStock,0.7477247099610212
+Table_OrderFreightLedger,ShipperID,Orders,ShipVia,0.7128134661628612
+Table_OrderFreightLedger,FreightAuditID,Products,UnitsOnOrder,0.6943377241127909
+Table_OrderFreightLedger,Freight,Order Details,Quantity,0.6712120720151595
+Table_OrderFreightLedger,Freight,Products,UnitPrice,0.6694995340967465
+Table_OrderFreightLedger,Freight,Order Details,UnitPrice,0.6609789970162397
+Table_OrderFreightLedger,Freight,Products,UnitsOnOrder,0.5953612206238004
+Table_OrderFreightLedger,Freight,Products,ReorderLevel,0.0
+Table_OrderFreightLedger,Freight,Products,SupplierID,0.0
+Table_OrderFreightLedger,Freight,Suppliers,SupplierID,0.0

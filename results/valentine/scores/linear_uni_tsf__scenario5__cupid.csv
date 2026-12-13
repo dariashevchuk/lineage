@@ -1,0 +1,7 @@
+table_1,column_1,table_2,column_2,score
+Table_InfrastructureMaintenanceLedger,MaintenanceID,Orders,OrderID,0.8
+Table_InfrastructureMaintenanceLedger,MaintenanceID,Order Details,OrderID,0.73486784401
+Table_InfrastructureMaintenanceLedger,MaintenanceID,EmployeeTerritories,TerritoryID,0.725
+Table_InfrastructureMaintenanceLedger,AssetName,Suppliers,CompanyName,0.7200000000000001
+Table_InfrastructureMaintenanceLedger,AssetName,Suppliers,ContactName,0.7142857142857143
+Table_InfrastructureMaintenanceLedger,MaintenanceID,Region,RegionID,0.7133333333333333

@@ -1,0 +1,165 @@
+table_1,column_1,table_2,column_2,score
+Table_GrainsCatalogPricing,SuggestedRetailPrice,##TempPricingBuffer,SuggestedRetailPrice,1.0
+Table_GrainsCatalogPricing,MaxDiscountAmount,##TempPricingBuffer,MaxDiscountAmount,1.0
+vw_CatalogPricingStrategy,CategoryID,Categories,CategoryID,1.0
+vw_CatalogPricingStrategy,ProductID,Order Details,ProductID,1.0
+vw_CatalogPricingStrategy,ProductID,Products,ProductID,1.0
+vw_CatalogPricingStrategy,ProductName,Products,ProductName,1.0
+vw_CatalogPricingStrategy,CategoryID,Products,CategoryID,1.0
+vw_CatalogPricingStrategy,UnitPrice,Products,UnitPrice,1.0
+Final_RetailStrategyReport,ProductName,Table_GrainsCatalogPricing,ProductName,0.999999965940203
+Final_RetailStrategyReport,ProductName,##TempPricingBuffer,ProductName,0.999999965940203
+Table_GrainsCatalogPricing,ProductName,##TempPricingBuffer,ProductName,0.999999965940203
+vw_CatalogPricingStrategy,UnitPrice,Order Details,UnitPrice,0.8890335876408173
+Final_RetailStrategyReport,TargetRetailPrice,Table_GrainsCatalogPricing,SuggestedRetailPrice,0.8333333333333333
+Final_RetailStrategyReport,TargetRetailPrice,##TempPricingBuffer,SuggestedRetailPrice,0.8333333333333333
+Table_GrainsCatalogPricing,MaxDiscountAmount,vw_CatalogPricingStrategy,MaxDiscountAmount,0.7590408552260626
+vw_CatalogPricingStrategy,MaxDiscountAmount,##TempPricingBuffer,MaxDiscountAmount,0.7590408552260626
+vw_CatalogPricingStrategy,CategoryID,Employees,EmployeeID,0.7441860465116279
+Table_GrainsCatalogPricing,UnitPrice,vw_CatalogPricingStrategy,UnitPrice,0.7376243046351841
+Table_GrainsCatalogPricing,UnitPrice,Products,UnitPrice,0.7376243046351841
+vw_CatalogPricingStrategy,CategoryID,Orders,EmployeeID,0.7262954796030872
+Table_GrainsCatalogPricing,CatalogID,Territories,RegionID,0.725
+vw_CatalogPricingStrategy,CategoryID,EmployeeTerritories,EmployeeID,0.7222222222222222
+Table_GrainsCatalogPricing,CatalogID,Categories,CategoryID,0.7166666666666667
+vw_CatalogPricingStrategy,ProductID,Orders,EmployeeID,0.7125137816979052
+Final_RetailStrategyReport,ApprovedDiscount,Table_GrainsCatalogPricing,MaxDiscountAmount,0.7068965517241379
+Final_RetailStrategyReport,ApprovedDiscount,##TempPricingBuffer,MaxDiscountAmount,0.7068965517241379
+Table_GrainsCatalogPricing,SuggestedRetailPrice,vw_CatalogPricingStrategy,SuggestedRetailPrice,0.6875469230470204
+vw_CatalogPricingStrategy,SuggestedRetailPrice,##TempPricingBuffer,SuggestedRetailPrice,0.6875469230470204
+Table_GrainsCatalogPricing,CatalogID,Employees,EmployeeID,0.6875
+Table_GrainsCatalogPricing,CatalogID,vw_CatalogPricingStrategy,CategoryID,0.6785714285714286
+Table_GrainsCatalogPricing,CatalogID,Products,CategoryID,0.6785714285714286
+Table_GrainsCatalogPricing,CatalogID,Orders,EmployeeID,0.6621863799283154
+Table_GrainsCatalogPricing,CatalogID,EmployeeTerritories,EmployeeID,0.6517857142857143
+vw_CatalogPricingStrategy,CategoryID,Suppliers,SupplierID,0.6509433962264151
+Table_GrainsCatalogPricing,UnitPrice,Order Details,UnitPrice,0.6474993496452566
+vw_CatalogPricingStrategy,CategoryID,Territories,RegionID,0.6346153846153846
+Table_GrainsCatalogPricing,CatalogID,Region,RegionID,0.6136363636363636
+Final_RetailStrategyReport,ProductName,vw_CatalogPricingStrategy,ProductName,0.588771158740634
+Final_RetailStrategyReport,ProductName,Products,ProductName,0.588771158740634
+Table_GrainsCatalogPricing,ProductName,vw_CatalogPricingStrategy,ProductName,0.588771158740634
+Table_GrainsCatalogPricing,ProductName,Products,ProductName,0.588771158740634
+vw_CatalogPricingStrategy,ProductName,##TempPricingBuffer,ProductName,0.588771158740634
+##TempPricingBuffer,ProductName,Products,ProductName,0.588771158740634
+vw_CatalogPricingStrategy,CategoryID,Region,RegionID,0.5648148148148149
+Table_GrainsCatalogPricing,CatalogID,Shippers,ShipperID,0.55
+Final_RetailStrategyReport,TargetRetailPrice,vw_CatalogPricingStrategy,SuggestedRetailPrice,0.5208802563803536
+vw_CatalogPricingStrategy,CategoryID,Shippers,ShipperID,0.5
+vw_CatalogPricingStrategy,MaxDiscountAmount,Order Details,Discount,0.4952470636253949
+Table_GrainsCatalogPricing,OriginalProductID,vw_CatalogPricingStrategy,ProductID,0.48333333333333334
+Table_GrainsCatalogPricing,OriginalProductID,Products,ProductID,0.48333333333333334
+Final_RetailStrategyReport,ApprovedDiscount,vw_CatalogPricingStrategy,MaxDiscountAmount,0.4659374069502005
+Table_GrainsCatalogPricing,OriginalProductID,Order Details,ProductID,0.44816285998013905
+Final_RetailStrategyReport,ReportID,Suppliers,SupplierID,0.4444444444444444
+Table_GrainsCatalogPricing,CatalogID,Suppliers,SupplierID,0.4444444444444444
+##TempPricingBuffer,TempID,Suppliers,SupplierID,0.4444444444444444
+##TempPricingBuffer,TempID,Products,SupplierID,0.40476190476190477
+Final_RetailStrategyReport,ReportID,Products,SupplierID,0.39880952380952384
+##TempPricingBuffer,TempID,Employees,EmployeeID,0.3749999925494194
+##TempPricingBuffer,TempID,EmployeeTerritories,EmployeeID,0.3660714275070599
+##TempPricingBuffer,TempID,Orders,EmployeeID,0.3390083631306994
+Final_RetailStrategyReport,TargetRetailPrice,Order Details,UnitPrice,0.33466196240119217
+##TempPricingBuffer,SuggestedRetailPrice,Order Details,UnitPrice,0.33466196240119217
+Final_RetailStrategyReport,ReportID,vw_CatalogPricingStrategy,ProductID,0.3333333333333333
+Final_RetailStrategyReport,ApprovedDiscount,Order Details,Discount,0.3333333333333333
+vw_CatalogPricingStrategy,ProductID,##TempPricingBuffer,TempID,0.3333333333333333
+Final_RetailStrategyReport,ApprovedDiscount,Orders,ShipVia,0.33307922641293836
+##TempPricingBuffer,MaxDiscountAmount,Orders,ShipVia,0.33307922641293836
+vw_CatalogPricingStrategy,CategoryID,##TempPricingBuffer,TempID,0.3273809403181076
+Final_RetailStrategyReport,ApprovedDiscount,Territories,RegionID,0.3222180724143982
+##TempPricingBuffer,MaxDiscountAmount,Territories,RegionID,0.3222180724143982
+##TempPricingBuffer,TempID,Categories,CategoryID,0.3166666587193807
+Final_RetailStrategyReport,ProductName,Order Details,ProductID,0.3125
+##TempPricingBuffer,ProductName,Order Details,ProductID,0.3125
+Final_RetailStrategyReport,ReportID,Employees,ReportsTo,0.3076923076923077
+Final_RetailStrategyReport,ReportID,Order Details,ProductID,0.30114200595829194
+Final_RetailStrategyReport,ApprovedDiscount,Categories,CategoryID,0.2955244859059652
+##TempPricingBuffer,MaxDiscountAmount,Categories,CategoryID,0.2955244859059652
+vw_CatalogPricingStrategy,ProductName,Suppliers,CompanyName,0.29504202896693965
+Final_RetailStrategyReport,TargetRetailPrice,Products,UnitPrice,0.28823808034261067
+##TempPricingBuffer,SuggestedRetailPrice,Products,UnitPrice,0.28823808034261067
+##TempPricingBuffer,TempID,Order Details,ProductID,0.2882323733862959
+Table_GrainsCatalogPricing,MaxDiscountAmount,Order Details,Discount,0.2857142857142857
+##TempPricingBuffer,MaxDiscountAmount,Order Details,Discount,0.2857142857142857
+Final_RetailStrategyReport,ApprovedDiscount,Products,CategoryID,0.2816651236443293
+##TempPricingBuffer,MaxDiscountAmount,Products,CategoryID,0.2816651236443293
+Final_RetailStrategyReport,ApprovedDiscount,Employees,EmployeeID,0.27705420553684235
+Final_RetailStrategyReport,ProductName,Suppliers,CompanyName,0.2645525650845634
+Table_GrainsCatalogPricing,ProductName,Suppliers,CompanyName,0.2645525650845634
+##TempPricingBuffer,ProductName,Suppliers,CompanyName,0.2645525650845634
+vw_CatalogPricingStrategy,ProductName,Orders,ShipName,0.2621219044483483
+vw_CatalogPricingStrategy,ProductName,Customers,CompanyName,0.26103610332523075
+Final_RetailStrategyReport,ApprovedDiscount,EmployeeTerritories,EmployeeID,0.2601144696984972
+vw_CatalogPricingStrategy,ProductName,Customers,ContactName,0.2579929952820142
+Final_RetailStrategyReport,ApprovedDiscount,Region,RegionID,0.25760198723186145
+##TempPricingBuffer,MaxDiscountAmount,Region,RegionID,0.25760198723186145
+vw_CatalogPricingStrategy,ProductName,Suppliers,ContactName,0.2573402782656112
+Final_RetailStrategyReport,ProductName,Suppliers,ContactName,0.2544524359206359
+Table_GrainsCatalogPricing,ProductName,Suppliers,ContactName,0.2544524359206359
+##TempPricingBuffer,ProductName,Suppliers,ContactName,0.2544524359206359
+Final_RetailStrategyReport,ProductName,Customers,CompanyName,0.2529895293469332
+Table_GrainsCatalogPricing,ProductName,Customers,CompanyName,0.2529895293469332
+##TempPricingBuffer,ProductName,Customers,CompanyName,0.2529895293469332
+Final_RetailStrategyReport,ProductName,Orders,ShipName,0.2518025073028095
+Table_GrainsCatalogPricing,ProductName,Orders,ShipName,0.2518025073028095
+##TempPricingBuffer,ProductName,Orders,ShipName,0.2518025073028095
+Final_RetailStrategyReport,ReportID,##TempPricingBuffer,TempID,0.25
+Final_RetailStrategyReport,ProductName,Categories,CategoryName,0.25
+Final_RetailStrategyReport,ReportID,Customers,CustomerID,0.25
+Final_RetailStrategyReport,ProductName,Customers,ContactName,0.25
+Final_RetailStrategyReport,ReportID,EmployeeTerritories,EmployeeID,0.25
+Final_RetailStrategyReport,ReportID,EmployeeTerritories,TerritoryID,0.25
+Final_RetailStrategyReport,ProductName,Employees,LastName,0.25
+Final_RetailStrategyReport,ProductName,Employees,FirstName,0.25
+Final_RetailStrategyReport,ReportID,Orders,OrderID,0.25
+Final_RetailStrategyReport,ReportID,Orders,CustomerID,0.25
+Final_RetailStrategyReport,ReportID,Orders,EmployeeID,0.25
+Final_RetailStrategyReport,ReportID,Region,RegionID,0.25
+Final_RetailStrategyReport,ReportID,Shippers,ShipperID,0.25
+Final_RetailStrategyReport,ProductName,Shippers,CompanyName,0.25
+Final_RetailStrategyReport,ReportID,Territories,TerritoryID,0.25
+Table_GrainsCatalogPricing,ProductName,Categories,CategoryName,0.25
+Table_GrainsCatalogPricing,CatalogID,Customers,CustomerID,0.25
+Table_GrainsCatalogPricing,ProductName,Customers,ContactName,0.25
+Table_GrainsCatalogPricing,ProductName,Employees,LastName,0.25
+Table_GrainsCatalogPricing,ProductName,Employees,FirstName,0.25
+Table_GrainsCatalogPricing,CatalogID,Order Details,OrderID,0.25
+Table_GrainsCatalogPricing,ProductName,Shippers,CompanyName,0.25
+vw_CatalogPricingStrategy,ProductID,Customers,CustomerID,0.25
+vw_CatalogPricingStrategy,CategoryID,Customers,CustomerID,0.25
+vw_CatalogPricingStrategy,ProductName,Employees,LastName,0.25
+vw_CatalogPricingStrategy,ProductName,Employees,FirstName,0.25
+vw_CatalogPricingStrategy,ProductName,Shippers,CompanyName,0.25
+##TempPricingBuffer,ProductName,Categories,CategoryName,0.25
+##TempPricingBuffer,TempID,Customers,CustomerID,0.25
+##TempPricingBuffer,ProductName,Customers,ContactName,0.25
+##TempPricingBuffer,ProductName,Employees,LastName,0.25
+##TempPricingBuffer,ProductName,Employees,FirstName,0.25
+##TempPricingBuffer,TempID,Order Details,OrderID,0.25
+##TempPricingBuffer,TempID,Region,RegionID,0.25
+##TempPricingBuffer,TempID,Shippers,ShipperID,0.25
+##TempPricingBuffer,ProductName,Shippers,CompanyName,0.25
+##TempPricingBuffer,TempID,Territories,TerritoryID,0.25
+Final_RetailStrategyReport,ApprovedDiscount,Shippers,ShipperID,0.21714147329330444
+##TempPricingBuffer,MaxDiscountAmount,Shippers,ShipperID,0.21714147329330444
+Final_RetailStrategyReport,ApprovedDiscount,Customers,Country,0.15789473684210525
+Final_RetailStrategyReport,ApprovedDiscount,Suppliers,Country,0.15789473684210525
+Table_GrainsCatalogPricing,MaxDiscountAmount,Customers,Country,0.15
+Table_GrainsCatalogPricing,MaxDiscountAmount,Suppliers,Country,0.15
+vw_CatalogPricingStrategy,MaxDiscountAmount,Customers,Country,0.15
+##TempPricingBuffer,MaxDiscountAmount,Customers,Country,0.15
+##TempPricingBuffer,MaxDiscountAmount,Suppliers,Country,0.15
+vw_CatalogPricingStrategy,UnitPrice,Employees,ReportsTo,0.1400131534127628
+vw_CatalogPricingStrategy,SuggestedRetailPrice,Customers,Address,0.13007008930664377
+vw_CatalogPricingStrategy,SuggestedRetailPrice,Customers,Fax,0.1114541765761702
+vw_CatalogPricingStrategy,UnitPrice,Customers,Fax,0.09775783917675279
+vw_CatalogPricingStrategy,UnitPrice,Customers,Phone,0.09356510071527391
+Table_GrainsCatalogPricing,SuggestedRetailPrice,Customers,Address,0.07511701817626751
+##TempPricingBuffer,SuggestedRetailPrice,Customers,Address,0.07511701817626751
+Final_RetailStrategyReport,StrategyStatus,Employees,BirthDate,0.05263157894736842
+Final_RetailStrategyReport,StrategyStatus,Customers,PostalCode,0.05
+Final_RetailStrategyReport,StrategyStatus,Employees,PostalCode,0.05
+Final_RetailStrategyReport,StrategyStatus,Suppliers,PostalCode,0.05
+Final_RetailStrategyReport,TargetRetailPrice,Customers,Fax,0.04143657182392321
+Table_GrainsCatalogPricing,UnitPrice,Customers,Phone,0.028722390836598923

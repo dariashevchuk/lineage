@@ -1,0 +1,51 @@
+table_1,column_1,table_2,column_2,score
+Final_PayrollPayouts,EmployeeID,EmployeeTerritories,EmployeeID,0.9
+Final_PayrollPayouts,EmployeeID,Employees,EmployeeID,0.9
+Final_PayrollPayouts,EmployeeID,Orders,EmployeeID,0.9
+Final_PayrollPayouts,EmployeeID,Table_USCommissions,EmployeeID,0.8656100000000001
+Final_PayrollPayouts,EmployeeID,##TempCommissionBuffer,EmployeeID,0.8531441000000001
+Final_PayrollPayouts,EmployeeID,vw_AgentCommissions,EmployeeID,0.8430467210000001
+Table_USCommissions,EmployeeID,vw_AgentCommissions,EmployeeID,0.8282429536481001
+Table_USCommissions,BaseCommission,vw_AgentCommissions,BaseCommission,0.8282429536481001
+Table_USCommissions,DeliveryBonus,vw_AgentCommissions,DeliveryBonus,0.8282429536481001
+Table_USCommissions,EmployeeID,EmployeeTerritories,EmployeeID,0.8282429536481001
+Table_USCommissions,EmployeeID,Employees,EmployeeID,0.822876792454961
+Final_PayrollPayouts,ReportID,Orders,OrderID,0.8200000000000001
+Table_USCommissions,EmployeeID,##TempCommissionBuffer,EmployeeID,0.8150094635296999
+Table_USCommissions,BaseCommission,##TempCommissionBuffer,BaseCommission,0.8150094635296999
+Table_USCommissions,DeliveryBonus,##TempCommissionBuffer,DeliveryBonus,0.8150094635296999
+Table_USCommissions,EmployeeID,Orders,EmployeeID,0.8150094635296999
+vw_AgentCommissions,EmployeeID,EmployeeTerritories,EmployeeID,0.8150094635296999
+vw_AgentCommissions,EmployeeID,Employees,EmployeeID,0.8109418989131513
+vw_AgentCommissions,OrderID,Order Details,OrderID,0.8079766443076873
+vw_AgentCommissions,EmployeeID,##TempCommissionBuffer,EmployeeID,0.8058149737003041
+vw_AgentCommissions,BaseCommission,##TempCommissionBuffer,BaseCommission,0.8058149737003041
+vw_AgentCommissions,DeliveryBonus,##TempCommissionBuffer,DeliveryBonus,0.8058149737003041
+vw_AgentCommissions,OrderID,Orders,OrderID,0.8058149737003041
+vw_AgentCommissions,EmployeeID,Orders,EmployeeID,0.8058149737003041
+vw_AgentCommissions,CustomerID,Orders,CustomerID,0.8058149737003041
+vw_AgentCommissions,Freight,Orders,Freight,0.8058149737003041
+##TempCommissionBuffer,EmployeeID,Employees,EmployeeID,0.8052334763302736
+vw_AgentCommissions,CustomerID,Customers,CustomerID,0.8042391158275217
+##TempCommissionBuffer,EmployeeID,Orders,EmployeeID,0.8022528399544939
+##TempCommissionBuffer,EmployeeID,EmployeeTerritories,EmployeeID,0.8006362685441136
+Table_USCommissions,CommissionID,vw_AgentCommissions,OrderID,0.7974737228788693
+Final_PayrollPayouts,ReportID,Table_USCommissions,CommissionID,0.7856100000000001
+Table_USCommissions,CommissionID,Orders,OrderID,0.7842402327604692
+Table_USCommissions,CommissionID,Order Details,OrderID,0.7726644530510618
+Final_PayrollPayouts,ReportID,vw_AgentCommissions,OrderID,0.7630467210000001
+Final_PayrollPayouts,EmployeeID,Suppliers,SupplierID,0.7526315789473684
+Table_USCommissions,EmployeeID,Suppliers,SupplierID,0.7526315789473684
+Final_PayrollPayouts,ReportID,EmployeeTerritories,TerritoryID,0.75
+Table_USCommissions,OriginalOrderID,vw_AgentCommissions,OrderID,0.7482429536481001
+Final_PayrollPayouts,ReportID,Region,RegionID,0.74
+Final_PayrollPayouts,ReportID,Order Details,OrderID,0.7385302018885185
+Final_PayrollPayouts,EmployeeID,EmployeeTerritories,TerritoryID,0.7357142857142858
+Table_USCommissions,OriginalOrderID,Orders,OrderID,0.7350094635297
+Final_PayrollPayouts,EmployeeID,Region,RegionID,0.7256410256410256
+Table_USCommissions,OriginalOrderID,Order Details,OrderID,0.7234336838202926
+Final_PayrollPayouts,ReportID,Table_USCommissions,OriginalOrderID,0.7216100000000001
+Final_PayrollPayouts,EmployeeID,##TempCommissionBuffer,TempID,0.7198107666666667
+Final_PayrollPayouts,PaymentStatus,Employees,LastName,0.7095238095238096
+Final_PayrollPayouts,PaymentStatus,Customers,ContactTitle,0.7000000000000001
+Final_PayrollPayouts,PaymentStatus,Suppliers,ContactTitle,0.7000000000000001

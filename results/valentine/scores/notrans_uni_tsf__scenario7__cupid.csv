@@ -1,0 +1,7 @@
+table_1,column_1,table_2,column_2,score
+Table_GlobalSearchIndex,SearchID,Order Details,OrderID,0.7548678440100001
+Table_GlobalSearchIndex,SearchID,Orders,OrderID,0.7482429536481001
+Table_GlobalSearchIndex,OriginalEntityID,Products,ProductID,0.7400000000000001
+Table_GlobalSearchIndex,SearchID,Products,CategoryID,0.7177777777777777
+Table_GlobalSearchIndex,SearchID,EmployeeTerritories,TerritoryID,0.7142552111111111
+Table_GlobalSearchIndex,SearchID,Products,ProductID,0.7111111111111111

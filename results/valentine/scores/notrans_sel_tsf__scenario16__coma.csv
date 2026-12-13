@@ -1,0 +1,30 @@
+table_1,column_1,table_2,column_2,score
+vw_BudgetProducts,CategoryID,Categories,CategoryID,0.9473684210526316
+vw_BudgetProducts,CategoryID,Products,CategoryID,0.9034090909090908
+vw_BudgetProducts,UnitPrice,Products,UnitPrice,0.7246686978773638
+vw_BudgetProducts,UnitPrice,Order Details,UnitPrice,0.7015434438703558
+vw_BudgetProducts,CategoryID,Employees,EmployeeID,0.675
+vw_BudgetProducts,ProductName,Products,ProductName,0.6269372484900735
+vw_BudgetProducts,ProductID,Products,ProductID,0.625
+vw_BudgetProducts,CategoryID,Orders,EmployeeID,0.6245541022592151
+vw_BudgetProducts,ProductID,Order Details,ProductID,0.5865479723046488
+vw_BudgetProducts,CategoryID,Territories,RegionID,0.5859375
+vw_BudgetProducts,CategoryID,EmployeeTerritories,EmployeeID,0.55
+vw_BudgetProducts,CategoryID,Region,RegionID,0.5166666666666666
+vw_BudgetProducts,CategoryID,Shippers,ShipperID,0.4642857015132904
+vw_BudgetProducts,CategoryID,Suppliers,SupplierID,0.4625
+vw_BudgetProducts,ProductName,Suppliers,CompanyName,0.2811410829424858
+vw_BudgetProducts,ProductID,Customers,CustomerID,0.25
+vw_BudgetProducts,ProductName,Customers,CompanyName,0.25
+vw_BudgetProducts,ProductName,Customers,ContactName,0.25
+vw_BudgetProducts,CategoryID,Customers,CustomerID,0.25
+vw_BudgetProducts,ProductID,EmployeeTerritories,TerritoryID,0.25
+vw_BudgetProducts,ProductName,Employees,LastName,0.25
+vw_BudgetProducts,ProductName,Employees,FirstName,0.25
+vw_BudgetProducts,CategoryID,Order Details,OrderID,0.25
+vw_BudgetProducts,ProductID,Orders,OrderID,0.25
+vw_BudgetProducts,ProductID,Orders,CustomerID,0.25
+vw_BudgetProducts,ProductName,Orders,ShipName,0.25
+vw_BudgetProducts,ProductName,Shippers,CompanyName,0.25
+vw_BudgetProducts,ProductName,Suppliers,ContactName,0.25
+vw_BudgetProducts,ProductID,Territories,TerritoryID,0.25

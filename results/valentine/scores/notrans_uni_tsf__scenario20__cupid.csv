@@ -1,0 +1,13 @@
+table_1,column_1,table_2,column_2,score
+Table_TemporalAuditLedger,AuditLineID,Products,ProductID,0.7786666666666668
+Table_TemporalAuditLedger,SystemRecordID,Products,ProductID,0.762857142857143
+Table_TemporalAuditLedger,SystemRecordID,Products,CategoryID,0.7601680672268909
+Table_TemporalAuditLedger,AuditLineID,Order Details,OrderID,0.7282011773433335
+Table_TemporalAuditLedger,SystemRecordID,Categories,CategoryID,0.725778067226891
+Table_TemporalAuditLedger,AuditLineID,Orders,OrderID,0.7215762869814335
+Table_TemporalAuditLedger,SystemRecordID,Region,RegionID,0.7194825828408995
+Table_TemporalAuditLedger,AuditLineID,Order Details,ProductID,0.7135345106766668
+Table_TemporalAuditLedger,SystemRecordID,Territories,RegionID,0.7108000899742172
+Table_TemporalAuditLedger,SystemRecordID,Products,SupplierID,0.7095798319327732
+Table_TemporalAuditLedger,SystemRecordID,Suppliers,SupplierID,0.7095798319327732
+Table_TemporalAuditLedger,SystemRecordID,EmployeeTerritories,TerritoryID,0.7074298142857144

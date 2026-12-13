@@ -1,0 +1,54 @@
+table_1,column_1,table_2,column_2,score
+Final_LogisticsActionReport,DateLogged,##TempQueueBuffer,OrderDate,1.0
+Table_UnitedPackage_Queue,OrderDate,##TempQueueBuffer,OrderDate,1.0
+Final_LogisticsActionReport,DateLogged,Table_UnitedPackage_Queue,OrderDate,1.0
+Final_LogisticsActionReport,CustomerID,##TempQueueBuffer,CustomerID,1.0
+Table_UnitedPackage_Queue,CustomerID,##TempQueueBuffer,CustomerID,1.0
+Final_LogisticsActionReport,CustomerID,Table_UnitedPackage_Queue,CustomerID,1.0
+Table_UnitedPackage_Queue,QueueID,Categories,CategoryID,1.0
+Table_UnitedPackage_Queue,QueueID,Employees,EmployeeID,1.0
+##TempQueueBuffer,TempID,Products,ProductID,1.0
+##TempQueueBuffer,TempID,Suppliers,SupplierID,1.0
+Final_LogisticsActionReport,ReportID,Products,ProductID,1.0
+Final_LogisticsActionReport,ReportID,Order Details,ProductID,0.9719006128231046
+##TempQueueBuffer,TempID,Orders,Freight,0.96656364147215
+##TempQueueBuffer,TempID,Products,UnitPrice,0.9630132996791941
+##TempQueueBuffer,TempID,Products,SupplierID,0.9626204668259145
+Final_LogisticsActionReport,ReportID,Order Details,UnitPrice,0.9537742964370435
+##TempQueueBuffer,TempID,Order Details,UnitPrice,0.9518124024677107
+##TempQueueBuffer,TempID,Order Details,ProductID,0.9517723739701003
+vw_PendingOrders,ShipVia,Orders,ShipVia,0.9501951634356312
+vw_PendingOrders,CustomerID,Customers,CustomerID,0.9474685998281885
+vw_PendingOrders,CustomerID,Orders,CustomerID,0.9454044075754182
+Table_UnitedPackage_Queue,QueueID,EmployeeTerritories,EmployeeID,0.9412035487113748
+Table_UnitedPackage_Queue,QueueID,Products,CategoryID,0.9409214092142512
+vw_PendingOrders,ShipVia,Region,RegionID,0.9403533321670521
+Table_UnitedPackage_Queue,QueueID,Orders,EmployeeID,0.9388067545641244
+Final_LogisticsActionReport,ReportID,Orders,Freight,0.9349652190899853
+##TempQueueBuffer,TempID,Order Details,Quantity,0.9339947943319673
+Final_LogisticsActionReport,ReportID,Products,UnitPrice,0.929066314747765
+Final_LogisticsActionReport,ReportID,Products,UnitsInStock,0.9277042942562058
+##TempQueueBuffer,TempID,Products,UnitsInStock,0.925524222704266
+Table_UnitedPackage_Queue,OriginalOrderID,vw_PendingOrders,OrderID,0.9171609410449667
+Final_LogisticsActionReport,ReportID,Order Details,Quantity,0.9144304273983846
+Table_UnitedPackage_Queue,CustomerID,Orders,CustomerID,0.9129708463089937
+vw_PendingOrders,OrderDate,##TempQueueBuffer,OrderDate,0.9126380437228747
+Final_LogisticsActionReport,DateLogged,vw_PendingOrders,OrderDate,0.9126380437228747
+Table_UnitedPackage_Queue,OrderDate,vw_PendingOrders,OrderDate,0.9126380437228747
+vw_PendingOrders,CustomerID,##TempQueueBuffer,CustomerID,0.9074626865667742
+Final_LogisticsActionReport,CustomerID,vw_PendingOrders,CustomerID,0.9074626865667742
+Table_UnitedPackage_Queue,CustomerID,vw_PendingOrders,CustomerID,0.9074626865667742
+Final_LogisticsActionReport,CustomerID,Customers,CustomerID,0.9023712881861123
+Table_UnitedPackage_Queue,CustomerID,Customers,CustomerID,0.9023712881861123
+vw_PendingOrders,ShipVia,Shippers,ShipperID,0.8955223880594342
+vw_PendingOrders,ShipVia,Territories,RegionID,0.8899128897869958
+Final_LogisticsActionReport,ReportID,Products,ReorderLevel,0.8845888044229441
+##TempQueueBuffer,TempID,Products,ReorderLevel,0.8810707456978104
+##TempQueueBuffer,CustomerID,Orders,CustomerID,0.8792315882267973
+Final_LogisticsActionReport,CustomerID,Orders,CustomerID,0.8792315882267973
+Final_LogisticsActionReport,ReportID,Suppliers,SupplierID,0.8693121179777493
+##TempQueueBuffer,CustomerID,Customers,CustomerID,0.8628751805681288
+Final_LogisticsActionReport,ReportID,Products,SupplierID,0.84007875738374
+Final_LogisticsActionReport,ReportID,Products,UnitsOnOrder,0.7632677400119261
+##TempQueueBuffer,TempID,Products,UnitsOnOrder,0.7293447293447294
+Final_LogisticsActionReport,ReportID,##TempQueueBuffer,TempID,0.0

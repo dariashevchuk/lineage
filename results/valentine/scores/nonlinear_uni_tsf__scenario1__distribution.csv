@@ -1,0 +1,6 @@
+table_1,column_1,table_2,column_2,score
+Table_UnifiedMarketActivityLedger,SourceEntityID,Orders,OrderID,0.9917496720899898
+Table_UnifiedMarketActivityLedger,SourceEntityID,Order Details,OrderID,0.9895804374150392
+Table_UnifiedMarketActivityLedger,EntityName,Orders,ShipName,0.9796554494663653
+Table_UnifiedMarketActivityLedger,EntityName,Customers,CompanyName,0.9700491413913929
+Table_UnifiedMarketActivityLedger,EntityName,Products,ProductName,0.9678441479148825

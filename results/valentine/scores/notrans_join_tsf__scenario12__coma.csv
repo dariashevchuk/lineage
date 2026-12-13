@@ -1,0 +1,49 @@
+table_1,column_1,table_2,column_2,score
+Table_TaxonomyInventoryLedger,AuditID,Shippers,ShipperID,0.75
+Table_TaxonomyInventoryLedger,CategoryID,Categories,CategoryID,0.6818181818181819
+Table_TaxonomyInventoryLedger,CategoryName,Categories,CategoryName,0.6818181818181819
+Table_TaxonomyInventoryLedger,AuditID,Region,RegionID,0.6785714285714286
+Table_TaxonomyInventoryLedger,AuditID,Territories,RegionID,0.6785714285714286
+Table_TaxonomyInventoryLedger,ReorderLevel,Products,ReorderLevel,0.65625
+Table_TaxonomyInventoryLedger,CategoryID,Products,CategoryID,0.59375
+Table_TaxonomyInventoryLedger,UnitsInStock,Products,UnitsInStock,0.54375
+Table_TaxonomyInventoryLedger,ProductID,Products,ProductID,0.5375
+Table_TaxonomyInventoryLedger,ProductName,Products,ProductName,0.5375
+Table_TaxonomyInventoryLedger,ProductID,Order Details,ProductID,0.5129611166500498
+Table_TaxonomyInventoryLedger,AuditID,Employees,EmployeeID,0.5
+Table_TaxonomyInventoryLedger,AuditID,Orders,ShipVia,0.5
+Table_TaxonomyInventoryLedger,AuditID,Orders,EmployeeID,0.459483793517407
+Table_TaxonomyInventoryLedger,AuditID,EmployeeTerritories,EmployeeID,0.40384615384615385
+Table_TaxonomyInventoryLedger,AuditID,Suppliers,SupplierID,0.34375
+Table_TaxonomyInventoryLedger,CategoryID,Suppliers,SupplierID,0.3125
+Table_TaxonomyInventoryLedger,CategoryName,Suppliers,CompanyName,0.27907188702374697
+Table_TaxonomyInventoryLedger,ProductName,Suppliers,CompanyName,0.2647474939003587
+Table_TaxonomyInventoryLedger,UnitsInStock,Order Details,UnitPrice,0.2624979490772677
+Table_TaxonomyInventoryLedger,AuditID,Customers,CustomerID,0.25
+Table_TaxonomyInventoryLedger,ProductID,Customers,CustomerID,0.25
+Table_TaxonomyInventoryLedger,CategoryID,Customers,CustomerID,0.25
+Table_TaxonomyInventoryLedger,ProductName,Customers,CompanyName,0.25
+Table_TaxonomyInventoryLedger,ProductName,Customers,ContactName,0.25
+Table_TaxonomyInventoryLedger,CategoryName,Customers,CompanyName,0.25
+Table_TaxonomyInventoryLedger,CategoryName,Customers,ContactName,0.25
+Table_TaxonomyInventoryLedger,ProductID,EmployeeTerritories,TerritoryID,0.25
+Table_TaxonomyInventoryLedger,ProductName,Employees,LastName,0.25
+Table_TaxonomyInventoryLedger,ProductName,Employees,FirstName,0.25
+Table_TaxonomyInventoryLedger,CategoryName,Employees,LastName,0.25
+Table_TaxonomyInventoryLedger,CategoryName,Employees,FirstName,0.25
+Table_TaxonomyInventoryLedger,AuditID,Order Details,OrderID,0.25
+Table_TaxonomyInventoryLedger,CategoryID,Order Details,OrderID,0.25
+Table_TaxonomyInventoryLedger,ProductID,Orders,OrderID,0.25
+Table_TaxonomyInventoryLedger,ProductID,Orders,CustomerID,0.25
+Table_TaxonomyInventoryLedger,ProductName,Orders,ShipName,0.25
+Table_TaxonomyInventoryLedger,CategoryName,Orders,ShipName,0.25
+Table_TaxonomyInventoryLedger,ProductName,Shippers,CompanyName,0.25
+Table_TaxonomyInventoryLedger,CategoryName,Shippers,CompanyName,0.25
+Table_TaxonomyInventoryLedger,ProductName,Suppliers,ContactName,0.25
+Table_TaxonomyInventoryLedger,CategoryName,Suppliers,ContactName,0.25
+Table_TaxonomyInventoryLedger,ProductID,Territories,TerritoryID,0.25
+Table_TaxonomyInventoryLedger,CategoryID,Territories,TerritoryID,0.25
+Table_TaxonomyInventoryLedger,UnitsInStock,Employees,ReportsTo,0.21493891774014356
+Table_TaxonomyInventoryLedger,ReorderLevel,Orders,OrderDate,0.19653001109234283
+Table_TaxonomyInventoryLedger,UnitsInStock,Orders,ShippedDate,0.0626566455575633
+Table_TaxonomyInventoryLedger,UnitsInStock,Orders,RequiredDate,0.05952932954836292

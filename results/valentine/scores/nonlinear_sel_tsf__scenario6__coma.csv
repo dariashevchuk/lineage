@@ -1,0 +1,139 @@
+table_1,column_1,table_2,column_2,score
+Table_HighTariff_Alerts,OriginalOrderID,##TempCustomsBuffer,OriginalOrderID,1.0
+Table_HighTariff_Alerts,CalculatedTariffBase,##TempCustomsBuffer,CalculatedTariffBase,1.0
+vw_DynamicTariffMetrics,ProductID,Order Details,ProductID,1.0
+vw_DynamicTariffMetrics,ProductID,Products,ProductID,1.0
+vw_DynamicTariffMetrics,UnitPrice,Order Details,UnitPrice,0.999559829711914
+vw_DynamicTariffMetrics,Quantity,Order Details,Quantity,0.931
+vw_DynamicTariffMetrics,UnitPrice,Products,UnitPrice,0.9178448378652362
+vw_DynamicTariffMetrics,OrderID,Order Details,OrderID,0.9095
+Final_CustomsRegistry,OrderID,Table_HighTariff_Alerts,OriginalOrderID,0.9
+Final_CustomsRegistry,OrderID,##TempCustomsBuffer,OriginalOrderID,0.9
+vw_DynamicTariffMetrics,OrderID,Orders,OrderID,0.8978142076502732
+Table_HighTariff_Alerts,OriginalProductID,Products,ProductID,0.876401179941003
+Table_HighTariff_Alerts,OriginalProductID,Order Details,ProductID,0.8290808240887481
+Table_HighTariff_Alerts,OriginalProductID,vw_DynamicTariffMetrics,ProductID,0.8286846275752773
+Final_CustomsRegistry,OrderID,Orders,OrderID,0.7220695970695971
+Final_CustomsRegistry,OrderID,vw_DynamicTariffMetrics,OrderID,0.7175118858954042
+Final_CustomsRegistry,AssessedTariff,Table_HighTariff_Alerts,CalculatedTariffBase,0.7
+Final_CustomsRegistry,AssessedTariff,##TempCustomsBuffer,CalculatedTariffBase,0.7
+Final_CustomsRegistry,OrderID,Order Details,OrderID,0.6735340729001584
+Table_HighTariff_Alerts,AlertID,Orders,EmployeeID,0.6341575091575091
+Table_HighTariff_Alerts,CalculatedTariffBase,vw_DynamicTariffMetrics,CalculatedTariffBase,0.6331503576408665
+vw_DynamicTariffMetrics,CalculatedTariffBase,##TempCustomsBuffer,CalculatedTariffBase,0.6331503576408665
+Table_HighTariff_Alerts,OriginalOrderID,Orders,OrderID,0.6220695970695971
+##TempCustomsBuffer,OriginalOrderID,Orders,OrderID,0.6220695970695971
+Table_HighTariff_Alerts,OriginalOrderID,vw_DynamicTariffMetrics,OrderID,0.6175118858954042
+vw_DynamicTariffMetrics,OrderID,##TempCustomsBuffer,OriginalOrderID,0.6175118858954042
+Table_HighTariff_Alerts,OriginalProductID,Orders,EmployeeID,0.5905677655677656
+Table_HighTariff_Alerts,OriginalOrderID,Order Details,OrderID,0.5735340729001586
+##TempCustomsBuffer,OriginalOrderID,Order Details,OrderID,0.5735340729001586
+vw_DynamicTariffMetrics,ProductID,Orders,EmployeeID,0.4967213114754099
+vw_DynamicTariffMetrics,Quantity,Products,QuantityPerUnit,0.4495058727539373
+vw_DynamicTariffMetrics,ProductID,Suppliers,SupplierID,0.4229834791059281
+Table_HighTariff_Alerts,AlertID,Products,SupplierID,0.40634218289085544
+Table_HighTariff_Alerts,OriginalProductID,Suppliers,SupplierID,0.4061855670103093
+Table_HighTariff_Alerts,AlertID,Suppliers,SupplierID,0.34965635738831613
+Table_HighTariff_Alerts,AlertID,EmployeeTerritories,EmployeeID,0.3432475884244373
+Table_HighTariff_Alerts,AlertID,Territories,RegionID,0.3404761904761905
+Final_CustomsRegistry,AssessedTariff,vw_DynamicTariffMetrics,CalculatedTariffBase,0.3331503576408664
+Table_HighTariff_Alerts,OriginalProductID,EmployeeTerritories,EmployeeID,0.3157556270096463
+vw_DynamicTariffMetrics,ProductID,EmployeeTerritories,EmployeeID,0.30815061963775026
+Final_CustomsRegistry,ReportID,Employees,ReportsTo,0.3076923076923077
+Table_HighTariff_Alerts,OriginalProductID,Territories,RegionID,0.30000000000000004
+vw_DynamicTariffMetrics,ProductID,Territories,RegionID,0.2993827160493827
+vw_DynamicTariffMetrics,ProductID,Employees,EmployeeID,0.2906342913776016
+vw_DynamicTariffMetrics,ProductID,Categories,CategoryID,0.28869047619047616
+Table_HighTariff_Alerts,AlertID,Employees,EmployeeID,0.283210332103321
+Table_HighTariff_Alerts,AlertID,Categories,CategoryID,0.2796296296296296
+vw_DynamicTariffMetrics,ProductID,Region,RegionID,0.27739043824701193
+vw_DynamicTariffMetrics,ProductID,Shippers,ShipperID,0.27093718843469594
+Table_HighTariff_Alerts,AlertID,Region,RegionID,0.2650375939849624
+Table_HighTariff_Alerts,AlertID,Shippers,ShipperID,0.26132075471698113
+Table_HighTariff_Alerts,OriginalProductID,Employees,EmployeeID,0.25904059040590405
+Table_HighTariff_Alerts,OriginalProductID,Categories,CategoryID,0.2518518518518519
+Final_CustomsRegistry,ReportID,Table_HighTariff_Alerts,AlertID,0.25
+Final_CustomsRegistry,ReportID,vw_DynamicTariffMetrics,ProductID,0.25
+Final_CustomsRegistry,ReportID,##TempCustomsBuffer,TempID,0.25
+Final_CustomsRegistry,ReportID,Categories,CategoryID,0.25
+Final_CustomsRegistry,OrderID,Categories,CategoryID,0.25
+Final_CustomsRegistry,ReportID,Customers,CustomerID,0.25
+Final_CustomsRegistry,OrderID,Customers,CustomerID,0.25
+Final_CustomsRegistry,ReportID,EmployeeTerritories,EmployeeID,0.25
+Final_CustomsRegistry,ReportID,EmployeeTerritories,TerritoryID,0.25
+Final_CustomsRegistry,OrderID,EmployeeTerritories,EmployeeID,0.25
+Final_CustomsRegistry,OrderID,EmployeeTerritories,TerritoryID,0.25
+Final_CustomsRegistry,OrderID,Employees,EmployeeID,0.25
+Final_CustomsRegistry,ReportID,Order Details,ProductID,0.25
+Final_CustomsRegistry,ReportID,Orders,CustomerID,0.25
+Final_CustomsRegistry,ReportID,Orders,EmployeeID,0.25
+Final_CustomsRegistry,ReportID,Products,ProductID,0.25
+Final_CustomsRegistry,ReportID,Products,SupplierID,0.25
+Final_CustomsRegistry,ReportID,Products,CategoryID,0.25
+Final_CustomsRegistry,OrderID,Products,ProductID,0.25
+Final_CustomsRegistry,OrderID,Products,SupplierID,0.25
+Final_CustomsRegistry,OrderID,Products,CategoryID,0.25
+Final_CustomsRegistry,ReportID,Region,RegionID,0.25
+Final_CustomsRegistry,OrderID,Region,RegionID,0.25
+Final_CustomsRegistry,ReportID,Shippers,ShipperID,0.25
+Final_CustomsRegistry,OrderID,Shippers,ShipperID,0.25
+Final_CustomsRegistry,ReportID,Suppliers,SupplierID,0.25
+Final_CustomsRegistry,OrderID,Suppliers,SupplierID,0.25
+Final_CustomsRegistry,ReportID,Territories,TerritoryID,0.25
+Final_CustomsRegistry,ReportID,Territories,RegionID,0.25
+Final_CustomsRegistry,OrderID,Territories,TerritoryID,0.25
+Final_CustomsRegistry,OrderID,Territories,RegionID,0.25
+Table_HighTariff_Alerts,AlertID,##TempCustomsBuffer,TempID,0.25
+Table_HighTariff_Alerts,AlertID,Customers,CustomerID,0.25
+vw_DynamicTariffMetrics,ProductID,##TempCustomsBuffer,TempID,0.25
+vw_DynamicTariffMetrics,OrderID,Categories,CategoryID,0.25
+vw_DynamicTariffMetrics,OrderID,Customers,CustomerID,0.25
+vw_DynamicTariffMetrics,ProductID,Customers,CustomerID,0.25
+vw_DynamicTariffMetrics,OrderID,EmployeeTerritories,TerritoryID,0.25
+vw_DynamicTariffMetrics,OrderID,Employees,EmployeeID,0.25
+vw_DynamicTariffMetrics,OrderID,Region,RegionID,0.25
+vw_DynamicTariffMetrics,OrderID,Shippers,ShipperID,0.25
+vw_DynamicTariffMetrics,OrderID,Territories,TerritoryID,0.25
+##TempCustomsBuffer,TempID,Categories,CategoryID,0.25
+##TempCustomsBuffer,TempID,Customers,CustomerID,0.25
+##TempCustomsBuffer,TempID,EmployeeTerritories,EmployeeID,0.25
+##TempCustomsBuffer,TempID,EmployeeTerritories,TerritoryID,0.25
+##TempCustomsBuffer,TempID,Employees,EmployeeID,0.25
+##TempCustomsBuffer,TempID,Order Details,ProductID,0.25
+##TempCustomsBuffer,TempID,Orders,CustomerID,0.25
+##TempCustomsBuffer,TempID,Orders,EmployeeID,0.25
+##TempCustomsBuffer,TempID,Products,ProductID,0.25
+##TempCustomsBuffer,TempID,Products,SupplierID,0.25
+##TempCustomsBuffer,TempID,Products,CategoryID,0.25
+##TempCustomsBuffer,TempID,Region,RegionID,0.25
+##TempCustomsBuffer,TempID,Shippers,ShipperID,0.25
+##TempCustomsBuffer,TempID,Suppliers,SupplierID,0.25
+##TempCustomsBuffer,TempID,Territories,TerritoryID,0.25
+##TempCustomsBuffer,TempID,Territories,RegionID,0.25
+Table_HighTariff_Alerts,OriginalProductID,Region,RegionID,0.22631578947368422
+vw_DynamicTariffMetrics,Quantity,Customers,Phone,0.16620930873615605
+vw_DynamicTariffMetrics,Quantity,Customers,Fax,0.1548853420118398
+vw_DynamicTariffMetrics,Quantity,Employees,City,0.125
+Final_CustomsRegistry,AssessedTariff,Order Details,UnitPrice,0.1177402804657321
+##TempCustomsBuffer,CalculatedTariffBase,Order Details,UnitPrice,0.1177402804657321
+Final_CustomsRegistry,AssessedTariff,Order Details,Discount,0.11773648390490356
+Table_HighTariff_Alerts,CalculatedTariffBase,Order Details,Discount,0.11773648390490356
+##TempCustomsBuffer,CalculatedTariffBase,Order Details,Discount,0.11773648390490356
+Final_CustomsRegistry,AssessedTariff,Products,UnitsInStock,0.11431028216989343
+##TempCustomsBuffer,CalculatedTariffBase,Products,UnitsInStock,0.11431028216989343
+vw_DynamicTariffMetrics,UnitPrice,Customers,Address,0.1135539116933737
+vw_DynamicTariffMetrics,Quantity,Employees,Title,0.1111111111111111
+Final_CustomsRegistry,AssessedTariff,Customers,Address,0.07635807514270133
+Table_HighTariff_Alerts,CalculatedTariffBase,Employees,ReportsTo,0.07325569347099022
+##TempCustomsBuffer,CalculatedTariffBase,Employees,ReportsTo,0.07325569347099022
+Final_CustomsRegistry,AssessedTariff,Suppliers,Address,0.06827765326681151
+Final_CustomsRegistry,BorderStatus,Employees,FirstName,0.058823529411764705
+Final_CustomsRegistry,BorderStatus,Customers,PostalCode,0.05555555555555555
+Final_CustomsRegistry,BorderStatus,Employees,PostalCode,0.05555555555555555
+Final_CustomsRegistry,BorderStatus,Suppliers,PostalCode,0.05555555555555555
+vw_DynamicTariffMetrics,CalculatedTariffBase,Employees,BirthDate,0.05326579818404229
+vw_DynamicTariffMetrics,CalculatedTariffBase,Employees,HireDate,0.04913518005052257
+Table_HighTariff_Alerts,CalculatedTariffBase,Suppliers,PostalCode,0.041776931919246134
+##TempCustomsBuffer,CalculatedTariffBase,Suppliers,PostalCode,0.041776931919246134
+Table_HighTariff_Alerts,CalculatedTariffBase,Customers,PostalCode,0.04119256266451382
+##TempCustomsBuffer,CalculatedTariffBase,Customers,PostalCode,0.04119256266451382

@@ -1,0 +1,72 @@
+table_1,column_1,table_2,column_2,score
+Final_DairyReplenishmentAction,ItemName,##TempReorderBuffer,ProductName,1.0
+Table_Dairy_Reorder_Queue,ProductName,##TempReorderBuffer,ProductName,1.0
+Final_DairyReplenishmentAction,ItemName,Table_Dairy_Reorder_Queue,ProductName,1.0
+Final_DairyReplenishmentAction,VendorID,##TempReorderBuffer,SupplierID,1.0
+Table_Dairy_Reorder_Queue,SupplierID,##TempReorderBuffer,SupplierID,1.0
+Final_DairyReplenishmentAction,VendorID,Table_Dairy_Reorder_Queue,SupplierID,1.0
+Table_Dairy_Reorder_Queue,QueueID,Region,RegionID,1.0
+Table_Dairy_Reorder_Queue,QueueID,Shippers,ShipperID,1.0
+##TempReorderBuffer,TempID,Categories,CategoryID,1.0
+##TempReorderBuffer,TempID,Employees,EmployeeID,1.0
+Final_DairyReplenishmentAction,ReportID,Products,ProductID,1.0
+Final_DairyReplenishmentAction,ReportID,Suppliers,SupplierID,1.0
+Table_Dairy_Reorder_Queue,QueueID,Orders,ShipVia,0.9767770280868676
+Final_DairyReplenishmentAction,ReportID,Products,SupplierID,0.9729729729727626
+vw_ReorderCandidates,CategoryID,Products,CategoryID,0.9720814479638891
+Table_Dairy_Reorder_Queue,QueueID,Territories,RegionID,0.9714285714284605
+vw_ReorderCandidates,ProductID,Order Details,ProductID,0.9640938792794821
+##TempReorderBuffer,TempID,Products,CategoryID,0.9577464788730776
+vw_ReorderCandidates,CategoryID,Orders,EmployeeID,0.9560876850045325
+vw_ReorderCandidates,ProductName,Products,ProductName,0.9539333188054676
+vw_ReorderCandidates,CategoryID,##TempReorderBuffer,TempID,0.9523809523809523
+vw_ReorderCandidates,ProductID,Products,ProductID,0.9504021884260601
+vw_ReorderCandidates,SupplierID,Products,SupplierID,0.9475166128839757
+vw_ReorderCandidates,CategoryID,Employees,EmployeeID,0.9320388349511667
+Table_Dairy_Reorder_Queue,OriginalProductID,vw_ReorderCandidates,ProductID,0.9317561419472248
+Final_DairyReplenishmentAction,ReportID,Order Details,ProductID,0.9230769230772071
+Final_DairyReplenishmentAction,ReportID,vw_ReorderCandidates,SupplierID,0.9230769230772071
+vw_ReorderCandidates,SupplierID,Suppliers,SupplierID,0.9212841311550057
+Final_DairyReplenishmentAction,ReportID,Order Details,Quantity,0.9185185185188179
+vw_ReorderCandidates,ProductID,Products,ReorderLevel,0.9169785641376098
+vw_ReorderCandidates,SupplierID,Products,ReorderLevel,0.9097472924190616
+##TempReorderBuffer,TempID,EmployeeTerritories,EmployeeID,0.9090909090909091
+vw_ReorderCandidates,ProductID,Orders,Freight,0.902317924753734
+vw_ReorderCandidates,CategoryID,Categories,CategoryID,0.897256158622416
+Final_DairyReplenishmentAction,ReportID,Products,UnitPrice,0.8888888888888888
+Final_DairyReplenishmentAction,ReportID,Order Details,UnitPrice,0.8888136167331929
+Table_Dairy_Reorder_Queue,OriginalProductID,Order Details,Quantity,0.8877185164182209
+vw_ReorderCandidates,ProductID,Products,UnitsInStock,0.8871470936714291
+Table_Dairy_Reorder_Queue,OriginalProductID,Products,UnitPrice,0.8761000832257753
+Table_Dairy_Reorder_Queue,OriginalProductID,vw_ReorderCandidates,SupplierID,0.8743169398907104
+##TempReorderBuffer,TempID,Orders,EmployeeID,0.8741721854307647
+vw_ReorderCandidates,SupplierID,Order Details,UnitPrice,0.8665104280827278
+vw_ReorderCandidates,ProductID,Products,SupplierID,0.8650861658575605
+Table_Dairy_Reorder_Queue,OriginalProductID,Products,UnitsInStock,0.8617132117098385
+vw_ReorderCandidates,SupplierID,Products,UnitsOnOrder,0.8598047914821321
+vw_ReorderCandidates,SupplierID,Order Details,Quantity,0.8573608529784106
+Table_Dairy_Reorder_Queue,OriginalProductID,Order Details,UnitPrice,0.8558011896119307
+vw_ReorderCandidates,CategoryID,EmployeeTerritories,EmployeeID,0.8434810328335923
+vw_ReorderCandidates,ProductID,Suppliers,SupplierID,0.8398359695373006
+vw_ReorderCandidates,SupplierID,Products,UnitPrice,0.8378463508061421
+Table_Dairy_Reorder_Queue,OriginalProductID,Orders,Freight,0.8372980728238953
+Table_Dairy_Reorder_Queue,OriginalProductID,Products,ProductID,0.8285730509344125
+vw_ReorderCandidates,ProductID,Order Details,Quantity,0.8158513655235419
+Table_Dairy_Reorder_Queue,OriginalProductID,Order Details,ProductID,0.8079668092362123
+Final_DairyReplenishmentAction,ReportID,Orders,Freight,0.8036529680366471
+Table_Dairy_Reorder_Queue,OriginalProductID,Products,SupplierID,0.7950647532373962
+vw_ReorderCandidates,SupplierID,Products,UnitsInStock,0.7906229889225667
+Table_Dairy_Reorder_Queue,OriginalProductID,Products,UnitsOnOrder,0.7900529963310278
+Table_Dairy_Reorder_Queue,OriginalProductID,Suppliers,SupplierID,0.7896012337521949
+vw_ReorderCandidates,ProductID,Products,UnitPrice,0.7850540563999294
+vw_ReorderCandidates,SupplierID,Orders,Freight,0.780786241189616
+vw_ReorderCandidates,ProductID,Order Details,UnitPrice,0.7780134872462247
+Table_Dairy_Reorder_Queue,OriginalProductID,Products,ReorderLevel,0.7639971651310845
+vw_ReorderCandidates,SupplierID,Products,ProductID,0.741708389457852
+vw_ReorderCandidates,ProductID,Products,UnitsOnOrder,0.7234942757593247
+vw_ReorderCandidates,SupplierID,Order Details,ProductID,0.7182966108939277
+Final_DairyReplenishmentAction,ReportID,Products,ReorderLevel,0.0
+Final_DairyReplenishmentAction,ReportID,Products,UnitsInStock,0.0
+Final_DairyReplenishmentAction,ReportID,Products,UnitsOnOrder,0.0
+Final_DairyReplenishmentAction,ReportID,Table_Dairy_Reorder_Queue,OriginalProductID,0.0
+Final_DairyReplenishmentAction,ReportID,vw_ReorderCandidates,ProductID,0.0

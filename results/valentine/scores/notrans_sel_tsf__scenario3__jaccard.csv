@@ -1,0 +1,91 @@
+table_1,column_1,table_2,column_2,score
+Final_ShipperRegistryReport,ShipperName,Table_Active_Shippers,CompanyName,1.0
+Final_ShipperRegistryReport,ShipperName,##TempShipperBuffer,CompanyName,1.0
+Table_Active_Shippers,ContactPhone,vw_ShipperMirror,Phone,1.0
+Table_Active_Shippers,CompanyName,##TempShipperBuffer,CompanyName,1.0
+Table_Active_Shippers,ContactPhone,Shippers,Phone,1.0
+vw_ShipperMirror,ShipperID,Orders,ShipVia,1.0
+vw_ShipperMirror,ShipperID,Shippers,ShipperID,1.0
+vw_ShipperMirror,CompanyName,Shippers,CompanyName,1.0
+vw_ShipperMirror,Phone,Shippers,Phone,1.0
+vw_ShipperMirror,ShipperID,Region,RegionID,0.75
+vw_ShipperMirror,ShipperID,Territories,RegionID,0.75
+Final_ShipperRegistryReport,ShipperName,vw_ShipperMirror,CompanyName,0.6666666666666666
+Final_ShipperRegistryReport,ShipperName,Shippers,CompanyName,0.6666666666666666
+Table_Active_Shippers,LocalShipperID,vw_ShipperMirror,ShipperID,0.6666666666666666
+Table_Active_Shippers,OriginalShipperID,vw_ShipperMirror,ShipperID,0.6666666666666666
+Table_Active_Shippers,CompanyName,vw_ShipperMirror,CompanyName,0.6666666666666666
+Table_Active_Shippers,LocalShipperID,Orders,ShipVia,0.6666666666666666
+Table_Active_Shippers,OriginalShipperID,Orders,ShipVia,0.6666666666666666
+Table_Active_Shippers,LocalShipperID,Shippers,ShipperID,0.6666666666666666
+Table_Active_Shippers,OriginalShipperID,Shippers,ShipperID,0.6666666666666666
+Table_Active_Shippers,CompanyName,Shippers,CompanyName,0.6666666666666666
+vw_ShipperMirror,CompanyName,##TempShipperBuffer,CompanyName,0.6666666666666666
+##TempShipperBuffer,CompanyName,Shippers,CompanyName,0.6666666666666666
+Table_Active_Shippers,LocalShipperID,Region,RegionID,0.5
+Table_Active_Shippers,OriginalShipperID,Region,RegionID,0.5
+Table_Active_Shippers,LocalShipperID,Territories,RegionID,0.5
+Table_Active_Shippers,OriginalShipperID,Territories,RegionID,0.5
+##TempShipperBuffer,TempID,Region,RegionID,0.5
+##TempShipperBuffer,TempID,Territories,RegionID,0.5
+vw_ShipperMirror,ShipperID,Categories,CategoryID,0.375
+vw_ShipperMirror,ShipperID,Products,CategoryID,0.375
+Table_Active_Shippers,OriginalShipperID,##TempShipperBuffer,TempID,0.3333333333333333
+vw_ShipperMirror,ShipperID,EmployeeTerritories,EmployeeID,0.3333333333333333
+vw_ShipperMirror,ShipperID,Employees,EmployeeID,0.3333333333333333
+vw_ShipperMirror,ShipperID,Orders,EmployeeID,0.3333333333333333
+Final_ShipperRegistryReport,ReportID,Categories,CategoryID,0.25
+Final_ShipperRegistryReport,ReportID,Products,CategoryID,0.25
+Table_Active_Shippers,LocalShipperID,Categories,CategoryID,0.25
+Table_Active_Shippers,OriginalShipperID,Categories,CategoryID,0.25
+Table_Active_Shippers,LocalShipperID,Products,CategoryID,0.25
+Table_Active_Shippers,OriginalShipperID,Products,CategoryID,0.25
+vw_ShipperMirror,ShipperID,##TempShipperBuffer,TempID,0.25
+##TempShipperBuffer,TempID,Categories,CategoryID,0.25
+##TempShipperBuffer,TempID,Orders,ShipVia,0.25
+##TempShipperBuffer,TempID,Products,CategoryID,0.25
+##TempShipperBuffer,TempID,Shippers,ShipperID,0.25
+Final_ShipperRegistryReport,ReportID,EmployeeTerritories,EmployeeID,0.2222222222222222
+Final_ShipperRegistryReport,ReportID,Employees,EmployeeID,0.2222222222222222
+Final_ShipperRegistryReport,ReportID,Orders,EmployeeID,0.2222222222222222
+Table_Active_Shippers,LocalShipperID,EmployeeTerritories,EmployeeID,0.2222222222222222
+Table_Active_Shippers,OriginalShipperID,EmployeeTerritories,EmployeeID,0.2222222222222222
+Table_Active_Shippers,LocalShipperID,Employees,EmployeeID,0.2222222222222222
+Table_Active_Shippers,OriginalShipperID,Employees,EmployeeID,0.2222222222222222
+Table_Active_Shippers,LocalShipperID,Orders,EmployeeID,0.2222222222222222
+Table_Active_Shippers,OriginalShipperID,Orders,EmployeeID,0.2222222222222222
+##TempShipperBuffer,TempID,EmployeeTerritories,EmployeeID,0.2222222222222222
+##TempShipperBuffer,TempID,Employees,EmployeeID,0.2222222222222222
+##TempShipperBuffer,TempID,Orders,EmployeeID,0.2222222222222222
+Final_ShipperRegistryReport,ReportID,Products,ReorderLevel,0.125
+vw_ShipperMirror,ShipperID,Products,SupplierID,0.10344827586206896
+vw_ShipperMirror,ShipperID,Suppliers,SupplierID,0.10344827586206896
+Final_ShipperRegistryReport,ReportID,Products,SupplierID,0.06896551724137931
+Final_ShipperRegistryReport,ReportID,Suppliers,SupplierID,0.06896551724137931
+Table_Active_Shippers,LocalShipperID,Products,SupplierID,0.06896551724137931
+Table_Active_Shippers,OriginalShipperID,Products,SupplierID,0.06896551724137931
+Table_Active_Shippers,LocalShipperID,Suppliers,SupplierID,0.06896551724137931
+Table_Active_Shippers,OriginalShipperID,Suppliers,SupplierID,0.06896551724137931
+##TempShipperBuffer,TempID,Products,SupplierID,0.06896551724137931
+##TempShipperBuffer,TempID,Suppliers,SupplierID,0.06896551724137931
+vw_ShipperMirror,ShipperID,Order Details,Quantity,0.06521739130434782
+vw_ShipperMirror,Phone,Suppliers,Phone,0.06451612903225806
+Final_ShipperRegistryReport,ReportID,Order Details,Quantity,0.043478260869565216
+Table_Active_Shippers,LocalShipperID,Order Details,Quantity,0.043478260869565216
+Table_Active_Shippers,OriginalShipperID,Order Details,Quantity,0.043478260869565216
+##TempShipperBuffer,TempID,Order Details,Quantity,0.043478260869565216
+Final_ShipperRegistryReport,ReportID,Products,UnitsInStock,0.0392156862745098
+##TempShipperBuffer,TempID,Products,UnitsInStock,0.0392156862745098
+vw_ShipperMirror,ShipperID,Order Details,ProductID,0.03896103896103896
+vw_ShipperMirror,ShipperID,Products,ProductID,0.03896103896103896
+Table_Active_Shippers,ContactPhone,Suppliers,Phone,0.03333333333333333
+Final_ShipperRegistryReport,ReportID,Order Details,ProductID,0.025974025974025976
+Final_ShipperRegistryReport,ReportID,Products,ProductID,0.025974025974025976
+Table_Active_Shippers,LocalShipperID,Order Details,ProductID,0.025974025974025976
+Table_Active_Shippers,OriginalShipperID,Order Details,ProductID,0.025974025974025976
+Table_Active_Shippers,LocalShipperID,Products,ProductID,0.025974025974025976
+Table_Active_Shippers,OriginalShipperID,Products,ProductID,0.025974025974025976
+##TempShipperBuffer,TempID,Order Details,ProductID,0.025974025974025976
+##TempShipperBuffer,TempID,Products,ProductID,0.025974025974025976
+Table_Active_Shippers,OriginalShipperID,Products,UnitsInStock,0.019230769230769232
+vw_ShipperMirror,ShipperID,Products,UnitsInStock,0.018867924528301886

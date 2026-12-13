@@ -1,0 +1,5 @@
+table_1,column_1,table_2,column_2,score
+Table_FacilityTransitLedger,SourcePKID,Orders,OrderID,0.9968024539622075
+Table_FacilityTransitLedger,SourcePKID,Order Details,OrderID,0.9937669181160588
+Table_FacilityTransitLedger,AssetLabel,Customers,CompanyName,0.9702127166674537
+Table_FacilityTransitLedger,AssetLabel,Orders,ShipName,0.9663733648191742

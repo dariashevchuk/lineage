@@ -1,0 +1,32 @@
+table_1,column_1,table_2,column_2,score
+Table_UniversalEventLedger,EventDate,Orders,OrderDate,0.75
+Table_UniversalEventLedger,EventDate,Orders,ShippedDate,0.7431858753998007
+Table_UniversalEventLedger,EventDate,Orders,RequiredDate,0.742502173512861
+Table_UniversalEventLedger,OriginalRecordID,Orders,OrderID,0.7
+Table_UniversalEventLedger,OriginalRecordID,Order Details,OrderID,0.58175
+Table_UniversalEventLedger,EventID,Order Details,ProductID,0.51925
+Table_UniversalEventLedger,EventID,Orders,EmployeeID,0.4792349726775956
+Table_UniversalEventLedger,EventDate,Employees,BirthDate,0.356702093170722
+Table_UniversalEventLedger,EventDate,Employees,HireDate,0.35458769996156575
+Table_UniversalEventLedger,EventID,Products,ProductID,0.3214948932219127
+Table_UniversalEventLedger,EventID,Products,SupplierID,0.2992107706592386
+Table_UniversalEventLedger,EventID,Products,CategoryID,0.2894614670380687
+Table_UniversalEventLedger,EventID,Suppliers,SupplierID,0.2781827016520894
+Table_UniversalEventLedger,EventID,EmployeeTerritories,EmployeeID,0.2776453765490944
+Table_UniversalEventLedger,EventID,Territories,RegionID,0.27706552706552706
+Table_UniversalEventLedger,EventID,Employees,EmployeeID,0.2589197224975223
+Table_UniversalEventLedger,EventID,Categories,CategoryID,0.2579365079365079
+Table_UniversalEventLedger,EventID,Region,RegionID,0.2539840637450199
+Table_UniversalEventLedger,EventID,Shippers,ShipperID,0.25299102691924225
+Table_UniversalEventLedger,EventID,Customers,CustomerID,0.25
+Table_UniversalEventLedger,EventID,EmployeeTerritories,TerritoryID,0.25
+Table_UniversalEventLedger,EventID,Territories,TerritoryID,0.25
+Table_UniversalEventLedger,EventDate,Suppliers,SupplierID,0.24908385153800722
+Table_UniversalEventLedger,EventDate,Order Details,UnitPrice,0.19711262846065328
+Table_UniversalEventLedger,SourceDomain,Employees,Title,0.19407176900547962
+Table_UniversalEventLedger,SourceDomain,Suppliers,ContactTitle,0.1909390040342963
+Table_UniversalEventLedger,SourceDomain,Customers,ContactTitle,0.1861561697410073
+Table_UniversalEventLedger,EventType,Products,QuantityPerUnit,0.1
+Table_UniversalEventLedger,EventDate,Customers,Fax,0.09607511372056626
+Table_UniversalEventLedger,EventDate,Customers,Phone,0.09546451702296177
+Table_UniversalEventLedger,EventDate,Categories,CategoryName,0.058823529411764705

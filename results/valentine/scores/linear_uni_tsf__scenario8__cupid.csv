@@ -1,0 +1,5 @@
+table_1,column_1,table_2,column_2,score
+Table_AssetRecoveryLedger,RecoveryID,Orders,OrderID,0.7857142857142858
+Table_AssetRecoveryLedger,RecoveryID,EmployeeTerritories,TerritoryID,0.7357142857142858
+Table_AssetRecoveryLedger,RecoveryID,Region,RegionID,0.7256410256410256
+Table_AssetRecoveryLedger,RecoveryID,Order Details,OrderID,0.7205821297242858

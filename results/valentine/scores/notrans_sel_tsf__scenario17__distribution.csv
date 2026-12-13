@@ -1,0 +1,11 @@
+table_1,column_1,table_2,column_2,score
+vw_VeteranEmployees,EmployeeID,Region,RegionID,1.0
+vw_VeteranEmployees,EmployeeID,Shippers,ShipperID,1.0
+vw_VeteranEmployees,EmployeeID,Orders,ShipVia,0.9767770280868676
+vw_VeteranEmployees,EmployeeID,Territories,RegionID,0.9402427637718183
+vw_VeteranEmployees,LastName,Employees,LastName,0.9056603773582171
+vw_VeteranEmployees,FirstName,Employees,FirstName,0.8888888888888888
+vw_VeteranEmployees,City,Employees,City,0.8434712084346574
+vw_VeteranEmployees,City,Suppliers,City,0.8356909684441937
+vw_VeteranEmployees,City,Customers,City,0.8310324537184732
+vw_VeteranEmployees,City,Orders,ShipCity,0.8112277341205731

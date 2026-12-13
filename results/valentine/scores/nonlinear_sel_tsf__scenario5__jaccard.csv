@@ -1,0 +1,112 @@
+table_1,column_1,table_2,column_2,score
+Final_BulkPricingAnalysis,OrderID,Table_HighValue_BulkLines,OriginalOrderID,1.0
+Final_BulkPricingAnalysis,CalculatedGross,Table_HighValue_BulkLines,GrossLineValue,1.0
+Final_BulkPricingAnalysis,ElasticityScore,Table_HighValue_BulkLines,DiscountImpactFactor,1.0
+Final_BulkPricingAnalysis,ElasticityScore,vw_BulkOrderMetrics,DiscountImpactFactor,1.0
+Final_BulkPricingAnalysis,OrderID,##TempBulkBuffer,OriginalOrderID,1.0
+Final_BulkPricingAnalysis,CalculatedGross,##TempBulkBuffer,GrossLineValue,1.0
+Final_BulkPricingAnalysis,ElasticityScore,##TempBulkBuffer,DiscountImpactFactor,1.0
+Table_HighValue_BulkLines,DiscountImpactFactor,vw_BulkOrderMetrics,DiscountImpactFactor,1.0
+Table_HighValue_BulkLines,OriginalOrderID,##TempBulkBuffer,OriginalOrderID,1.0
+Table_HighValue_BulkLines,GrossLineValue,##TempBulkBuffer,GrossLineValue,1.0
+Table_HighValue_BulkLines,DiscountImpactFactor,##TempBulkBuffer,DiscountImpactFactor,1.0
+vw_BulkOrderMetrics,DiscountImpactFactor,##TempBulkBuffer,DiscountImpactFactor,1.0
+vw_BulkOrderMetrics,Discount,Order Details,Discount,1.0
+vw_BulkOrderMetrics,ProductID,Order Details,ProductID,0.974025974025974
+vw_BulkOrderMetrics,ProductID,Products,ProductID,0.974025974025974
+Table_HighValue_BulkLines,AuditLogID,Order Details,ProductID,0.7922077922077922
+Table_HighValue_BulkLines,AuditLogID,Products,ProductID,0.7922077922077922
+Table_HighValue_BulkLines,AuditLogID,vw_BulkOrderMetrics,ProductID,0.7894736842105263
+vw_BulkOrderMetrics,UnitPrice,Order Details,UnitPrice,0.7739130434782608
+vw_BulkOrderMetrics,UnitPrice,Products,UnitPrice,0.5833333333333334
+Table_HighValue_BulkLines,AuditLogID,Order Details,Quantity,0.5507246376811594
+vw_BulkOrderMetrics,ProductID,Order Details,Quantity,0.49382716049382713
+Table_HighValue_BulkLines,AuditLogID,Products,SupplierID,0.47540983606557374
+Table_HighValue_BulkLines,AuditLogID,Suppliers,SupplierID,0.47540983606557374
+Final_BulkPricingAnalysis,CalculatedGross,vw_BulkOrderMetrics,GrossLineValue,0.4695121951219512
+Table_HighValue_BulkLines,GrossLineValue,vw_BulkOrderMetrics,GrossLineValue,0.4695121951219512
+vw_BulkOrderMetrics,GrossLineValue,##TempBulkBuffer,GrossLineValue,0.4695121951219512
+Table_HighValue_BulkLines,AuditLogID,Products,UnitsInStock,0.4177215189873418
+vw_BulkOrderMetrics,ProductID,Products,UnitsInStock,0.4157303370786517
+vw_BulkOrderMetrics,ProductID,Products,SupplierID,0.38666666666666666
+vw_BulkOrderMetrics,ProductID,Suppliers,SupplierID,0.38666666666666666
+Table_HighValue_BulkLines,OriginalProductID,vw_BulkOrderMetrics,ProductID,0.3466666666666667
+Table_HighValue_BulkLines,OriginalProductID,Order Details,ProductID,0.33766233766233766
+Table_HighValue_BulkLines,OriginalProductID,Products,ProductID,0.33766233766233766
+Final_BulkPricingAnalysis,OrderID,vw_BulkOrderMetrics,OrderID,0.32044198895027626
+Table_HighValue_BulkLines,OriginalOrderID,vw_BulkOrderMetrics,OrderID,0.32044198895027626
+vw_BulkOrderMetrics,OrderID,##TempBulkBuffer,OriginalOrderID,0.32044198895027626
+Table_HighValue_BulkLines,OriginalProductID,Products,SupplierID,0.25
+Table_HighValue_BulkLines,OriginalProductID,Suppliers,SupplierID,0.25
+vw_BulkOrderMetrics,Quantity,Order Details,Quantity,0.25
+vw_BulkOrderMetrics,OrderID,Orders,OrderID,0.21807228915662652
+vw_BulkOrderMetrics,Quantity,Products,UnitsOnOrder,0.20833333333333334
+Table_HighValue_BulkLines,OriginalProductID,Order Details,Quantity,0.2
+vw_BulkOrderMetrics,OrderID,Order Details,OrderID,0.19700214132762311
+Table_HighValue_BulkLines,OriginalProductID,Products,UnitsInStock,0.18461538461538463
+vw_BulkOrderMetrics,Quantity,##TempBulkBuffer,TempID,0.17647058823529413
+##TempBulkBuffer,TempID,Products,UnitsInStock,0.15463917525773196
+Table_HighValue_BulkLines,AuditLogID,EmployeeTerritories,EmployeeID,0.14754098360655737
+Table_HighValue_BulkLines,AuditLogID,Employees,EmployeeID,0.14754098360655737
+Table_HighValue_BulkLines,AuditLogID,Orders,EmployeeID,0.14754098360655737
+Table_HighValue_BulkLines,AuditLogID,Categories,CategoryID,0.13114754098360656
+Table_HighValue_BulkLines,AuditLogID,Products,CategoryID,0.13114754098360656
+##TempBulkBuffer,TempID,Order Details,ProductID,0.13114754098360656
+##TempBulkBuffer,TempID,Products,ProductID,0.13114754098360656
+vw_BulkOrderMetrics,Quantity,Order Details,ProductID,0.12941176470588237
+vw_BulkOrderMetrics,Quantity,Products,ProductID,0.12941176470588237
+vw_BulkOrderMetrics,ProductID,##TempBulkBuffer,TempID,0.12396694214876033
+vw_BulkOrderMetrics,ProductID,EmployeeTerritories,EmployeeID,0.12
+vw_BulkOrderMetrics,ProductID,Employees,EmployeeID,0.12
+vw_BulkOrderMetrics,ProductID,Orders,EmployeeID,0.12
+vw_BulkOrderMetrics,ProductID,Categories,CategoryID,0.10666666666666667
+vw_BulkOrderMetrics,ProductID,Products,CategoryID,0.10666666666666667
+Table_HighValue_BulkLines,OriginalProductID,vw_BulkOrderMetrics,Quantity,0.0975609756097561
+Table_HighValue_BulkLines,AuditLogID,Products,ReorderLevel,0.0967741935483871
+Table_HighValue_BulkLines,OriginalProductID,EmployeeTerritories,EmployeeID,0.09375
+Table_HighValue_BulkLines,OriginalProductID,Employees,EmployeeID,0.09375
+Table_HighValue_BulkLines,OriginalProductID,Orders,EmployeeID,0.09375
+Table_HighValue_BulkLines,AuditLogID,Products,UnitsOnOrder,0.09230769230769231
+Table_HighValue_BulkLines,OriginalProductID,Products,UnitsOnOrder,0.09090909090909091
+Table_HighValue_BulkLines,AuditLogID,vw_BulkOrderMetrics,Quantity,0.08108108108108109
+##TempBulkBuffer,TempID,Order Details,Quantity,0.08080808080808081
+vw_BulkOrderMetrics,ProductID,Products,ReorderLevel,0.07894736842105263
+vw_BulkOrderMetrics,ProductID,Products,UnitsOnOrder,0.0759493670886076
+Final_BulkPricingAnalysis,OrderID,Orders,OrderID,0.06987951807228916
+Table_HighValue_BulkLines,OriginalOrderID,Orders,OrderID,0.06987951807228916
+##TempBulkBuffer,OriginalOrderID,Orders,OrderID,0.06987951807228916
+Final_BulkPricingAnalysis,OrderID,Order Details,OrderID,0.06601466992665037
+Table_HighValue_BulkLines,OriginalOrderID,Order Details,OrderID,0.06601466992665037
+##TempBulkBuffer,OriginalOrderID,Order Details,OrderID,0.06601466992665037
+Table_HighValue_BulkLines,AuditLogID,Region,RegionID,0.06557377049180328
+Table_HighValue_BulkLines,AuditLogID,Territories,RegionID,0.06557377049180328
+Table_HighValue_BulkLines,OriginalProductID,Products,ReorderLevel,0.06451612903225806
+Table_HighValue_BulkLines,OriginalProductID,Categories,CategoryID,0.0625
+Table_HighValue_BulkLines,OriginalProductID,Products,CategoryID,0.0625
+Table_HighValue_BulkLines,OriginalProductID,##TempBulkBuffer,TempID,0.06097560975609756
+vw_BulkOrderMetrics,ProductID,Region,RegionID,0.05333333333333334
+vw_BulkOrderMetrics,ProductID,Territories,RegionID,0.05333333333333334
+Table_HighValue_BulkLines,AuditLogID,Orders,ShipVia,0.04918032786885246
+Table_HighValue_BulkLines,AuditLogID,Shippers,ShipperID,0.04918032786885246
+vw_BulkOrderMetrics,Quantity,Products,UnitsInStock,0.04477611940298507
+##TempBulkBuffer,TempID,Products,UnitsOnOrder,0.04411764705882353
+vw_BulkOrderMetrics,ProductID,Orders,ShipVia,0.04
+vw_BulkOrderMetrics,ProductID,Shippers,ShipperID,0.04
+vw_BulkOrderMetrics,Quantity,Suppliers,PostalCode,0.02127659574468085
+Final_BulkPricingAnalysis,ReportID,Products,UnitsInStock,0.01818181818181818
+Final_BulkPricingAnalysis,ReportID,vw_BulkOrderMetrics,Quantity,0.012658227848101266
+vw_BulkOrderMetrics,UnitPrice,Orders,Freight,0.011376564277588168
+##TempBulkBuffer,TempID,Suppliers,PostalCode,0.011235955056179775
+vw_BulkOrderMetrics,UnitPrice,Employees,ReportsTo,0.01098901098901099
+vw_BulkOrderMetrics,GrossLineValue,Orders,OrderID,0.009137055837563452
+Final_BulkPricingAnalysis,CalculatedGross,Orders,ShipPostalCode,0.007518796992481203
+Table_HighValue_BulkLines,GrossLineValue,Orders,ShipPostalCode,0.007518796992481203
+##TempBulkBuffer,GrossLineValue,Orders,ShipPostalCode,0.007518796992481203
+Final_BulkPricingAnalysis,CalculatedGross,Customers,PostalCode,0.007407407407407408
+Table_HighValue_BulkLines,GrossLineValue,Customers,PostalCode,0.007407407407407408
+##TempBulkBuffer,GrossLineValue,Customers,PostalCode,0.007407407407407408
+vw_BulkOrderMetrics,GrossLineValue,Order Details,OrderID,0.0055658627087198514
+vw_BulkOrderMetrics,GrossLineValue,Orders,ShipPostalCode,0.004048582995951417
+vw_BulkOrderMetrics,GrossLineValue,Customers,PostalCode,0.004016064257028112
+vw_BulkOrderMetrics,GrossLineValue,Orders,Freight,0.0010395010395010396
+vw_BulkOrderMetrics,OrderID,Orders,Freight,0.0010214504596527069

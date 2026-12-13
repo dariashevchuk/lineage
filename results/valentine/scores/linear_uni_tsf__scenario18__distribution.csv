@@ -1,0 +1,16 @@
+table_1,column_1,table_2,column_2,score
+Table_MarketExpansionLedger,AuditID,Suppliers,SupplierID,1.0
+Table_MarketExpansionLedger,SourcePKID,Orders,OrderID,0.9733213042919027
+Table_MarketExpansionLedger,AuditID,Products,SupplierID,0.9534516822386826
+Table_MarketExpansionLedger,EntityName,Customers,CompanyName,0.9475465313030048
+Table_MarketExpansionLedger,EntityName,Orders,ShipName,0.9412883581006568
+Table_MarketExpansionLedger,SourcePKID,Order Details,OrderID,0.9370175533662661
+Table_MarketExpansionLedger,AuditID,Products,UnitsInStock,0.9271426134125024
+Table_MarketExpansionLedger,AuditID,Products,ProductID,0.9209214263176587
+Table_MarketExpansionLedger,AuditID,Orders,Freight,0.8914591822534966
+Table_MarketExpansionLedger,AuditID,Order Details,Quantity,0.8894206468782386
+Table_MarketExpansionLedger,AuditID,Products,ReorderLevel,0.8893288784392382
+Table_MarketExpansionLedger,AuditID,Order Details,ProductID,0.8842947448627739
+Table_MarketExpansionLedger,AuditID,Products,UnitPrice,0.8671448261117749
+Table_MarketExpansionLedger,AuditID,Order Details,UnitPrice,0.8414751553810864
+Table_MarketExpansionLedger,AuditID,Products,UnitsOnOrder,0.7764793421544712

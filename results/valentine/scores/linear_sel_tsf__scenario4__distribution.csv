@@ -1,0 +1,46 @@
+table_1,column_1,table_2,column_2,score
+vw_ReorderLogistics,ProductID,Order Details,ProductID,0.9596348549057065
+vw_ReorderLogistics,ProductName,Products,ProductName,0.9544740973312881
+vw_ReorderLogistics,SupplierID,Products,SupplierID,0.9456413270396817
+vw_ReorderLogistics,UnitsOnOrder,Products,ProductID,0.9434218437847833
+vw_ReorderLogistics,ProductID,Products,ProductID,0.9415890910124742
+vw_ReorderLogistics,UnitsOnOrder,Order Details,ProductID,0.938442632108354
+vw_ReorderLogistics,SupplierID,Suppliers,SupplierID,0.9196401618065143
+vw_ReorderLogistics,UnitsOnOrder,Orders,Freight,0.9169979268552685
+vw_ReorderLogistics,SupplierID,Products,ReorderLevel,0.9157734302771902
+vw_ReorderLogistics,ProductID,Orders,Freight,0.9030109391181274
+vw_ReorderLogistics,UnitsOnOrder,Products,UnitsInStock,0.889029402465748
+vw_ReorderLogistics,ProductID,Products,UnitsInStock,0.8839595113847325
+vw_ReorderLogistics,ProductID,Products,ReorderLevel,0.8750887874175888
+vw_ReorderLogistics,SupplierID,Order Details,UnitPrice,0.8676274558262478
+vw_ReorderLogistics,RestockDays,Products,UnitsOnOrder,0.8666009074766644
+vw_ReorderLogistics,ProductID,Products,SupplierID,0.8650861658575605
+vw_ReorderLogistics,SupplierID,Products,UnitsOnOrder,0.8606583072099941
+vw_ReorderLogistics,SupplierID,Order Details,Quantity,0.8560525714049839
+vw_ReorderLogistics,UnitsOnOrder,Products,ReorderLevel,0.8463199214916479
+vw_ReorderLogistics,SupplierID,Products,UnitPrice,0.8402098996352163
+vw_ReorderLogistics,ProductID,Suppliers,SupplierID,0.8398359695373006
+vw_ReorderLogistics,UnitsOnOrder,Products,SupplierID,0.8387954432158607
+vw_ReorderLogistics,UnitsOnOrder,Suppliers,SupplierID,0.8301292444523845
+vw_ReorderLogistics,UnitsOnOrder,Products,UnitPrice,0.8156067363105388
+vw_ReorderLogistics,UnitsOnOrder,Order Details,Quantity,0.8155060516466357
+vw_ReorderLogistics,ProductID,Order Details,Quantity,0.8120624311250285
+vw_ReorderLogistics,RestockDays,Products,SupplierID,0.8102372034953724
+vw_ReorderLogistics,RestockDays,Products,ReorderLevel,0.8051314720032453
+vw_ReorderLogistics,RestockDays,Order Details,Quantity,0.7924327210573813
+vw_ReorderLogistics,RestockDays,Suppliers,SupplierID,0.7918692001764878
+vw_ReorderLogistics,SupplierID,Products,UnitsInStock,0.790501546144857
+vw_ReorderLogistics,UnitsOnOrder,Order Details,UnitPrice,0.7884072911398657
+vw_ReorderLogistics,ProductID,Products,UnitPrice,0.7813336491769953
+vw_ReorderLogistics,SupplierID,Orders,Freight,0.7797681011412715
+vw_ReorderLogistics,ProductID,Order Details,UnitPrice,0.7762978085028244
+vw_ReorderLogistics,RestockDays,Order Details,UnitPrice,0.7518430106382108
+vw_ReorderLogistics,RestockDays,Orders,Freight,0.747265640184835
+vw_ReorderLogistics,RestockDays,Products,UnitsInStock,0.7461982973119907
+vw_ReorderLogistics,SupplierID,Products,ProductID,0.7413504039016129
+vw_ReorderLogistics,UnitsOnOrder,Products,UnitsOnOrder,0.7245198373757539
+vw_ReorderLogistics,RestockDays,Products,UnitPrice,0.7215852205310456
+vw_ReorderLogistics,ProductID,Products,UnitsOnOrder,0.7186467297060952
+vw_ReorderLogistics,SupplierID,Order Details,ProductID,0.7181761945712032
+vw_ReorderLogistics,RestockDays,Products,ProductID,0.7091686428214924
+vw_ReorderLogistics,RestockDays,Order Details,ProductID,0.6874777941782925

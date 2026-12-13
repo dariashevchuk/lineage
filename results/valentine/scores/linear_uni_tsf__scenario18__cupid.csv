@@ -1,0 +1,7 @@
+table_1,column_1,table_2,column_2,score
+Table_MarketExpansionLedger,AuditID,Orders,OrderID,0.7666666666666666
+Table_MarketExpansionLedger,AuditID,EmployeeTerritories,TerritoryID,0.725
+Table_MarketExpansionLedger,EntityName,Suppliers,CompanyName,0.7200000000000001
+Table_MarketExpansionLedger,EntityName,Suppliers,ContactName,0.7142857142857143
+Table_MarketExpansionLedger,AuditID,Region,RegionID,0.7083333333333334
+Table_MarketExpansionLedger,AuditID,Order Details,OrderID,0.7015345106766666

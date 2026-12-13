@@ -1,0 +1,125 @@
+table_1,column_1,table_2,column_2,score
+Final_UKMetricsReport,CustomerID,Table_UKLogistics,CustomerID,1.0
+Final_UKMetricsReport,ProcessingDate,Table_UKLogistics,OrderDate,1.0
+Final_UKMetricsReport,FinalFuelSurcharge,Table_UKLogistics,FuelSurcharge,1.0
+Final_UKMetricsReport,FinalLoyaltyPoints,Table_UKLogistics,LoyaltyPoints,1.0
+Final_UKMetricsReport,CustomerID,vw_UKOrderMetrics,CustomerID,1.0
+Final_UKMetricsReport,CustomerID,##TempUKLogisticsBuffer,CustomerID,1.0
+Final_UKMetricsReport,ProcessingDate,##TempUKLogisticsBuffer,OrderDate,1.0
+Final_UKMetricsReport,FinalFuelSurcharge,##TempUKLogisticsBuffer,FuelSurcharge,1.0
+Final_UKMetricsReport,FinalLoyaltyPoints,##TempUKLogisticsBuffer,LoyaltyPoints,1.0
+Table_UKLogistics,CustomerID,vw_UKOrderMetrics,CustomerID,1.0
+Table_UKLogistics,CustomerID,##TempUKLogisticsBuffer,CustomerID,1.0
+Table_UKLogistics,OrderDate,##TempUKLogisticsBuffer,OrderDate,1.0
+Table_UKLogistics,FuelSurcharge,##TempUKLogisticsBuffer,FuelSurcharge,1.0
+Table_UKLogistics,LoyaltyPoints,##TempUKLogisticsBuffer,LoyaltyPoints,1.0
+vw_UKOrderMetrics,CustomerID,##TempUKLogisticsBuffer,CustomerID,1.0
+Final_UKMetricsReport,ProcessingDate,vw_UKOrderMetrics,OrderDate,0.9090909090909091
+Table_UKLogistics,OrderDate,vw_UKOrderMetrics,OrderDate,0.9090909090909091
+vw_UKOrderMetrics,OrderDate,##TempUKLogisticsBuffer,OrderDate,0.9090909090909091
+Table_UKLogistics,UKLogisticsID,Products,SupplierID,0.7837837837837838
+Table_UKLogistics,UKLogisticsID,Suppliers,SupplierID,0.7837837837837838
+vw_UKOrderMetrics,OrderDate,Orders,RequiredDate,0.7422907488986784
+vw_UKOrderMetrics,OrderDate,Orders,ShippedDate,0.7416020671834626
+vw_UKOrderMetrics,OrderDate,Orders,OrderDate,0.73125
+Final_UKMetricsReport,FinalLoyaltyPoints,vw_UKOrderMetrics,LoyaltyPoints,0.7045454545454546
+Table_UKLogistics,LoyaltyPoints,vw_UKOrderMetrics,LoyaltyPoints,0.7045454545454546
+vw_UKOrderMetrics,LoyaltyPoints,##TempUKLogisticsBuffer,LoyaltyPoints,0.7045454545454546
+Table_UKLogistics,OriginalOrderID,vw_UKOrderMetrics,OrderID,0.6607142857142857
+Final_UKMetricsReport,FinalFuelSurcharge,vw_UKOrderMetrics,FuelSurcharge,0.6415094339622641
+Table_UKLogistics,FuelSurcharge,vw_UKOrderMetrics,FuelSurcharge,0.6415094339622641
+vw_UKOrderMetrics,FuelSurcharge,##TempUKLogisticsBuffer,FuelSurcharge,0.6415094339622641
+Final_UKMetricsReport,ProcessingDate,Orders,ShippedDate,0.6149870801033591
+Table_UKLogistics,OrderDate,Orders,ShippedDate,0.6149870801033591
+##TempUKLogisticsBuffer,OrderDate,Orders,ShippedDate,0.6149870801033591
+Final_UKMetricsReport,ProcessingDate,Orders,RequiredDate,0.6079295154185022
+Table_UKLogistics,OrderDate,Orders,RequiredDate,0.6079295154185022
+##TempUKLogisticsBuffer,OrderDate,Orders,RequiredDate,0.6079295154185022
+Final_UKMetricsReport,ProcessingDate,Orders,OrderDate,0.60625
+Table_UKLogistics,OrderDate,Orders,OrderDate,0.60625
+##TempUKLogisticsBuffer,OrderDate,Orders,OrderDate,0.60625
+Table_UKLogistics,UKLogisticsID,Order Details,Quantity,0.48214285714285715
+Table_UKLogistics,UKLogisticsID,Order Details,ProductID,0.4805194805194805
+Table_UKLogistics,UKLogisticsID,Products,ProductID,0.4805194805194805
+##TempUKLogisticsBuffer,TempID,Order Details,ProductID,0.4805194805194805
+##TempUKLogisticsBuffer,TempID,Products,ProductID,0.4805194805194805
+Table_UKLogistics,UKLogisticsID,Products,UnitsInStock,0.375
+Table_UKLogistics,UKLogisticsID,EmployeeTerritories,EmployeeID,0.24324324324324326
+Table_UKLogistics,UKLogisticsID,Employees,EmployeeID,0.24324324324324326
+Table_UKLogistics,UKLogisticsID,Orders,EmployeeID,0.24324324324324326
+vw_UKOrderMetrics,LoyaltyPoints,Order Details,ProductID,0.2222222222222222
+vw_UKOrderMetrics,LoyaltyPoints,Products,ProductID,0.2222222222222222
+Table_UKLogistics,UKLogisticsID,Categories,CategoryID,0.21621621621621623
+Table_UKLogistics,UKLogisticsID,Products,CategoryID,0.21621621621621623
+##TempUKLogisticsBuffer,TempID,Order Details,Quantity,0.18571428571428572
+Table_UKLogistics,UKLogisticsID,Products,ReorderLevel,0.15789473684210525
+##TempUKLogisticsBuffer,TempID,Products,UnitsInStock,0.15789473684210525
+Table_UKLogistics,UKLogisticsID,vw_UKOrderMetrics,LoyaltyPoints,0.15714285714285714
+vw_UKOrderMetrics,LoyaltyPoints,Products,UnitsInStock,0.14457831325301204
+vw_UKOrderMetrics,LoyaltyPoints,##TempUKLogisticsBuffer,TempID,0.14084507042253522
+vw_UKOrderMetrics,LoyaltyPoints,Products,SupplierID,0.140625
+vw_UKOrderMetrics,LoyaltyPoints,Suppliers,SupplierID,0.140625
+vw_UKOrderMetrics,LoyaltyPoints,Order Details,Quantity,0.13924050632911392
+Final_UKMetricsReport,FinalLoyaltyPoints,##TempUKLogisticsBuffer,TempID,0.13333333333333333
+Table_UKLogistics,LoyaltyPoints,##TempUKLogisticsBuffer,TempID,0.13333333333333333
+Final_UKMetricsReport,ReportID,Table_UKLogistics,LoyaltyPoints,0.11475409836065574
+Final_UKMetricsReport,ReportID,##TempUKLogisticsBuffer,LoyaltyPoints,0.11475409836065574
+Table_UKLogistics,UKLogisticsID,Region,RegionID,0.10810810810810811
+Table_UKLogistics,UKLogisticsID,Territories,RegionID,0.10810810810810811
+Final_UKMetricsReport,ReportID,Products,UnitsInStock,0.1
+Final_UKMetricsReport,ReportID,vw_UKOrderMetrics,LoyaltyPoints,0.0945945945945946
+##TempUKLogisticsBuffer,TempID,Products,UnitsOnOrder,0.09302325581395349
+Final_UKMetricsReport,FinalLoyaltyPoints,Order Details,ProductID,0.09090909090909091
+Final_UKMetricsReport,FinalLoyaltyPoints,Products,ProductID,0.09090909090909091
+Table_UKLogistics,LoyaltyPoints,Order Details,ProductID,0.09090909090909091
+Table_UKLogistics,LoyaltyPoints,Products,ProductID,0.09090909090909091
+##TempUKLogisticsBuffer,LoyaltyPoints,Order Details,ProductID,0.09090909090909091
+##TempUKLogisticsBuffer,LoyaltyPoints,Products,ProductID,0.09090909090909091
+Table_UKLogistics,UKLogisticsID,Orders,ShipVia,0.08108108108108109
+Table_UKLogistics,UKLogisticsID,Shippers,ShipperID,0.08108108108108109
+Final_UKMetricsReport,FinalLoyaltyPoints,Products,UnitsInStock,0.07894736842105263
+Table_UKLogistics,LoyaltyPoints,Products,UnitsInStock,0.07894736842105263
+##TempUKLogisticsBuffer,LoyaltyPoints,Products,UnitsInStock,0.07894736842105263
+Final_UKMetricsReport,CustomerID,Orders,CustomerID,0.07865168539325842
+Table_UKLogistics,CustomerID,Orders,CustomerID,0.07865168539325842
+vw_UKOrderMetrics,CustomerID,Orders,CustomerID,0.07865168539325842
+##TempUKLogisticsBuffer,CustomerID,Orders,CustomerID,0.07865168539325842
+Final_UKMetricsReport,CustomerID,Customers,CustomerID,0.07692307692307693
+Table_UKLogistics,CustomerID,Customers,CustomerID,0.07692307692307693
+vw_UKOrderMetrics,CustomerID,Customers,CustomerID,0.07692307692307693
+##TempUKLogisticsBuffer,CustomerID,Customers,CustomerID,0.07692307692307693
+vw_UKOrderMetrics,OrderID,Order Details,OrderID,0.06896551724137931
+Table_UKLogistics,UKLogisticsID,Products,UnitsOnOrder,0.06818181818181818
+vw_UKOrderMetrics,OrderID,Orders,OrderID,0.06746987951807229
+Final_UKMetricsReport,ReportID,Order Details,Quantity,0.0641025641025641
+Final_UKMetricsReport,FinalLoyaltyPoints,Order Details,Quantity,0.0547945205479452
+Table_UKLogistics,LoyaltyPoints,Order Details,Quantity,0.0547945205479452
+##TempUKLogisticsBuffer,LoyaltyPoints,Order Details,Quantity,0.0547945205479452
+Table_UKLogistics,OriginalOrderID,Order Details,OrderID,0.047979797979797977
+Final_UKMetricsReport,ProcessingDate,Employees,HireDate,0.046511627906976744
+Table_UKLogistics,OrderDate,Employees,HireDate,0.046511627906976744
+##TempUKLogisticsBuffer,OrderDate,Employees,HireDate,0.046511627906976744
+Table_UKLogistics,OriginalOrderID,Orders,OrderID,0.04457831325301205
+Final_UKMetricsReport,ReportID,Products,UnitsOnOrder,0.044444444444444446
+vw_UKOrderMetrics,OrderDate,Employees,HireDate,0.03278688524590164
+Final_UKMetricsReport,ReportID,Order Details,ProductID,0.02702702702702703
+Final_UKMetricsReport,ReportID,Products,ProductID,0.02702702702702703
+Final_UKMetricsReport,FinalLoyaltyPoints,Products,UnitsOnOrder,0.025
+Table_UKLogistics,LoyaltyPoints,Products,UnitsOnOrder,0.025
+##TempUKLogisticsBuffer,LoyaltyPoints,Products,UnitsOnOrder,0.025
+vw_UKOrderMetrics,LoyaltyPoints,Products,UnitsOnOrder,0.018867924528301886
+Final_UKMetricsReport,ReportID,Suppliers,PostalCode,0.015384615384615385
+Final_UKMetricsReport,FinalFuelSurcharge,Products,UnitPrice,0.010526315789473684
+Table_UKLogistics,FuelSurcharge,Products,UnitPrice,0.010526315789473684
+##TempUKLogisticsBuffer,FuelSurcharge,Products,UnitPrice,0.010526315789473684
+vw_UKOrderMetrics,FuelSurcharge,Orders,Freight,0.009478672985781991
+vw_UKOrderMetrics,FuelSurcharge,Products,UnitPrice,0.008771929824561403
+Final_UKMetricsReport,FinalFuelSurcharge,Order Details,UnitPrice,0.006802721088435374
+Table_UKLogistics,FuelSurcharge,Order Details,UnitPrice,0.006802721088435374
+##TempUKLogisticsBuffer,FuelSurcharge,Order Details,UnitPrice,0.006802721088435374
+vw_UKOrderMetrics,FuelSurcharge,Order Details,UnitPrice,0.006024096385542169
+Final_UKMetricsReport,FinalFuelSurcharge,Orders,Freight,0.0024067388688327317
+Table_UKLogistics,FuelSurcharge,Orders,Freight,0.0024067388688327317
+##TempUKLogisticsBuffer,FuelSurcharge,Orders,Freight,0.0024067388688327317
+Table_UKLogistics,OriginalOrderID,Orders,Freight,0.0011976047904191617
+vw_UKOrderMetrics,OrderID,Orders,Freight,0.00117096018735363

@@ -5,6 +5,7 @@
 import sys
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 import pytest
 
@@ -15,6 +16,7 @@ from aggregate import (
     attribute_filter,
     schema_key_columns,
     score_vectors,
+    target_features,
 )
 
 SR1 = [0.0, 1.0, 0.9]   # TR's attributes C1, C2, C3 against SR1 (C1 has no match: 0)
@@ -80,3 +82,14 @@ def test_key_filters():
     assert attribute_filter("name", keys)("ReportsTo")          # missed by the name rule
     assert not attribute_filter("schema", keys)("ReportsTo")
     assert not attribute_filter("name", keys)("RegionID")
+
+
+def test_target_features_compare_within_each_target():
+    part = pd.DataFrame({"family": ["f"] * 5, "scenario": [1] * 5,
+                         "target": ["T1", "T1", "T1", "T2", "T2"]}, index=[10, 11, 12, 13, 14])
+    x = [0.2, 0.8, 0.5, 0.3, 0.3]
+    f = target_features(part, x)
+    assert f[:, 0].tolist() == x
+    assert f[:, 1] == pytest.approx([-0.6, 0.0, -0.3, 0.0, 0.0])   # minus the best of the same target
+    assert f[:, 2].tolist() == [3.0, 1.0, 2.0, 1.5, 1.5]           # rank, ties averaged
+    assert f[:, 3] == pytest.approx(np.log([3, 3, 3, 2, 2]))       # log(number of candidates)

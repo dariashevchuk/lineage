@@ -18,6 +18,8 @@ Outputs in results/valentine/:
     metrics_by_family.csv          one row per variant x family, <metric>_mean and <metric>_std
     metrics_by_family_pooled.csv   one row per variant x family, all edges pooled
     metrics_overall.csv            one row per variant, all 180 scenarios pooled
+    prob_by_family.csv             one row per variant x family (and family "all"): how well the
+                                   probabilities fit, with all candidate edges of the family pooled
     python src/valentine_eval/evaluate.py
 """
 import argparse
@@ -102,6 +104,26 @@ def metrics(df, ranks, groups, threshold):
     return out.reset_index()
 
 
+def probability_fit(df, groups):
+    """Per group: mean probability of true and of false sources, share of true candidates, Brier."""
+    d = df.assign(sq_err=(df["prob"] - df["label"]) ** 2,
+                  p_true=df["prob"].where(df["label"] == 1),
+                  p_false=df["prob"].where(df["label"] == 0))
+    g = d.groupby(groups)
+    out = pd.DataFrame({
+        "p_true_sources": g["p_true"].mean(),
+        "p_false_sources": g["p_false"].mean(),
+        "share_true": g["label"].mean(),
+        "mean_p": g["prob"].mean(),
+        "brier": g["sq_err"].mean(),
+        "true_edges": g["label"].sum(),
+        "candidates": g.size(),
+    })
+    out.insert(2, "gap", out["p_true_sources"] - out["p_false_sources"])
+    out.insert(5, "calibration_error", out["mean_p"] - out["share_true"])
+    return out.reset_index()
+
+
 def family_mean_std(by_scenario):
     g = by_scenario.groupby(VARIANT + ["family"])
     out = g[METRICS].agg(["mean", "std"])
@@ -124,11 +146,14 @@ def main():
     by_family = family_mean_std(by_scenario)
     pooled = metrics(df, ranks, VARIANT + ["family"], args.threshold)
     overall = metrics(df, ranks, VARIANT, args.threshold)
+    prob_fit = pd.concat([probability_fit(df, VARIANT + ["family"]),
+                          probability_fit(df.assign(family="all"), VARIANT + ["family"])])
 
     by_scenario.round(4).to_csv(RESULTS / "metrics_by_scenario.csv", index=False)
     by_family.round(4).to_csv(RESULTS / "metrics_by_family.csv", index=False)
     pooled.round(4).to_csv(RESULTS / "metrics_by_family_pooled.csv", index=False)
     overall.round(4).to_csv(RESULTS / "metrics_overall.csv", index=False)
+    prob_fit.round(4).to_csv(RESULTS / "prob_by_family.csv", index=False)
 
     truth = load_truth(pd.read_csv(DATA_ROOT / "index.csv"))
     evaluable = int(wide.groupby(["matcher", "keys"])["label"].sum().iloc[0])

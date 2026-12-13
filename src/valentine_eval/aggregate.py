@@ -37,10 +37,20 @@ Attribute filter (--keys), for the foreign key question:
     schema  leave out attributes whose name is a primary or foreign key column of Northwind
 If the filter leaves nothing, all attributes are used (as in rules.py).
 
-Probability: every score is turned into P(S is a source of T) by Platt scaling, a 1-feature
-logistic regression score -> label, fitted per (matcher, keys, function) with 5-fold
-cross-validation grouped by scenario, so no scenario is scored by a model that saw it.
-Platt scaling on `mean` is the board's sigmoid with w and b tuned: p_mean.
+Probability: every score is turned into P(S is a source of T) by a logistic regression fitted
+per (matcher, keys, function) with 5-fold cross-validation grouped by scenario, so no scenario
+is scored by a model that saw it. Its inputs (--calibration target, the default):
+    the score,
+    the score minus the best score among T's candidates,
+    the rank of S among T's candidates,
+    log(number of T's candidates).
+The last three use only the other candidates of the same target, never the family name, so
+the same model works on a database whose scenario family is unknown. They matter because a
+source of a join or a union explains only part of T's attributes and so scores lower than the
+single source of a selection: with the score alone (--calibration score, Platt scaling), the
+probabilities are right on average over all scenarios but too low for join/uni families and
+too high for sel families. With the score alone on `mean`, this is the board's sigmoid with w
+and b tuned.
 
 Output: results/valentine/relation_scores.csv, one row per (scenario, matcher, keys, S, T),
 with a score column per function and a p_<function> column per function.
@@ -61,6 +71,8 @@ import numpy as np
 import pandas as pd
 from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import GroupKFold
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from rules import (
@@ -191,9 +203,22 @@ def calibration_feature(function, x):
     return np.log2(x) if function.startswith("softprod") else x
 
 
+def target_features(part, x):
+    """Calibration inputs: the score and how it compares with the other candidates of its target."""
+    s = pd.Series(x, index=part.index)
+    by_target = s.groupby([part["family"], part["scenario"], part["target"]])
+    return np.column_stack([
+        s,
+        s - by_target.transform("max"),
+        by_target.rank(ascending=False, method="average"),
+        np.log(by_target.transform("size")),
+    ])
+
+
 def platt_cv(x, y, groups, folds=FOLDS):
-    """Cross-validated P(label = 1 | x) with a 1-feature logistic regression."""
-    x = np.asarray(x, dtype=float).reshape(-1, 1)
+    """Cross-validated P(label = 1 | x) with a logistic regression on the columns of x."""
+    x = np.asarray(x, dtype=float)
+    x = x.reshape(-1, 1) if x.ndim == 1 else x
     y = np.asarray(y)
     out = np.full(len(y), np.nan)
     n_groups = len(np.unique(groups))
@@ -203,12 +228,13 @@ def platt_cv(x, y, groups, folds=FOLDS):
         if len(np.unique(y[train])) < 2:
             out[test] = y[train].mean()
             continue
-        model = LogisticRegression(C=1e4).fit(x[train], y[train])  # ~unregularized
-        out[test] = model.predict_proba(x[test])[:, 1]
+        model = make_pipeline(StandardScaler(),     # the inputs have different scales
+                              LogisticRegression(C=1e4, max_iter=1000))  # ~unregularized
+        out[test] = model.fit(x[train], y[train]).predict_proba(x[test])[:, 1]
     return out
 
 
-def add_probabilities(df, functions):
+def add_probabilities(df, functions, calibration="target"):
     df = df.reset_index(drop=True)
     groups = df["family"] + "/" + df["scenario"].astype(str)
     probs = {}
@@ -216,6 +242,8 @@ def add_probabilities(df, functions):
         p = pd.Series(np.nan, index=df.index)
         for _, part in df[df[fn].notna()].groupby(["matcher", "keys"]):
             x = calibration_feature(fn, part[fn].to_numpy())
+            if calibration == "target":
+                x = target_features(part, x)
             p.loc[part.index] = platt_cv(x, part["label"], groups.loc[part.index].to_numpy())
         probs[f"p_{fn}"] = p
     return pd.concat([df, pd.DataFrame(probs)], axis=1)
@@ -225,6 +253,9 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--keys", nargs="+", default=KEY_MODES, choices=KEY_MODES)
     ap.add_argument("--matchers", nargs="*", help="default: every matcher with score files")
+    ap.add_argument("--calibration", default="target", choices=["target", "score"],
+                    help="probability inputs: score + comparison with T's other candidates, "
+                         "or the score alone (Platt scaling)")
     args = ap.parse_args()
 
     index = pd.read_csv(DATA_ROOT / "index.csv")
@@ -263,7 +294,7 @@ def main():
     truth = load_truth(index)
     df = df.merge(truth, on=["family", "scenario", "source", "target"], how="left")
     df["label"] = df["label"].fillna(0).astype(int)
-    df = add_probabilities(df, functions)
+    df = add_probabilities(df, functions, args.calibration)
 
     df.round(6).to_csv(OUT, index=False)   # 4 decimals would create ties and change ranks
     print(f"{len(df)} candidate rows ({df['matcher'].nunique()} matchers x {len(args.keys)} key modes), "

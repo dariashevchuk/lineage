@@ -11,6 +11,8 @@ Sheets:
     detail         every metric for every scenario and variant
     lineage        P(S is a source of T) for every candidate pair, using the best variant
                    (highest overall MRR) of each matcher, with the rank of S among T's candidates
+    prob_by_family how well the probabilities fit per family, for one variant fixed in advance
+                   (attr_share, keys kept, see todo.md section 6) and every matcher
     board_example  the whiteboard example from the supervisor meeting
     fk_inflation, fk_effect, fk_filter_diff   the foreign key analysis (fk_analysis.py)
 
@@ -27,6 +29,9 @@ from evaluate import RESULTS, VARIANT
 
 OUT = RESULTS / "lineage_results.xlsx"
 FAMILY_ORDER = [f"{t}_{p}_tsf" for t in ("notrans", "linear", "nonlinear") for p in ("sel", "join", "uni")]
+# The variant shown in prob_by_family: chosen before looking at the per-family results
+# (best function overall, keys kept as decided in todo.md section 6), not the best per family.
+PROB_VARIANT = {"keys": "all", "function": "attr_share"}
 
 README = [
     ("Setup", ("For a target relation T and a candidate source S, v = best match score of each of T's "
@@ -44,9 +49,16 @@ README = [
                   "From an LLM brainstorm: median, min, harmonic, power_mean_p2, lse_b5 (soft max), "
                   "logodds (mean logit), cov_mean (mean x share matched), attr_share (each attribute's "
                   "score split among all candidates of T). Definitions: aggregate.py docstring.")),
-    ("prob / p_*", ("P(S is a source of T): the score calibrated by a 1-feature logistic regression "
-                    "(Platt scaling), 5-fold cross-validated by scenario. For 'mean' this is the board's "
-                    "sigmoid with w and b tuned.")),
+    ("prob / p_*", ("P(S is a source of T): a logistic regression, 5-fold cross-validated by scenario, "
+                    "on the score, the score minus the best score among T's candidates, the rank of S "
+                    "among T's candidates and log(number of T's candidates). It never uses the family "
+                    "name. Without the three comparisons, the probabilities were too low for join/uni "
+                    "families and too high for sel families.")),
+    ("prob_by_family", ("p_true_sources / p_false_sources: mean probability given to true / false "
+                        "candidates; gap: their difference; share_true: real share of true candidates; "
+                        "calibration_error: mean_p - share_true (0 = right on average); brier: mean "
+                        "squared error of the probability (lower is better). All candidate edges of "
+                        "the family pooled; family 'all' = every scenario.")),
     ("hits@N, mrr", ("Rank of each true source among T's candidates (other true sources left out, ties "
                      "averaged). hits@N = share ranked in the top N; mrr = mean of 1/rank.")),
     ("auroc, ap", ("Threshold-free separation of true from false candidate edges (ROC area, average "
@@ -94,11 +106,18 @@ def lineage(overall, scores):
     return out.sort_values(["matcher", "family", "scenario", "target", "rank"])
 
 
+def prob_by_family(fit):
+    d = fit[(fit["keys"] == PROB_VARIANT["keys"]) & (fit["function"] == PROB_VARIANT["function"])].copy()
+    d["family"] = pd.Categorical(d["family"], FAMILY_ORDER + ["all"], ordered=True)
+    return d.sort_values(["matcher", "family"]).reset_index(drop=True)
+
+
 def main():
     by_family = pd.read_csv(RESULTS / "metrics_by_family.csv")
     overall = pd.read_csv(RESULTS / "metrics_overall.csv")
     detail = pd.read_csv(RESULTS / "metrics_by_scenario.csv")
     scores = pd.read_csv(RESULTS / "relation_scores.csv")
+    fit = pd.read_csv(RESULTS / "prob_by_family.csv")
 
     sheets = {
         "readme": pd.DataFrame(README, columns=["item", "meaning"]),
@@ -107,6 +126,7 @@ def main():
         "overall": overall,
         "detail": detail,
         "lineage": lineage(overall, scores),
+        "prob_by_family": prob_by_family(fit),
         "board_example": board_example(),
     }
     for name in ("fk_inflation", "fk_effect", "fk_filter_diff"):

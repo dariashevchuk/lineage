@@ -1,5 +1,5 @@
-import tensorflow as tf
 from tensorflow.keras import layers, models
+
 
 def create_gan_components(num_nodes, num_rels, latent_dim=300):
     # --- DISCRIMINATOR ---

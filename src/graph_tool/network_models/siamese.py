@@ -1,6 +1,17 @@
 
-import tensorflow as tf
-from tensorflow.keras.layers import Input, Embedding, Bidirectional, LSTM, Dense, Concatenate, Dot, Lambda, Flatten, Reshape, Normalization, GlobalMaxPooling1D
+from tensorflow.keras.layers import (
+    LSTM,
+    Bidirectional,
+    Concatenate,
+    Dense,
+    Dot,
+    Embedding,
+    Flatten,
+    GlobalMaxPooling1D,
+    Input,
+    Normalization,
+    Reshape,
+)
 from tensorflow.keras.models import Model
 
 

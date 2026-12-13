@@ -1,7 +1,9 @@
-import owlready2 as owl
 import csv
 import os
+
+import owlready2 as owl
 from helpers import parse_name
+
 
 def load_base_ontology():
     owl.onto_path.append(f"{os.getcwd()}/ontology")
@@ -38,7 +40,7 @@ def create_graph(ontology, source_directory, use_constraints = False, use_schema
             onto_table.label = [viewName]
             onto_table.title = [viewName]
             columns = [column.strip() for column in csvfile.readline().split(';')]
-            data_types = [column.strip() for column in csvfile.readline().split(';')]
+            csvfile.readline()  # data types row, unused
             onto_columns = []
             for coli, column in enumerate(columns):
                 # dtype = data_types[coli]
@@ -85,7 +87,7 @@ def create_graph(ontology, source_directory, use_constraints = False, use_schema
             reader = csv.reader(csvfile, delimiter=';')
             col_names = {}
             for row in reader:
-                [column, dtype, length, nullable, default] = row
+                [column, dtype, length, nullable, _default] = row
                 onto_column = ontology.Column(directory + '_' + column)
                 onto_column.label.append(column)
                 col_names[column] = onto_column 
@@ -167,7 +169,7 @@ def create_graph(ontology, source_directory, use_constraints = False, use_schema
                 with open(source_directory + '/' + directory+'.fks.csv', newline='', encoding='utf8') as csvfile:  
                     cstr_reader = csv.reader(csvfile, delimiter=';')   
                     for row__ in cstr_reader:
-                        [name, col_name, table, col_name2] = row__
+                        [name, col_name, _table, _col_name2] = row__
                         column = col_names[col_name]
                         table_name = name.split('_')[-1]
                         onto_table = ontology.search_one(iri="*" + table_name )

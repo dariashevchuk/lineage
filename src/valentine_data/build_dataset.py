@@ -36,8 +36,8 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO_ROOT / "src" / "benchmark_tool"))
 os.chdir(REPO_ROOT)  # the benchmark_tool modules use repo-relative paths
 
-import database  # noqa: E402
-from config import db_database  # noqa: E402
+import database
+from config import db_database
 
 SCRIPTS_DIR = REPO_ROOT / "src" / "SQL_scripts"
 TSF_FAMILIES = [f"{kind}_{op}_tsf"
@@ -139,7 +139,7 @@ def reset_to_base(conn, base_objects):
             keyword = dict(DROP_ORDER)[obj_type]
             try:
                 execute(conn, f"DROP {keyword} {quote(name)}")
-            except Exception:
+            except Exception:  # noqa: BLE001
                 failed.append((name, obj_type))
         leftovers = failed
     if leftovers:
@@ -190,7 +190,7 @@ def run_scenario(conn, family, number, out_dir, base_objects, base_manifest, ful
     try:
         with contextlib.redirect_stdout(log):
             database.execute_sql_script(conn, script_path.read_text(encoding="utf-8"), verbose=True)
-    except Exception as exc:  # keep what was created before the failing batch
+    except Exception as exc:  # noqa: BLE001 - keep what was created before the failing batch
         status, error = "failed", str(exc).strip().splitlines()[-1][:300]
     if status != "ok":
         (scenario_dir / "run.log").write_text(log.getvalue(), encoding="utf-8")

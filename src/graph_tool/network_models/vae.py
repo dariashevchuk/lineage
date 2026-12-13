@@ -1,13 +1,14 @@
 import tensorflow as tf
 from tensorflow.keras import layers, models
 
+
 class KLLatentLayer(layers.Layer):
     """
     Custom layer that performs the reparameterization trick 
     and adds the KL divergence loss automatically.
     """
     def __init__(self, **kwargs):
-        super(KLLatentLayer, self).__init__(**kwargs)
+        super().__init__(**kwargs)
 
     def call(self, inputs):
         z_mean, z_log_var = inputs

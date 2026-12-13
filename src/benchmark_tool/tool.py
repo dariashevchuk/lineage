@@ -1,10 +1,13 @@
+import os
+from contextlib import ExitStack
+from pathlib import Path
+
 import database
 import helpers
 import knowledge_graph
-from config import csv_test_directory, csv_train_directory, csv_nn_directory
-import os
-import random
-from helpers import use_constraints, use_schema, use_fks, use_data
+from config import csv_nn_directory, csv_test_directory, csv_train_directory
+from helpers import use_constraints, use_data, use_fks, use_schema
+
 scenario_types = {
     1 : 'select',
     2 : 'transformation',
@@ -79,32 +82,25 @@ def create_csv_data(target_directory):
     for table in table_data:
         (db_name, onto_name, file_name) = table
         db_name_f = db_name.strip('[').rstrip(']')
-        table_file = open(os.path.join(target_directory,file_name), 'w+', encoding='utf8')
        
         schema = database.get_table_schema(connection, db_name_f)
         schema_filename = onto_name+".schema.csv"
-        schema_file = open(os.path.join(target_directory,schema_filename), 'w+', encoding='utf8')
-        for entry in schema:
-            schema_file.write(";".join([str(attr).replace(';',',') for attr in entry]) + os.linesep[0])
+        with open(os.path.join(target_directory,schema_filename), 'w+', encoding='utf8') as schema_file:
+                    schema_file.writelines(";".join([str(attr).replace(';',',') for attr in entry]) + os.linesep[0] for entry in schema)
         constraints = database.get_table_constraints(connection, db_name_f)
         constraints_filename = onto_name+".constraints.csv"
-        constraints_file = open(os.path.join(target_directory,constraints_filename), 'w+', encoding='utf8')
-        for entry in constraints:
-            constraints_file.write(";".join([str(attr).replace(';',',') for attr in entry]) + os.linesep[0])
+        with open(os.path.join(target_directory,constraints_filename), 'w+', encoding='utf8') as constraints_file:
+                    constraints_file.writelines(";".join([str(attr).replace(';',',') for attr in entry]) + os.linesep[0] for entry in constraints)
             
         fks = database.get_table_fks(connection, db_name_f)
         fks_filename = onto_name+".fks.csv"
-        fks_file = open(os.path.join(target_directory,fks_filename), 'w+', encoding='utf8')
-        for entry in fks:
-            fks_file.write(";".join([str(attr).replace(';',',') for attr in entry]) + os.linesep[0])
+        with open(os.path.join(target_directory,fks_filename), 'w+', encoding='utf8') as fks_file:
+                    fks_file.writelines(";".join([str(attr).replace(';',',') for attr in entry]) + os.linesep[0] for entry in fks)
             
-        for entry in database.get_all_data(connection, db_name):
-            parsed_entry = [str(cell).replace(';',',') for cell in entry]
-            table_file.write(";".join(parsed_entry) + os.linesep[0])
-        fks_file.close()
-        constraints_file.close()
-        schema_file.close()
-        table_file.close()
+        with open(os.path.join(target_directory,file_name), 'w+', encoding='utf8') as table_file:
+            for entry in database.get_all_data(connection, db_name):
+                parsed_entry = [str(cell).replace(';',',') for cell in entry]
+                table_file.write(";".join(parsed_entry) + os.linesep[0])
     view_data = [] 
     print('Skipped lineage entries (has to be greater than 0 in the training set for the system to be evaluated properly): ', skipped_lineage_entries)
     for view_info in database.get_all_views_info(connection):
@@ -116,52 +112,43 @@ def create_csv_data(target_directory):
         view_data.append((db_name, onto_name, file_name))
     for view in view_data:
         (db_name, onto_name, file_name) = view
-        view_file = open(os.path.join(target_directory,file_name), 'w+', encoding='utf8')
-        for entry in database.get_all_data(connection, db_name):
-            parsed_entry = [str(cell).replace(';','.') for cell in entry]
-            view_file.write(";".join(parsed_entry) + os.linesep[0])
-        view_file.close()
+        with open(os.path.join(target_directory,file_name), 'w+', encoding='utf8') as view_file:
+            for entry in database.get_all_data(connection, db_name):
+                parsed_entry = [str(cell).replace(';','.') for cell in entry]
+                view_file.write(";".join(parsed_entry) + os.linesep[0])
     connection.close()
 def create_training_files(ontology, inductive = False, suffix = ''):
-    experiment = open('src/graph_tool/experiment', 'r').read().strip()
-    if inductive:
-        train_file = open(f'csv/kgs/{experiment}/train_gold.txt','w+', encoding='utf8')
-        test_file = open(f'csv/kgs/{experiment}/test.txt','w+', encoding='utf8')
-    else:
-        train_file = open(f'csv/kgs/{experiment}/train.txt','w+', encoding='utf8')
-
-    for individual in ontology.individuals():
-        for prop in individual.get_properties():
-            for value in prop[individual]:
-                if(hasattr(value,'name')):
-                    value_str = value.name
-                else:
-                    value_str = str(value)
-                value_str = value_str.replace(' ','_')
-                value_str = value_str.replace('put-dataset-data-lineage-individuals-base.','')
-                value_str = value_str.replace('training_files\\train_kg.','')
-                value_str = value_str.replace('training_files\\test_kg.','')
-                individual_name = 'ind_' + individual.name if inductive else 'orig_' + individual.name
-                value_name = 'ind_' + value_str if inductive else 'orig_' + value_str
-                rng = random.random() 
-                # if rng < 0.9 : continue
-                rng = random.random() 
-                if inductive:
-                    if 'derived' not in prop.python_name.lower():
+    experiment = Path('src/graph_tool/experiment').read_text().strip()
+    train_name = 'train_gold.txt' if inductive else 'train.txt'
+    with ExitStack() as stack:
+        train_file = stack.enter_context(open(f'csv/kgs/{experiment}/{train_name}','w+', encoding='utf8'))
+        if inductive:
+            test_file = stack.enter_context(open(f'csv/kgs/{experiment}/test.txt','w+', encoding='utf8'))
+        for individual in ontology.individuals():
+            for prop in individual.get_properties():
+                for value in prop[individual]:
+                    if(hasattr(value,'name')):
+                        value_str = value.name
+                    else:
+                        value_str = str(value)
+                    value_str = value_str.replace(' ','_')
+                    value_str = value_str.replace('put-dataset-data-lineage-individuals-base.','')
+                    value_str = value_str.replace('training_files\\train_kg.','')
+                    value_str = value_str.replace('training_files\\test_kg.','')
+                    individual_name = 'ind_' + individual.name if inductive else 'orig_' + individual.name
+                    value_name = 'ind_' + value_str if inductive else 'orig_' + value_str
+                    # rng = random.random()
+                    # if rng < 0.9 : continue
+                    if inductive:
+                        if 'derived' not in prop.python_name.lower():
+                            train_file.write(f"{value_name}\t{prop.python_name+'_inverse'}\t{individual_name}\n")
+                            train_file.write(f"{individual_name}\t{prop.python_name}\t{value_name}\n")
+                        else:
+                            test_file.write(f"{value_name}\t{prop.python_name+'_inverse'}\t{individual_name}\n")
+                            test_file.write(f"{individual_name}\t{prop.python_name}\t{value_name}\n")
+                    else:
                         train_file.write(f"{value_name}\t{prop.python_name+'_inverse'}\t{individual_name}\n")
                         train_file.write(f"{individual_name}\t{prop.python_name}\t{value_name}\n")
-                    else:
-                        test_file.write(f"{value_name}\t{prop.python_name+'_inverse'}\t{individual_name}\n")
-                        test_file.write(f"{individual_name}\t{prop.python_name}\t{value_name}\n")
-                else:
-                    train_file.write(f"{value_name}\t{prop.python_name+'_inverse'}\t{individual_name}\n")
-                    train_file.write(f"{individual_name}\t{prop.python_name}\t{value_name}\n")
-
-                    
-
-    train_file.close()
-    if inductive:
-        test_file.close()
     
 
 
@@ -225,7 +212,7 @@ def main():
                 for scenario_number in chosen_scenarios:
                     try:
                         database.create_scenario(connection, scenario_types[scenario_type+1], scenario_number, verbose=True)
-                    except Exception as ex:
+                    except Exception:  # noqa: BLE001
                         print(scenario_types[scenario_type+1], scenario_number, 'failed')
             print('Generating CSVs...')
             create_csv_data(csv_train_directory)
@@ -251,7 +238,7 @@ def main():
                 for scenario_number in chosen_scenarios:
                     try:
                         database.create_scenario(connection, scenario_types[scenario_type+1], scenario_number, verbose=True)
-                    except Exception as ex:
+                    except Exception:  # noqa: BLE001
                         print(scenario_types[scenario_type+1], scenario_number, 'failed')
             print('Generating CSVs...')
             create_csv_data(csv_test_directory)
@@ -286,4 +273,4 @@ def main():
         if(running): input('Continue...')
 if __name__ == "__main__":
 
-    main()
+    main()

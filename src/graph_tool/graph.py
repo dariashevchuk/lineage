@@ -1,6 +1,8 @@
-import numpy as np
-import tqdm
 from collections import deque
+
+import numpy as np
+
+
 class Edge:
     def __init__(self, node1, node2, relationship):
         self.node1 = node1
@@ -11,7 +13,7 @@ class Edge:
     def __hash__(self):
         return hash(self.node1.value + self.node2.value + self.relationship.name) 
     def __str__(self):
-        return f"{str(self.node1)} {str(self.relationship)}  {str(self.node2)}"
+        return f"{self.node1!s} {self.relationship!s}  {self.node2!s}"
 class Relationship:
     """Hashable relationship with its name as ID"""
     def __init__(self, name):
@@ -100,7 +102,7 @@ class Graph:
             ], dtype=np.int32)
         except KeyError as ke:
             print(f"KeyError: {ke}. This likely means that the graph contains a node or relationship that was not properly indexed. Please check that all nodes and relationships have been added to the graph and that finalize() has been called.")
-            raise ke
+            raise
 
         num_pos = len(pos_triples)
         num_nodes = len(self.nodes)

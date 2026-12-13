@@ -11,8 +11,8 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO_ROOT / "src" / "valentine_data"))
 
-import build_dataset as bd  # noqa: E402  (also puts src/benchmark_tool on sys.path)
-import database  # noqa: E402
+import build_dataset as bd
+import database
 
 SCRIPTS_DIR = bd.SCRIPTS_DIR
 FAMILIES = bd.TSF_FAMILIES

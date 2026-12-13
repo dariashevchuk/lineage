@@ -1,23 +1,21 @@
-import tensorflow
+from pathlib import Path
+
 from tensorflow.python.client import device_lib
+
 print(device_lib.list_local_devices())
 
-from tqdm import tqdm
-import numpy as np
-import random
-from collections import deque
-from tensorflow.keras.layers import Input, Dense, Embedding, Concatenate, Dot, Normalization, Lambda, LSTM, Bidirectional, MaxPooling2D, Flatten, Reshape, GlobalMaxPooling1D
-from tensorflow.keras.models import Model
-from tensorflow.keras.preprocessing.sequence import pad_sequences
-import numpy as np
-from network_models.siamese import create_siamese_model
-from network_models.autoencoder import create_autoencoder   
-from network_models.vae import create_vae_model   
-from network_models.attention import create_gat_model   
 
-experiment = open('experiment', 'r').read().strip()
-network = open('network', 'r').read().strip()
-lines = open(f'../../csv/kgs/{experiment}/test_paths_output.txt', 'r').readlines()
+import numpy as np
+from network_models.attention import create_gat_model
+from network_models.autoencoder import create_autoencoder
+from network_models.siamese import create_siamese_model
+from network_models.vae import create_vae_model
+from tensorflow.keras.preprocessing.sequence import pad_sequences
+
+experiment = Path('experiment').read_text().strip()
+network = Path('network').read_text().strip()
+with open(f'../../csv/kgs/{experiment}/test_paths_output.txt') as f:
+    lines = f.readlines()
 i = 0
 skips = 0
 noskips = 0
@@ -98,12 +96,12 @@ if network == 'vae':
 if network == 'siamese':
     m = create_siamese_model(num_nodes=41, num_rels=41)
 if network == 'gat':
-    m = create_gat_model()
+    m = create_gat_model(num_nodes=41, num_rels=41)
 if network == 'autoencoder':
     m = create_autoencoder(num_nodes=41, num_rels=41)
 m.load_weights(f'../../csv/kgs/{experiment}/model_{network}.h5')
 
-from sklearn.metrics import classification_report, confusion_matrix
+from sklearn.metrics import classification_report
 
 #precision, recall, f1
 if network == 'vae':
@@ -116,7 +114,12 @@ if network == 'vae':
 if network == 'siamese':
     y_est = m.predict([X_p1,X_p2,X_p3,X_rel])
 if network == 'gat':
-    m = create_gat_model()
+    y_est = m.predict({
+    "p1_input": X_p1,
+    "p2_input": X_p2,
+    "p3_input": X_p3,
+    "rel_input": X_rel
+    })
 if network == 'autoencoder':
     y_est = m.predict({
     "p1_input": X_p1,
@@ -138,7 +141,8 @@ print(classification_report(Y, (y_est > 0.95).astype(int)))
 
 
 
-from sklearn.metrics import precision_recall_curve, auc, roc_auc_score
+from sklearn.metrics import auc, precision_recall_curve, roc_auc_score
+
 precision, recall, thresholds = precision_recall_curve(Y, y_est)
 auprc = auc(recall, precision)
 print(f"\nAUPRC (Area Under PR Curve): {auprc:.4f}")

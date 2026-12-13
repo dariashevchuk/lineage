@@ -1,20 +1,21 @@
-import tensorflow
+from pathlib import Path
+
 from tensorflow.python.client import device_lib
+
 print(device_lib.list_local_devices())
 
-from tqdm import tqdm
-import numpy as np
-import random
-from collections import deque
-from network_models.vae import create_vae_model
-from network_models.attention import create_gat_model
-from network_models.siamese import create_siamese_model
-from network_models.autoencoder import create_autoencoder
-from network_models.gan import create_gan_components
-experiment = open('experiment', 'r').read().strip()
-network = open('network', 'r').read().strip()
 
-lines = open(f'../../csv/kgs/{experiment}/paths_output.train.txt', 'r').readlines()
+import numpy as np
+from network_models.attention import create_gat_model
+from network_models.autoencoder import create_autoencoder
+from network_models.siamese import create_siamese_model
+from network_models.vae import create_vae_model
+
+experiment = Path('experiment').read_text().strip()
+network = Path('network').read_text().strip()
+
+with open(f'../../csv/kgs/{experiment}/paths_output.train.txt') as f:
+    lines = f.readlines()
 i = 0
 skips = 0
 noskips = 0
@@ -59,8 +60,10 @@ while i < len(lines):
     X_conn_based_rels.append([np.array(rel1).astype(np.int32),])
 print(f"skips: {skips} noskips: {noskips}")
 
-from tensorflow.keras.preprocessing.sequence import pad_sequences
 import numpy as np
+from tensorflow.keras.preprocessing.sequence import pad_sequences
+
+
 # Ensure every element is a simple Python list or Numpy array of integers
 def clean_sequence(data):
     # This converts everything to a list of numpy arrays
@@ -112,7 +115,7 @@ if network == 'vae' or network == 'autoencoder':
             batch_size=32,
 
         )
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001
         print(e)
 if network == 'siamese' or network == 'gat':
     try: 
@@ -128,7 +131,7 @@ if network == 'siamese' or network == 'gat':
             batch_size=32,
 
         )
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001
         print(e)
 
 m.save(f'../../csv/kgs/{experiment}/model_{network}.h5')

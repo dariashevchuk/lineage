@@ -151,7 +151,7 @@ def main():
         try:
             common.apply_scenario(conn, family, number)
             status = ""
-        except Exception as exc:  # keep the objects made before the failing batch
+        except Exception as exc:  # noqa: BLE001 - keep the objects made before the failing batch
             status = f"  FAILED: {str(exc).strip().splitlines()[-1][:120]}"
         # Read while the connection is open, so ##temp tables still exist.
         schemas = read_schemas(conn, objects_to_describe(conn, common.new_objects(conn, base)), label)

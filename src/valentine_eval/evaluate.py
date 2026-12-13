@@ -21,15 +21,14 @@ Outputs in results/valentine/:
     python src/valentine_eval/evaluate.py
 """
 import argparse
-from pathlib import Path
-
 import sys
+from pathlib import Path
 
 import pandas as pd
 from sklearn.metrics import average_precision_score
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from aggregate import DATA_ROOT, load_truth  # noqa: E402
+from aggregate import DATA_ROOT, load_truth
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 RESULTS = REPO_ROOT / "results" / "valentine"

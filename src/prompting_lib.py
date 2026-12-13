@@ -1,11 +1,7 @@
-import json
 import openai
-from os import path
+
+
 class Prompt:
-    def __init__(self, context, task, name):
-        self.context = context
-        self.task = task
-        self.name = name
     def __init__(self, context, task, sinp, sout, code, name):
         self.context = context
         self.code = code
@@ -72,9 +68,9 @@ class Prompt:
     def save_transformed(self):
         for i in range(1,2):
             with open(f'transformations/{self.name}.{i}.answer', 'w+', encoding='utf-8') as file:
-                file.write(self.answers[i-1])
+                file.write(self.answers[i-1] or '')
     def save(self):
         for i in range(1,6):
             with open(f'answers/{self.name}.{i}.answer', 'w+', encoding='utf-8') as file:
-                file.write(self.answers[i-1])
+                file.write(self.answers[i-1] or '')
 

@@ -22,8 +22,15 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from aggregate import load_truth, schema_key_columns  # noqa: E402
-from rules import DATA_ROOT, RESULTS, SCORES_DIR, best_matches, is_id, scenario_tables  # noqa: E402
+from aggregate import load_truth, schema_key_columns
+from rules import (
+    DATA_ROOT,
+    RESULTS,
+    SCORES_DIR,
+    best_matches,
+    is_id,
+    scenario_tables,
+)
 
 EFFECT_FUNCTIONS = ["sum", "mean", "count_t0.5", "softprod_t0.8", "geomean", "noisy_or", "attr_share"]
 

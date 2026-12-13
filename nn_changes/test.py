@@ -1,33 +1,26 @@
-import os
-import sys
-import numpy as np
-import random
 import argparse
+import os
 import pickle
-import tensorflow as tf
+import random
 from collections import defaultdict
 from copy import deepcopy
-from sklearn.utils import shuffle
-from tqdm import tqdm
 
+import numpy as np
+import tensorflow as tf
 
-from tensorflow import keras
-
-from sklearn import datasets, metrics
 #from sklearn.model_selection import train_test_split
 #from sklearn.linear_model import LogisticRegression
 #from sklearn.metrics import average_precision_score, precision_recall_curve
-from sklearn.metrics import auc
+from sklearn.utils import shuffle
+from tensorflow import keras
+from tqdm import tqdm
 
 os.environ['TF_CPP_MIN_LOG_LEVEL'] = '2'
 def get_max(t):
-    import tensorflow as tf
     return tf.reduce_max(t, axis=1)
 def get_sum(t):
-    import tensorflow as tf
     return tf.reduce_sum(t, axis=1)
 def l2norm(t):
-    import tensorflow as tf
     return tf.math.l2_normalize(t, axis=1)
 
 
@@ -172,11 +165,11 @@ class ObtainPathsByDynamicProgramming:
     '''
     def obtain_paths(self, mode, s, t_input, lower_bd, upper_bd, one_hop):
 
-        if type(lower_bd) != type(1) or lower_bd < 1:
+        if type(lower_bd) != int or lower_bd < 1:
             
             raise TypeError("!!! invalid lower bound setting, must >= 1 !!!")
             
-        if type(upper_bd) != type(1) or upper_bd < 1:
+        if type(upper_bd) != int or upper_bd < 1:
             
             raise TypeError("!!! invalid upper bound setting, must >= 1 !!!")
             
@@ -258,7 +251,6 @@ class ObtainPathsByDynamicProgramming:
                         helper(t, path + [r], on_path_en.union({t}), res, qualified_t, 
                                lower_bd, upper_bd, one_hop, count_dict)
 
-        length_dict = defaultdict(int)
         count_dict = defaultdict(int)
         
         helper(s, [], {s}, res, qualified_t, lower_bd, upper_bd, one_hop, count_dict)
@@ -300,10 +292,10 @@ def path_based_relation_scoring(s, t, lower_bd, upper_bd, one_hop, id2relation, 
 
             path_1, path_2, path_3 = temp_pair[0], temp_pair[1], temp_pair[2]
 
-            list_1 = list()
-            list_2 = list()
-            list_3 = list()
-            list_r = list()
+            list_1 = []
+            list_2 = []
+            list_3 = []
+            list_r = []
 
             for i in range(len(id2relation)):
 
@@ -368,10 +360,10 @@ def path_based_triple_scoring(s, r, t, lower_bd, upper_bd, one_hop, id2relation,
     
     if len(path_holder) >= 3:
         
-        list_1 = list()
-        list_2 = list()
-        list_3 = list()
-        list_r = list()
+        list_1 = []
+        list_2 = []
+        list_3 = []
+        list_r = []
     
         #iterate over path_1
         while count < 10:
@@ -438,13 +430,13 @@ def subgraph_relation_scoring(s, t, lower_bd, upper_bd, one_hop, id2relation, mo
         while count < 10:
             
             #lists holding the input to the network
-            list_s_1 = list()
-            list_s_2 = list()
-            list_s_3 = list()
-            list_t_1 = list()
-            list_t_2 = list()
-            list_t_3 = list()
-            list_r = list()
+            list_s_1 = []
+            list_s_2 = []
+            list_s_3 = []
+            list_t_1 = []
+            list_t_2 = []
+            list_t_3 = []
+            list_r = []
 
             #randomly obtain three paths
             temp_s = random.sample(path_s, 3)
@@ -531,13 +523,13 @@ def subgraph_triple_scoring(s, r, t, lower_bd, upper_bd, one_hop, id2relation, m
         path_s, path_t = list(path_s), list(path_t)
         
         #lists holding the input to the network
-        list_s_1 = list()
-        list_s_2 = list()
-        list_s_3 = list()
-        list_t_1 = list()
-        list_t_2 = list()
-        list_t_3 = list()
-        list_r = list()
+        list_s_1 = []
+        list_s_2 = []
+        list_s_3 = []
+        list_t_1 = []
+        list_t_2 = []
+        list_t_3 = []
+        list_r = []
         
         count = 0
         while count < 10:
@@ -647,7 +639,6 @@ if __name__ == "__main__":
     id2relation_ini = deepcopy(id2relation)
     
     num_r = len(id2relation)
-    num_r
     keras.config.enable_unsafe_deserialization()
     #load the model
     model = keras.models.load_model('./weight_bin/' + model_name_ + '.h5', safe_mode=False,     custom_objects={
@@ -670,7 +661,7 @@ if __name__ == "__main__":
 
 
     #load the test dataset
-    one_hop_ind = dict() 
+    one_hop_ind = {} 
     data_ind = set()
     s_t_r_ind = defaultdict(set)
     
@@ -689,7 +680,7 @@ if __name__ == "__main__":
         raise ValueError('unseen relation!')
 
     #load the test dataset
-    one_hop_ind_test = dict() 
+    one_hop_ind_test = {} 
     data_ind_test = set()
     s_t_r_ind_test = defaultdict(set)
     
@@ -710,7 +701,7 @@ if __name__ == "__main__":
 
 
     #load the validation for existing triple removal when ranking
-    one_hop_ind_valid = dict() 
+    one_hop_ind_valid = {} 
     data_ind_valid = set()
     s_t_r_ind_valid = defaultdict(set)
     
@@ -750,7 +741,7 @@ if __name__ == "__main__":
     pos_triples = list(data_ind_test)
     
     #we build the negative samples by randomly replace head or tail entity in the triple.
-    neg_triples = list()
+    neg_triples = []
     
     for i in tqdm(range(len(pos_triples)), desc='relation corrupted ranking: generating test data'):
         
@@ -851,7 +842,7 @@ if __name__ == "__main__":
     
     for i in tqdm(range(len(selected)), desc='Hits@N for entity corrupted ranking'):
         
-        triple_list = list()
+        triple_list = []
         
         #score the true triple
         s_pos, r_pos, t_pos = selected[i][0], selected[i][1], selected[i][2]
@@ -979,7 +970,7 @@ if __name__ == "__main__":
             score_dict[r] += score_dict_subg[r]
         
         #[... [score, r], ...]
-        temp_list = list()
+        temp_list = []
         
         for r in id2relation:
             

@@ -9,8 +9,13 @@ import pandas as pd
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from aggregate import (aggregate, aggregate_target, attribute_filter, schema_key_columns,
-                       score_vectors)  # noqa: E402
+from aggregate import (
+    aggregate,
+    aggregate_target,
+    attribute_filter,
+    schema_key_columns,
+    score_vectors,
+)
 
 SR1 = [0.0, 1.0, 0.9]   # TR's attributes C1, C2, C3 against SR1 (C1 has no match: 0)
 SR2 = [1.0, 0.2, 0.1]

@@ -22,37 +22,37 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from aggregate import BOARD_B, aggregate_target  # noqa: E402
-from evaluate import RESULTS, VARIANT  # noqa: E402
+from aggregate import BOARD_B, aggregate_target
+from evaluate import RESULTS, VARIANT
 
 OUT = RESULTS / "lineage_results.xlsx"
 FAMILY_ORDER = [f"{t}_{p}_tsf" for t in ("notrans", "linear", "nonlinear") for p in ("sel", "join", "uni")]
 
 README = [
-    ("Setup", "For a target relation T and a candidate source S, v = best match score of each of T's "
-              "attributes against S (0 if no match). Only T's attributes are used: a restriction of "
-              "the hypothesis set. score(T, S) = f(v)."),
-    ("Candidates", "Every ordered pair S -> T where T is a relation the scenario created and S is any "
-                   "other relation of the scenario (Northwind or created). Empty relations are skipped."),
-    ("matcher", "Valentine matcher. coma (schema + instances), cupid and similarity_flooding (schema), "
-                "jaccard and distribution (instances). Instance-based matchers get the real rows."),
-    ("keys", "all: every attribute of T. name: attributes ending in 'ID' left out. schema: Northwind "
-             "primary/foreign key attribute names left out."),
-    ("function", "sum, mean (= sum / n), count_t<tau> (attributes with score > tau), softprod_t<tau> "
-                 "(product of 1 if score > tau else 0.5), sigmoid (1/(1+e^-(sum/n + b)), b = -0.5), "
-                 "max, noisy_or (1 - prod(1 - s)), geomean, top2_mean, rules_r1/r12/r123 (rules.py). "
-                 "From an LLM brainstorm: median, min, harmonic, power_mean_p2, lse_b5 (soft max), "
-                 "logodds (mean logit), cov_mean (mean x share matched), attr_share (each attribute's "
-                 "score split among all candidates of T). Definitions: aggregate.py docstring."),
-    ("prob / p_*", "P(S is a source of T): the score calibrated by a 1-feature logistic regression "
-                   "(Platt scaling), 5-fold cross-validated by scenario. For 'mean' this is the board's "
-                   "sigmoid with w and b tuned."),
-    ("hits@N, mrr", "Rank of each true source among T's candidates (other true sources left out, ties "
-                    "averaged). hits@N = share ranked in the top N; mrr = mean of 1/rank."),
-    ("auroc, ap", "Threshold-free separation of true from false candidate edges (ROC area, average "
-                  "precision = PR area)."),
-    ("precision, recall, f1", "An edge is predicted when prob >= 0.5. True edges are ~12% of the "
-                              "candidates, so calibrated probabilities often stay below 0.5."),
+    ("Setup", ("For a target relation T and a candidate source S, v = best match score of each of T's "
+               "attributes against S (0 if no match). Only T's attributes are used: a restriction of "
+               "the hypothesis set. score(T, S) = f(v).")),
+    ("Candidates", ("Every ordered pair S -> T where T is a relation the scenario created and S is any "
+                    "other relation of the scenario (Northwind or created). Empty relations are skipped.")),
+    ("matcher", ("Valentine matcher. coma (schema + instances), cupid and similarity_flooding (schema), "
+                 "jaccard and distribution (instances). Instance-based matchers get the real rows.")),
+    ("keys", ("all: every attribute of T. name: attributes ending in 'ID' left out. schema: Northwind "
+              "primary/foreign key attribute names left out.")),
+    ("function", ("sum, mean (= sum / n), count_t<tau> (attributes with score > tau), softprod_t<tau> "
+                  "(product of 1 if score > tau else 0.5), sigmoid (1/(1+e^-(sum/n + b)), b = -0.5), "
+                  "max, noisy_or (1 - prod(1 - s)), geomean, top2_mean, rules_r1/r12/r123 (rules.py). "
+                  "From an LLM brainstorm: median, min, harmonic, power_mean_p2, lse_b5 (soft max), "
+                  "logodds (mean logit), cov_mean (mean x share matched), attr_share (each attribute's "
+                  "score split among all candidates of T). Definitions: aggregate.py docstring.")),
+    ("prob / p_*", ("P(S is a source of T): the score calibrated by a 1-feature logistic regression "
+                    "(Platt scaling), 5-fold cross-validated by scenario. For 'mean' this is the board's "
+                    "sigmoid with w and b tuned.")),
+    ("hits@N, mrr", ("Rank of each true source among T's candidates (other true sources left out, ties "
+                     "averaged). hits@N = share ranked in the top N; mrr = mean of 1/rank.")),
+    ("auroc, ap", ("Threshold-free separation of true from false candidate edges (ROC area, average "
+                   "precision = PR area).")),
+    ("precision, recall, f1", ("An edge is predicted when prob >= 0.5. True edges are ~12% of the "
+                               "candidates, so calibrated probabilities often stay below 0.5.")),
     ("_mean, _std", "Mean and standard deviation over the scenarios of a family."),
 ]
 

@@ -1,12 +1,22 @@
 import tensorflow as tf
-from tensorflow.keras import layers, models
-from tensorflow.keras.layers import Input, Reshape, Embedding, GlobalMaxPooling1D, Flatten, Concatenate, Normalization, Dense, Dot
-from tensorflow.keras.models import  Model
+from tensorflow.keras import layers
+from tensorflow.keras.layers import (
+    Concatenate,
+    Dense,
+    Dot,
+    Embedding,
+    Flatten,
+    GlobalMaxPooling1D,
+    Input,
+    Normalization,
+    Reshape,
+)
+from tensorflow.keras.models import Model
 
 
 class GATLayer(layers.Layer):
     def __init__(self, units, attn_heads=1, return_sequences=True):
-        super(GATLayer, self).__init__()
+        super().__init__()
         self.units = units
         self.attn_heads = attn_heads
         self.return_sequences = return_sequences # Added toggle

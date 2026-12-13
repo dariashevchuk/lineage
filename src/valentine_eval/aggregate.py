@@ -63,7 +63,14 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import GroupKFold
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from rules import DATA_ROOT, RESULTS, SCORES_DIR, best_matches, is_id, scenario_tables  # noqa: E402
+from rules import (
+    DATA_ROOT,
+    RESULTS,
+    SCORES_DIR,
+    best_matches,
+    is_id,
+    scenario_tables,
+)
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 NORTHWIND_SCHEMA = REPO_ROOT / "datasets" / "valentine_schemas" / "northwind.json"

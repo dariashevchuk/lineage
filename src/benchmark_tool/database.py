@@ -1,10 +1,28 @@
-from mssql_python import connect
-from mssql_python.connection import Connection
-from config import db_database, db_hostname, db_directory, db_service, db_creation_script_url, db_user, db_password
-from queries import drop_database, create_database, create_lineage_structure, scenarios, get_all_tables, get_all_views, get_table_schema_generator, get_table_constraints_generator, get_table_fks_generator
 import os
 import subprocess
+
 import requests
+from config import (
+    db_database,
+    db_directory,
+    db_hostname,
+    db_password,
+    db_service,
+    db_user,
+)
+from mssql_python import connect
+from mssql_python.connection import Connection
+from queries import (
+    create_database,
+    create_lineage_structure,
+    drop_database,
+    get_all_tables,
+    get_all_views,
+    get_table_constraints_generator,
+    get_table_fks_generator,
+    get_table_schema_generator,
+    scenarios,
+)
 
 
 def grant_permissions_to_database_directory():
@@ -116,39 +134,34 @@ def get_all_tables_info(connection : Connection):
     cursor = connection.cursor()
     cursor.execute(f"USE {db_database}")
     tables = cursor.execute(get_all_tables)
-    for table in tables:
-        yield table
+    yield from tables
 
 def get_all_views_info(connection : Connection):
     cursor = connection.cursor()
     cursor.execute(f"USE {db_database}")
     tables = cursor.execute(get_all_views)
-    for table in tables:
-        yield table
+    yield from tables
 def get_table_schema(connection : Connection, object_name):
     cursor = connection.cursor()
     cursor.execute(f"USE {db_database}")
     query = get_table_schema_generator(object_name )
 
     data = cursor.execute(query)
-    for column in data:
-        yield column
+    yield from data
 def get_table_constraints(connection : Connection, object_name):
     cursor = connection.cursor()
     cursor.execute(f"USE {db_database}")
     query = get_table_constraints_generator(object_name )
 
     data = cursor.execute(query)
-    for column in data:
-        yield column
+    yield from data
 def get_table_fks(connection : Connection, object_name):
     cursor = connection.cursor()
     cursor.execute(f"USE {db_database}")
     query = get_table_fks_generator(object_name )
 
     data = cursor.execute(query)
-    for column in data:
-        yield column
+    yield from data
 def get_all_data(connection : Connection, object_name ):
     cursor = connection.cursor()
     cursor.execute(f"USE {db_database}")
@@ -158,8 +171,7 @@ def get_all_data(connection : Connection, object_name ):
     column_types = tuple(col[1] for col in description)
     yield column_names
     yield column_types
-    for entry in data:
-        yield entry
+    yield from data
 
 
 

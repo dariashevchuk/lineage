@@ -50,10 +50,8 @@ def best_matches(scores):
     """best[(X, column of X, Y)] = best score of that column against any column of Y."""
     best = defaultdict(float)
     for t1, c1, t2, c2, s in scores.itertuples(index=False):
-        if s > best[(t1, c1, t2)]:
-            best[(t1, c1, t2)] = s
-        if s > best[(t2, c2, t1)]:
-            best[(t2, c2, t1)] = s
+        best[(t1, c1, t2)] = max(best[(t1, c1, t2)], s)
+        best[(t2, c2, t1)] = max(best[(t2, c2, t1)], s)
     return best
 
 

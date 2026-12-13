@@ -1,6 +1,19 @@
 import tensorflow as tf
-from tensorflow.keras.layers import Input, Embedding, Bidirectional, LSTM, RepeatVector, TimeDistributed, Dense, Concatenate, Dot, Lambda, Flatten
+from tensorflow.keras.layers import (
+    LSTM,
+    Bidirectional,
+    Concatenate,
+    Dense,
+    Dot,
+    Embedding,
+    Flatten,
+    Input,
+    Lambda,
+    RepeatVector,
+    TimeDistributed,
+)
 from tensorflow.keras.models import Model
+
 
 def create_autoencoder(num_nodes, num_rels):
     node_embedding = Embedding(input_dim=num_nodes, output_dim=300, name="Node_Embedding")

@@ -1,18 +1,17 @@
-import os
-import sys
-import numpy as np
-import random
-import pickle
 import argparse
-import tensorflow as tf
-
+import os
+import pickle
+import random
 from collections import defaultdict
 from copy import deepcopy
+
+import numpy as np
+import tensorflow as tf
 from sklearn.utils import shuffle
 from tensorflow import keras
 from tensorflow.keras import layers
-from tqdm import tqdm
 from tensorflow.keras.optimizers.schedules import ExponentialDecay
+from tqdm import tqdm
 
 #surpass all warning message
 os.environ['TF_CPP_MIN_LOG_LEVEL'] = '3'
@@ -174,11 +173,11 @@ class ObtainPathsByDynamicProgramming:
     '''
     def obtain_paths(self, mode, s, t_input, lower_bd, upper_bd, one_hop):
 
-        if type(lower_bd) != type(1) or lower_bd < 1:
+        if type(lower_bd) != int or lower_bd < 1:
             
             raise TypeError("!!! invalid lower bound setting, must >= 1 !!!")
             
-        if type(upper_bd) != type(1) or upper_bd < 1:
+        if type(upper_bd) != int or upper_bd < 1:
             
             raise TypeError("!!! invalid upper bound setting, must >= 1 !!!")
             
@@ -265,7 +264,6 @@ class ObtainPathsByDynamicProgramming:
                         helper(t, path + [r], on_path_en.union({t}), res, qualified_t, 
                                lower_bd, upper_bd, one_hop, count_dict)
 
-        length_dict = defaultdict(int)
         count_dict = defaultdict(int)
         
         helper(s, [], {s}, res, qualified_t, lower_bd, upper_bd, one_hop, count_dict)
@@ -310,11 +308,10 @@ def build_big_batches_path(lower_bd, upper_bd, data, one_hop, s_t_r,
     existing_ids = list(existing_ids)
     random.shuffle(existing_ids)
     
-    count = 0
-    for s in tqdm(existing_ids, desc='generating big-batches for connection-based model'):
+    for count, s in enumerate(tqdm(existing_ids, desc='generating big-batches for connection-based model'), 1):
         
         #impliment the path finding algorithm to find paths between s and t
-        result, length_dict = Class_2.obtain_paths('direct_neighbour', s, 'nb', lower_bd, upper_bd, one_hop)
+        result, _ = Class_2.obtain_paths('direct_neighbour', s, 'nb', lower_bd, upper_bd, one_hop)
         
         for iteration in range(10):
 
@@ -326,7 +323,7 @@ def build_big_batches_path(lower_bd, upper_bd, data, one_hop, s_t_r,
                     raise ValueError(s,t,id2entity[s], id2entity[t])
 
                 #we are only interested in forward link in relation prediciton
-                ini_r_list = list()
+                ini_r_list = []
 
                 #obtain initial relations between s and t
                 for r in s_t_r[(s,t)]:
@@ -370,7 +367,6 @@ def build_big_batches_path(lower_bd, upper_bd, data, one_hop, s_t_r,
                     x_r_list.append([r_ran])
                     y_list.append(0.)
         
-        count += 1
         #if count % 100 == 0:
         #    print('generating big-batches for connection-based model', count, len(existing_ids))
             
@@ -391,8 +387,6 @@ def store_subgraph_dicts(lower_bd, upper_bd, data, one_hop, s_t_r,
         
         relation_id_set.add(i)
     
-    num_r = len(id2relation)
-    
     #in case not all entities in entity2id are in one_hop, 
     #so we need to find out who are indeed in
     existing_ids = set()
@@ -405,10 +399,9 @@ def store_subgraph_dicts(lower_bd, upper_bd, data, one_hop, s_t_r,
     random.shuffle(existing_ids)
     
     #Dict stores the subgraph for each entity
-    Dict_1 = dict()
+    Dict_1 = {}
     
-    count = 0
-    for s in tqdm(existing_ids, desc='generating and storing paths for the connection-based model'):
+    for count, s in enumerate(tqdm(existing_ids, desc='generating and storing paths for the connection-based model'), 1):
         
         path_set = set()
             
@@ -426,7 +419,6 @@ def store_subgraph_dicts(lower_bd, upper_bd, data, one_hop, s_t_r,
             
         Dict_1[s] = deepcopy(path_select)
         
-        count += 1
         #if count % 100 == 0:
         #    print('generating and storing paths for the connection-based model', count, len(existing_ids))
         
@@ -651,22 +643,22 @@ if __name__ == "__main__":
     Class_2 = ObtainPathsByDynamicProgramming()
 
     #define the dictionaries and sets for load KG
-    one_hop = dict() 
+    one_hop = {} 
     data = set()
     s_t_r = defaultdict(set)
     
     #define the dictionaries, which is shared by initail and inductive train/valid/test
-    entity2id = dict()
-    id2entity = dict()
-    relation2id = dict()
-    id2relation = dict()
+    entity2id = {}
+    id2entity = {}
+    relation2id = {}
+    id2relation = {}
     
     #fill in the sets and dicts
     Class_1.load_train_data(train_path, one_hop, data, s_t_r,
                             entity2id, id2entity, relation2id, id2relation)
 
     #define the dictionaries and sets for load KG
-    one_hop_valid = dict() 
+    one_hop_valid = {} 
     data_valid = set()
     s_t_r_valid = defaultdict(set)
     
@@ -676,7 +668,7 @@ if __name__ == "__main__":
 
 
     #define the dictionaries and sets for load KG
-    one_hop_test = dict() 
+    one_hop_test = {} 
     data_test = set()
     s_t_r_test = defaultdict(set)
     
@@ -883,7 +875,7 @@ if __name__ == "__main__":
     ####start training##################
     ####################################
     #first, we save the relation and ids
-    Dict = dict()
+    Dict = {}
     
     #save training data
     Dict['one_hop'] = one_hop
@@ -915,10 +907,10 @@ if __name__ == "__main__":
     upper_bd = upper_bound_path
             
     #define the training lists
-    train_p_list, train_r_list, train_y_list = {'1': [], '2': [], '3': []}, list(), list()
+    train_p_list, train_r_list, train_y_list = {'1': [], '2': [], '3': []}, [], []
     
     #define the validation lists
-    valid_p_list, valid_r_list, valid_y_list = {'1': [], '2': [], '3': []}, list(), list()
+    valid_p_list, valid_r_list, valid_y_list = {'1': [], '2': [], '3': []}, [], []
     
     #######################################
     ###build the big-batches###############      
@@ -1001,10 +993,10 @@ if __name__ == "__main__":
                              relation2id, entity2id, id2relation, id2entity)
             
     #define the training lists
-    train_s_list, train_t_list, train_r_list, train_y_list = {'1': [], '2': [], '3': []}, {'1': [], '2': [], '3': []}, list(), list()
+    train_s_list, train_t_list, train_r_list, train_y_list = {'1': [], '2': [], '3': []}, {'1': [], '2': [], '3': []}, [], []
     
     #define the validation lists
-    valid_s_list, valid_t_list, valid_r_list, valid_y_list = {'1': [], '2': [], '3': []}, {'1': [], '2': [], '3': []}, list(), list()
+    valid_s_list, valid_t_list, valid_r_list, valid_y_list = {'1': [], '2': [], '3': []}, {'1': [], '2': [], '3': []}, [], []
     
     #######################################
     ###build the big-batches###############      

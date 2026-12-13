@@ -1,5 +1,6 @@
 import os
 
+
 def parse_name(table_name):
     name = table_name.strip()
     name = name.replace('#','')

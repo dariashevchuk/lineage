@@ -19,14 +19,19 @@ import pandas as pd
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO_ROOT / "src" / "valentine_data"))
-from load import DEFAULT_ROOT, load_scenario, scenario_index  # noqa: E402
+from load import DEFAULT_ROOT, load_scenario, scenario_index
 
 OUT_DIR = REPO_ROOT / "results" / "valentine" / "scores"
 
 
 def make_matcher(name):
-    from valentine.algorithms import (Coma, Cupid, DistributionBased,
-                                      JaccardDistanceMatcher, SimilarityFlooding)
+    from valentine.algorithms import (
+        Coma,
+        Cupid,
+        DistributionBased,
+        JaccardDistanceMatcher,
+        SimilarityFlooding,
+    )
     return {
         "coma": lambda: Coma(use_instances=True),   # names + values
         "cupid": Cupid,
@@ -97,7 +102,7 @@ def main():
                 log.append((family, number, matcher, "ok", n, round(sec, 1), ""))
                 print(f"[{i}/{len(jobs)}] {family}/{number} {matcher}: {n} pairs, {sec:.1f}s",
                       flush=True)
-            except Exception as e:  # keep going, report at the end
+            except Exception as e:  # noqa: BLE001 - keep going, report at the end
                 log.append((family, number, matcher, "error", 0, 0, repr(e)[:300]))
                 print(f"[{i}/{len(jobs)}] {family}/{number} {matcher}: ERROR {e!r}", flush=True)
 
